@@ -11,14 +11,14 @@ export function IndiaLocation() {
         aria-label={`Open ${site.address.full} in Google Maps`}
         className="group block"
       >
-        <div className="relative aspect-[5/6] overflow-hidden bg-[#f4f2ed]">
+        <div className="relative aspect-[5/6] overflow-hidden bg-[#173b3a]">
           <div className="absolute inset-[6%]">
             <Image
-              src="/images/india-map.svg"
-              alt="Outline map of India with SSE marked near Ballabgarh, Haryana"
+              src="/images/india-satellite.webp"
+              alt="Satellite-derived terrain view of India with SSE marked near Ballabgarh, Haryana"
               fill
               sizes="(max-width: 640px) 90vw, 30vw"
-              className="object-contain transition-transform duration-500 group-hover:scale-[1.03]"
+              className="object-contain drop-shadow-[0_2px_4px_rgba(0,0,0,0.3)] transition-transform duration-500 group-hover:scale-[1.03]"
             />
             <span
               aria-hidden="true"
@@ -57,7 +57,19 @@ export function IndiaLocation() {
           Get directions <span aria-hidden="true">→</span>
         </a>
         <p className="mt-3 text-[10px] leading-relaxed text-muted">
-          India outline by Thryduulf, via{" "}
+          Satellite imagery:{" "}
+          <a
+            href="https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/base-map/"
+            target="_blank"
+            rel="noreferrer"
+            className="underline underline-offset-2"
+          >
+            NASA Blue Marble Next Generation
+          </a>{" "}
+          (July 2004 composite).
+        </p>
+        <p className="mt-2 text-[10px] leading-relaxed text-muted">
+          India outline adapted from Thryduulf, via{" "}
           <a
             href="https://commons.wikimedia.org/wiki/File:India_outline.svg"
             target="_blank"
