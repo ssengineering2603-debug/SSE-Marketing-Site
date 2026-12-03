@@ -127,10 +127,9 @@ export default function AboutPage() {
         <Container>
           <div className="grid grid-cols-4 gap-x-4 gap-y-12 md:grid-cols-8 md:gap-x-6 lg:grid-cols-12 lg:gap-x-8">
             <div className="col-span-4 md:col-span-8 lg:col-span-7">
-              <p className="text-xl leading-relaxed tracking-[-0.01em] text-slate md:text-2xl">
+              <p className="text-xl font-medium leading-relaxed tracking-[-0.01em] text-slate md:text-2xl">
                 We make the hydraulic parts that keep backhoe loaders and
-                excavators working — the spools that steer oil inside the
-                control valve, and the seals, shafts and levers around them.
+                excavators working efficiently and smoothly.
               </p>
               <p className="mt-6 max-w-xl text-base leading-relaxed text-slate md:text-base">
                 We specialise in precision-engineered hydraulic spools, seal kits

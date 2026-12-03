@@ -824,14 +824,22 @@
     "pack_size": "1 set",
     "material": "NBR / PU",
     "images": [
-      "/images/products/hydra-clamp-seal-kit.jpg"
+      "/images/products/hydro-clamp-seal-kit/ai-front-v1.webp",
+      "/images/products/hydro-clamp-seal-kit/ai-three-quarter-left-v1.webp",
+      "/images/products/hydro-clamp-seal-kit/ai-three-quarter-right-v1.webp",
+      "/images/products/hydro-clamp-seal-kit/ai-end-oblique-v1.webp",
+      "/images/products/hydro-clamp-seal-kit/original-catalog.jpg"
     ],
     "description": "Hydra clamp seal set for loader and excavator hydraulic clamp circuits.",
     "price": "",
     "in_stock": "",
-    "image_note": "Reference photo of the Hydra clamp seals. Confirm seal sizes and set contents when enquiring.",
+    "image_note": "The clean studio views are reference-based illustrations of the four-ring catalog set. The original catalog photo is included; confirm seal sizes and set contents when enquiring.",
     "image_labels": [
-      "Product photo"
+      "Front · reference illustration",
+      "Left angle · reference illustration",
+      "Right angle · reference illustration",
+      "End angle · reference illustration",
+      "Original catalog photo"
     ]
   },
   {
