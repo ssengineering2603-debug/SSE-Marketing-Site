@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import backhoe from "@/assets/images/hero/jcb-3dx-super-desktop.jpg";
 import { StatCounters } from "@/components/home/StatCounters";
 import { ArrowLink } from "@/components/ui/ArrowLink";
 import { Container } from "@/components/ui/Container";
@@ -114,6 +115,7 @@ export default function AboutPage() {
   return (
     <>
       <PageHeader
+        background={backhoe}
         eyebrow="About SSE"
         title="Precision hydraulic components. Quality you can trust."
         intro="S S Engineering (SSE) manufactures and supplies high-precision hydraulic components and aftermarket spares for backhoe loaders, with over 7 years of industry experience."

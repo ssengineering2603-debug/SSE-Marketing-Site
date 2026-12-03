@@ -1,3 +1,5 @@
+import Image from "next/image";
+import backhoe from "@/assets/images/hero/jcb-3dx-super-desktop.jpg";
 import { ButtonLink } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
 import { Eyebrow } from "@/components/ui/Eyebrow";
@@ -9,14 +11,24 @@ export function About() {
     <section id="about" className="curtain-sec relative scroll-mt-24 bg-ink">
       <div className="curtain bg-accent pb-[clamp(64px,8vw,112px)] pt-[clamp(80px,11vw,160px)] text-navy">
         <Container className="curtain-in">
-          <Eyebrow tone="accent">About SSE</Eyebrow>
-          <p className="fill-wrap display mt-7 max-w-[22ch] text-[clamp(26px,3.4vw,52px)] font-bold leading-[0.98]">
-            <span className="fill-text">
-              For over 7 years we have manufactured precision hydraulic
-              components for backhoe loaders — delivering consistent quality,
-              precision and dependable service across India.
-            </span>
-          </p>
+          <div className="grid items-center gap-10 lg:grid-cols-2 lg:gap-16">
+            <div>
+              <Eyebrow tone="accent">About SSE</Eyebrow>
+              <p className="fill-wrap display mt-7 max-w-[22ch] text-[clamp(26px,3.4vw,52px)] font-bold leading-[0.98]">
+                <span className="fill-text">
+                  For over 7 years we have manufactured precision hydraulic
+                  components for backhoe loaders — delivering consistent quality,
+                  precision and dependable service across India.
+                </span>
+              </p>
+            </div>
+            <Image
+              src={backhoe}
+              alt="JCB 3DX Super backhoe loader with its front loader bucket and rear digging arm"
+              sizes="(min-width: 1024px) 45vw, 100vw"
+              className="h-auto w-full rounded-panel"
+            />
+          </div>
 
           <dl className="mt-[clamp(56px,7vw,96px)] grid grid-cols-2 border-t-2 border-navy min-[761px]:grid-cols-4">
             {site.stats.map((stat) => (

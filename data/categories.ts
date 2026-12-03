@@ -37,12 +37,12 @@ export const categories: Category[] = [
   },
   {
     slug: "hydro-clamp-seals",
-    name: "Hydro Clamp Seals",
+    name: "Hydra Clamp Seals",
     shortName: "Clamp seals",
     index: "04",
     description:
-      "Hydro clamp seal sets for hydraulic clamp circuits on loaders and excavators.",
-    image: "/images/categories/hydro-clamp-seals.jpg",
+      "Hydra clamp seal sets for hydraulic clamp circuits on loaders and excavators.",
+    image: "/images/products/hydra-clamp-seal-kit.jpg",
   },
   {
     slug: "slew-plunger-bolts",

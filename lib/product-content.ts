@@ -20,7 +20,7 @@ export function getPartType(product: Product): string {
     case "hydraulic-cylinders":
       return "Slew and hydraulic cylinders";
     case "hydro-clamp-seals":
-      return "Hydro clamp seal kit";
+      return "Hydra clamp seal kit";
     case "gear-lever-sets":
       return "Gear lever set";
     case "slew-plunger-bolts":
@@ -108,7 +108,7 @@ function explainer(product: Product): Explainer {
       };
     case "hydro-clamp-seals":
       return {
-        what: "Hydro clamp seals keep the oil sealed inside the hydraulic clamp, which locks the excavator's sideshift or quick-hitch in place.",
+        what: "Hydra clamp seals keep the oil sealed inside the hydraulic clamp, which locks the excavator's sideshift or quick-hitch in place.",
         where: `On the hydraulic clamp of the ${machine}.`,
         signs: ["The backhoe end slides sideways while digging", "Oil leaking from the clamp", "The clamp will not hold pressure"],
       };

@@ -812,34 +812,26 @@
   {
     "id": 26,
     "slug": "hydro-clamp-seal-kit",
-    "name": "Hydro Clamp Seal Kit",
+    "name": "Hydra Clamp Seal Kit",
     "category": "hydro-clamp-seals",
     "part_number": "SSE-HC-CLAMP",
     "machine": "JCB / L&T / Escorts",
-    "model": "Hydro clamp",
+    "model": "Hydra clamp",
     "year_from": null,
     "year_to": null,
     "valve_block": "—",
-    "spool_position": "Hydro clamp",
+    "spool_position": "Hydra clamp",
     "pack_size": "1 set",
     "material": "NBR / PU",
     "images": [
-      "/images/products/hydro-clamp-seal-kit/ai-front-v1.webp",
-      "/images/products/hydro-clamp-seal-kit/ai-three-quarter-left-v1.webp",
-      "/images/products/hydro-clamp-seal-kit/ai-three-quarter-right-v1.webp",
-      "/images/products/hydro-clamp-seal-kit/ai-end-oblique-v1.webp",
-      "/images/products/hydro-clamp-seal-kit/original-catalog.jpg"
+      "/images/products/hydra-clamp-seal-kit.jpg"
     ],
-    "description": "Hydro clamp seal set for loader and excavator hydraulic clamp circuits.",
+    "description": "Hydra clamp seal set for loader and excavator hydraulic clamp circuits.",
     "price": "",
     "in_stock": "",
-    "image_note": "Illustrations follow the catalog hydro-clamp seal reference. Confirm seal sizes and set contents when enquiring.",
+    "image_note": "Reference photo of the Hydra clamp seals. Confirm seal sizes and set contents when enquiring.",
     "image_labels": [
-      "Front",
-      "Left three-quarter",
-      "Right three-quarter",
-      "End oblique",
-      "Original catalog"
+      "Product photo"
     ]
   },
   {

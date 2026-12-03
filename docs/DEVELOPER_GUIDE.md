@@ -97,7 +97,7 @@ The `Product` type in `lib/products.ts` is the field reference. JSON is cast to 
 | `image_note` | Optional clarification rendered below the detail gallery |
 | `price`, `in_stock` | Existing string fields; do not infer live pricing or inventory from them |
 
-The 34 records comprise 20 spool valves, 8 seal kits, one hydraulic cylinder listing and one each of hydro clamp seals, hub seals, gear lever sets, slew plunger bolts and stub axles. Homepage copy mentions 70+ variants; this marketing figure is separate from the number of website records and needs owner review when content changes.
+The 34 records comprise 20 spool valves, 8 seal kits, one hydraulic cylinder listing and one each of hydra clamp seals, hub seals, gear lever sets, slew plunger bolts and stub axles. Homepage copy mentions 70+ variants; this marketing figure is separate from the number of website records and needs owner review when content changes.
 
 Some product views are AI-generated from catalogue references. Image badges use view names without an `AI-generated` prefix. Preserve `Original catalog` labels and notes describing variants, incomplete pictured sets or fitment uncertainty. Do not present generated views as original photographs or proof of dimensions. The gallery creates at least four slots; missing views intentionally display “Photo coming soon.”
 

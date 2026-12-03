@@ -1,4 +1,6 @@
 import { getImageProps, type StaticImageData } from "next/image";
+import backhoeDesktop from "@/assets/images/hero/jcb-3dx-super-desktop.jpg";
+import backhoeMobile from "@/assets/images/hero/jcb-3dx-super-mobile.jpg";
 import caseDesktop from "@/assets/images/hero/case-desktop.jpg";
 import caseMobile from "@/assets/images/hero/case-mobile.jpg";
 import jcbDesktop from "@/assets/images/hero/jcb-xcmg-desktop.jpg";
@@ -33,6 +35,7 @@ function slide(
 
 export function Hero() {
   const slides = [
+    slide(backhoeDesktop, backhoeMobile, "JCB 3DX Super backhoe loader with front bucket and rear digging arm", "Backhoe loaders · JCB 3DX Super"),
     slide(caseDesktop, caseMobile, "CASE CX210B excavator on a construction site", "Excavators · Caterpillar, L&T, Mahindra"),
     slide(weldingDesktop, weldingMobile, "Welder in a protective mask working in an engineering workshop", "Workshop · precision engineering"),
     slide(jcbDesktop, jcbMobile, "JCB and XCMG crawler excavators side by side", "Crawler excavators · on-site spares"),
