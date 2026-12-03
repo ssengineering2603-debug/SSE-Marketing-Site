@@ -10,7 +10,7 @@ const VIEWS = ["Front view", "Side view", "Top view", "Close-up"];
 
 function EmptySlot({ label, small = false }: { label: string; small?: boolean }) {
   return (
-    <span className="flex h-full w-full flex-col items-center justify-center gap-2 bg-[#F4F3F0] text-[#9AA1B2]">
+    <span className="flex h-full w-full flex-col items-center justify-center gap-2 bg-cream text-muted">
       <CameraIcon size={small ? 18 : 34} />
       {small ? null : (
         <>
@@ -64,11 +64,11 @@ export function ProductGallery({
           type="button"
           aria-label="Previous view"
           onClick={() => go(active - 1)}
-          className="hidden h-9 w-full place-items-center rounded-md bg-[#F4F3F0] text-navy transition-colors hover:bg-stone md:grid"
+          className="hidden h-11 w-full place-items-center rounded-md border border-control bg-cream text-navy transition-colors hover:bg-stone md:grid"
         >
           <ChevronDownIcon size={18} className="rotate-180" />
         </button>
-        <ul className="flex flex-1 gap-2 overflow-x-auto md:flex-col md:overflow-visible">
+        <ul className="flex flex-1 gap-2 overflow-x-auto p-1 md:flex-col md:overflow-visible">
           {slots.map((slot, index) => (
             <li key={slot.label} className="flex-none">
               <button
@@ -78,7 +78,7 @@ export function ProductGallery({
                 aria-current={index === active}
                 className={cn(
                   "relative block h-[72px] w-[72px] overflow-hidden rounded-lg border-2 transition-colors md:h-[88px] md:w-[88px]",
-                  index === active ? "border-navy" : "border-transparent hover:border-navy/30",
+                  index === active ? "border-navy" : "border-line hover:border-control",
                 )}
               >
                 {slot.src ? (
@@ -94,42 +94,46 @@ export function ProductGallery({
           type="button"
           aria-label="Next view"
           onClick={() => go(active + 1)}
-          className="hidden h-9 w-full place-items-center rounded-md bg-[#F4F3F0] text-navy transition-colors hover:bg-stone md:grid"
+          className="hidden h-11 w-full place-items-center rounded-md border border-control bg-cream text-navy transition-colors hover:bg-stone md:grid"
         >
           <ChevronDownIcon size={18} />
         </button>
       </div>
 
-      <div
-        className="relative aspect-square min-w-0 flex-1 touch-pan-y select-none overflow-hidden rounded-xl"
-        onPointerDown={onPointerDown}
-        onPointerUp={onPointerUp}
-        aria-roledescription="carousel"
-        aria-label={`${alt} photos`}
-      >
-        {current.src ? (
-          <Image
-            key={current.src}
-            src={current.src}
-            alt={`${alt} — ${current.label.toLowerCase()}`}
-            fill
-            sizes="(min-width: 1024px) 520px, 100vw"
-            priority={priority && active === 0}
-            className="fade-in bg-white object-contain"
-            draggable={false}
-          />
-        ) : (
-          <EmptySlot label={current.label} />
-        )}
-        {current.src && labels[active] ? (
-          <span className="absolute bottom-3 left-3 max-w-[75%] rounded-md bg-white/95 px-2.5 py-1 text-xs font-semibold text-navy shadow-sm">
-            {current.label}
+      <figure className="min-w-0 flex-1">
+        <div
+          className="relative aspect-square min-w-0 flex-1 touch-pan-y select-none overflow-hidden rounded-xl"
+          onPointerDown={onPointerDown}
+          onPointerUp={onPointerUp}
+          aria-roledescription="carousel"
+          aria-label={`${alt} photos`}
+        >
+          {current.src ? (
+            <Image
+              key={current.src}
+              src={current.src}
+              alt={`${alt} — ${current.label.toLowerCase()}`}
+              fill
+              sizes="(min-width: 1024px) 520px, 100vw"
+              priority={priority && active === 0}
+              className="fade-in bg-white object-contain"
+              draggable={false}
+            />
+          ) : (
+            <EmptySlot label={current.label} />
+          )}
+        </div>
+        <figcaption aria-live="polite" className="flex flex-wrap items-baseline gap-2 px-1 pt-3">
+          {current.src ? (
+            <span className="max-w-[75%] text-sm font-semibold text-navy shadow-sm">
+              {current.label}
+            </span>
+          ) : null}
+          <span className="ml-auto shrink-0 text-sm font-semibold text-navy shadow-sm">
+            {active + 1} / {slots.length}
           </span>
-        ) : null}
-        <span className="absolute bottom-3 right-3 rounded-full bg-white/90 px-2.5 py-1 text-xs font-semibold text-navy shadow-sm">
-          {active + 1} / {slots.length}
-        </span>
-      </div>
+        </figcaption>
+      </figure>
     </div>
   );
 }

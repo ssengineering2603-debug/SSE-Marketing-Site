@@ -48,7 +48,7 @@ export default async function QuotePage({
                 <p>
                   <a
                     href={telHref}
-                    className="inline-flex min-h-8 items-center hover:text-navy/60"
+                    className="inline-flex min-h-8 items-center hover:text-slate"
                   >
                     {site.phone}
                   </a>
@@ -58,7 +58,7 @@ export default async function QuotePage({
                     href={whatsappHref()}
                     target="_blank"
                     rel="noreferrer"
-                    className="inline-flex min-h-8 items-center hover:text-navy/60"
+                    className="inline-flex min-h-8 items-center hover:text-slate"
                   >
                     WhatsApp
                   </a>
@@ -66,7 +66,7 @@ export default async function QuotePage({
                 <p>
                   <a
                     href={mailHref("Quote request")}
-                    className="inline-flex min-h-8 items-center break-all hover:text-navy/60"
+                    className="inline-flex min-h-8 items-center break-all hover:text-slate"
                   >
                     {site.email}
                   </a>
@@ -81,7 +81,7 @@ export default async function QuotePage({
               <p className="text-xs font-bold uppercase tracking-[0.18em] text-muted">
                 What to include
               </p>
-              <ul className="mt-4 list-disc space-y-2 pl-4 text-sm leading-relaxed text-navy/65 marker:text-accent">
+              <ul className="mt-4 list-disc space-y-2 pl-4 text-base leading-relaxed text-slate marker:text-accent">
                 <li>Machine model and year.</li>
                 <li>Valve block make: Husco, Hydra Control or Walvoil.</li>
                 <li>The old part number, or a photo of the old part.</li>

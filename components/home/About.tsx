@@ -15,7 +15,7 @@ export function About() {
           <div className="grid items-center gap-10 lg:grid-cols-2 lg:gap-16">
             <div>
               <Eyebrow tone="accent">About SSE</Eyebrow>
-              <p className="fill-wrap display mt-7 max-w-[22ch] text-[clamp(26px,3.4vw,52px)] font-bold leading-[0.98]">
+              <p className="fill-wrap display mt-7 max-w-[22ch] text-[clamp(26px,3.4vw,52px)] font-bold leading-[1.12]">
                 <span className="fill-text">
                   For over 7 years we have manufactured precision hydraulic
                   components for backhoe loaders — delivering consistent quality,
@@ -34,7 +34,7 @@ export function About() {
           <dl className="mt-[clamp(56px,7vw,96px)] grid grid-cols-2 border-t-2 border-navy min-[761px]:grid-cols-4">
             {site.stats.map((stat) => (
               <div key={stat.label} className="flex flex-col-reverse pr-6 pt-7">
-                <dt className="mt-2.5 text-[15px] font-semibold">{stat.label}</dt>
+                <dt className="mt-2.5 text-base font-semibold">{stat.label}</dt>
                 <dd className="display text-[clamp(40px,4.2vw,68px)] font-extrabold leading-[0.9]">
                   {stat.suffix ? (
                     <>
@@ -53,7 +53,7 @@ export function About() {
             <ButtonLink href="/about" variant="on-accent">
               How we work
             </ButtonLink>
-            <p className="max-w-[40ch] text-[15px] font-semibold">
+            <p className="max-w-[40ch] text-base font-semibold">
               Precision in every component. Reliability in every
               partnership.
             </p>

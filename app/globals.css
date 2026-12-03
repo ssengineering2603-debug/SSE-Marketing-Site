@@ -5,15 +5,17 @@
 @layer base {
   :root {
     color-scheme: light;
-    --acc: #f5821f;
-    --navy: #0b1736;
+    --acc: #ff851c;
+    --acc-dark: #ad4808;
+    --navy: #101b32;
     --ease-swift: cubic-bezier(0.7, 0, 0.2, 1);
     --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
   }
 
   html {
     -webkit-text-size-adjust: 100%;
-    scroll-padding-top: 6rem;
+    scroll-padding: 6rem 0 5rem;
+    overflow-x: clip;
   }
 
   @media (prefers-reduced-motion: no-preference) {
@@ -25,7 +27,7 @@
   body {
     @apply bg-cream font-sans text-navy antialiased;
     overflow-x: clip;
-    font-stretch: 100%;
+    line-height: 1.65;
     text-rendering: optimizeLegibility;
   }
 
@@ -35,14 +37,17 @@
   }
 
   :focus-visible {
-    outline: 3px solid var(--acc);
+    outline: 3px solid var(--acc-dark);
     outline-offset: 3px;
   }
+
+  .on-dark :focus-visible { outline-color: var(--acc); }
 
   h1,
   h2,
   h3 {
     text-wrap: balance;
+    overflow-wrap: anywhere;
   }
 
   p {
@@ -84,22 +89,28 @@
     }
   }
 
-  .site-shell:has(.hero-frame) > header {
-    top: var(--hero-frame-gap);
-    left: var(--hero-frame-gap);
-    right: var(--hero-frame-gap);
-  }
-
-  /* Condensed display face: Archivo at 72% width */
+  /* Display headings and shared text scales */
   .display {
-    font-stretch: 72%;
-    letter-spacing: -0.025em;
+    font-family: var(--font-display), "Arial Narrow", sans-serif;
+    letter-spacing: -0.01em;
     text-wrap: balance;
+    overflow-wrap: anywhere;
   }
 
   h2.display {
-    letter-spacing: -0.03em;
-    line-height: 0.94;
+    line-height: 1.12;
+  }
+
+  .heading-hero { font-size: clamp(2rem, 7.5vw, 3rem); line-height: 1.1; font-weight: 800; }
+  .heading-page { font-size: clamp(2.5rem, 4vw, 3.5rem); line-height: 1.1; font-weight: 800; }
+  .heading-section { font-size: clamp(2rem, 3.5vw, 2.75rem); line-height: 1.12; font-weight: 700; }
+  .heading-subsection { font-size: clamp(1.5rem, 2.3vw, 1.875rem); line-height: 1.25; font-weight: 700; }
+  .heading-product { font-size: clamp(1.125rem, 1.6vw, 1.375rem); line-height: 1.3; font-weight: 700; }
+  .card-surface { @apply rounded-card border border-line bg-white shadow-sm; }
+  .form-control { @apply min-h-12 rounded-lg border border-control bg-white px-3 text-base text-navy placeholder:text-muted; }
+  .form-control[aria-invalid="true"] { @apply border-error; }
+  @media (min-width: 768px) {
+    .heading-hero { font-size: clamp(3.5rem, 5.5vw, 4.75rem); }
   }
 
   /* ---------- Buttons: pill + orange dot that floods on hover ---------- */
@@ -181,15 +192,17 @@
     background: var(--navy);
     color: #fff;
   }
-  .btn-dark:hover {
+  .btn-dark:hover,
+  .btn-dark:focus-visible {
     color: var(--navy);
   }
   .btn-ghost {
     background: transparent;
     color: #fff;
-    border-color: rgba(255, 255, 255, 0.45);
+    border-color: #e2e8f0;
   }
-  .btn-ghost:hover {
+  .btn-ghost:hover,
+  .btn-ghost:focus-visible {
     color: var(--navy);
     border-color: var(--acc);
   }
@@ -199,7 +212,7 @@
     border-color: rgba(11, 23, 54, 0.25);
   }
   .btn-line:hover {
-    border-color: var(--acc);
+    border-color: var(--acc-dark);
   }
   .btn-whatsapp {
     gap: 10px;
@@ -218,13 +231,14 @@
   .btn-on-accent .btn-ic {
     color: var(--acc);
   }
-  .btn-on-accent:hover {
+  .btn-on-accent:hover,
+  .btn-on-accent:focus-visible {
     color: #fff;
   }
   .btn-sm {
     min-height: 46px;
     padding: 6px 6px 6px 20px;
-    font-size: 14px;
+    font-size: 15px;
     gap: 12px;
   }
   .btn-sm::before,
@@ -317,10 +331,10 @@
   /* ---------- Nav ---------- */
   .navlink {
     position: relative;
-    color: rgba(255, 255, 255, 0.86);
+    color: #e2e8f0;
     text-decoration: none;
-    font-size: 15px;
-    font-weight: 500;
+    font-size: 1rem;
+    font-weight: 600;
     padding: 10px 14px;
     transition: color 0.3s;
     text-shadow: 0 1px 12px rgba(4, 10, 26, 0.35);
@@ -347,24 +361,6 @@
   }
 
   /* ---------- Cards ---------- */
-  .catalog-card {
-    position: relative;
-    isolation: isolate;
-  }
-  /* One satin tint across the photo and card body, including white photo backgrounds. */
-  .catalog-card::after {
-    content: "";
-    position: absolute;
-    inset: 0;
-    z-index: 1;
-    border-radius: inherit;
-    pointer-events: none;
-    mix-blend-mode: multiply;
-    background-image:
-      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='grain'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' opacity='.045' filter='url(%23grain)'/%3E%3C/svg%3E"),
-      linear-gradient(135deg, #fbf8f1 0%, #f3f0e9 55%, #e8e9e3 100%);
-    background-size: 160px 160px, 100% 100%;
-  }
   .lift {
     transition:
       transform 0.5s var(--ease-out),
@@ -379,16 +375,6 @@
   }
   .group:hover .zoom-img {
     transform: scale(1.06);
-  }
-  .grow-bar {
-    height: 4px;
-    background: var(--acc);
-    transform: scaleX(0);
-    transform-origin: left;
-    transition: transform 0.6s var(--ease-swift);
-  }
-  .group:hover .grow-bar {
-    transform: scaleX(1);
   }
   .more-ic {
     width: 32px;
@@ -468,10 +454,10 @@
     background: #fff;
     color: var(--navy);
     cursor: pointer;
-    border: 1.5px solid rgba(11, 23, 54, 0.2);
+    border: 1.5px solid #69778b;
   }
   .select:focus {
-    outline: 3px solid var(--acc);
+    outline: 3px solid var(--acc-dark);
     outline-offset: 1px;
   }
 
@@ -484,7 +470,7 @@
     min-height: 44px;
     padding: 0 8px 0 16px;
     border-radius: 999px;
-    border: 1.5px solid rgba(11, 23, 54, 0.14);
+    border: 1.5px solid #69778b;
     background: #fff;
     color: var(--navy);
     font-size: 14px;
@@ -498,7 +484,7 @@
   .ftab:hover {
     border-color: var(--navy);
   }
-  .ftab[aria-selected="true"] {
+  .ftab[aria-pressed="true"] {
     background: var(--navy);
     border-color: var(--navy);
     color: #fff;
@@ -512,18 +498,18 @@
     place-items: center;
     background: #f1eee8;
     color: #3b4763;
-    font-size: 12px;
+    font-size: 0.8125rem;
     font-weight: 700;
   }
-  .ftab[aria-selected="true"] .ftab-count {
+  .ftab[aria-pressed="true"] .ftab-count {
     background: var(--acc);
     color: var(--navy);
   }
 
   /* ---------- Footer ---------- */
   .flink {
-    color: rgba(255, 255, 255, 0.78);
-    font-size: 14px;
+    color: #e2e8f0;
+    font-size: 0.9375rem;
     line-height: 1.4;
     transition:
       color 0.3s,
@@ -531,7 +517,7 @@
   }
   .flink:hover {
     color: var(--acc);
-    padding-left: 6px;
+    text-decoration: underline;
   }
 
   /* ---------- Floating WhatsApp ---------- */
@@ -748,7 +734,4 @@
     display: none;
   }
 
-  .text-shadow-hero {
-    text-shadow: 0 2px 40px rgba(4, 10, 26, 0.35);
-  }
 }

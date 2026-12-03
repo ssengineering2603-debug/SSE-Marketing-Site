@@ -49,16 +49,16 @@ export function Hero() {
       <HeroStage
         slides={slides}
       >
-        <h1 className="display text-shadow-hero text-[clamp(30px,8vw,38px)] font-extrabold leading-[0.98] tracking-[-0.03em] md:text-[clamp(38px,4.4vw,72px)]">
+        <h1 className="display heading-hero">
           Precision engineering.
           <br />
           <span className="text-accent">Reliable performance.</span>
         </h1>
-        <p className="text-shadow-hero mt-4 flex items-center gap-3 text-[10px] font-semibold uppercase tracking-[0.16em] text-white/80 before:h-px before:w-6 before:shrink-0 before:bg-accent after:h-px after:w-6 after:shrink-0 after:bg-accent md:mt-6 md:text-[12px] md:tracking-[0.2em]">
+        <p className="mt-4 flex items-center gap-3 text-sm font-semibold text-on-dark before:h-px before:w-6 before:shrink-0 before:bg-accent after:h-px after:w-6 after:shrink-0 after:bg-accent md:mt-6">
           Manufacturer &amp; supplier · {site.address.locality}
         </p>
-        <p className="text-shadow-hero mx-auto mt-4 max-w-[44ch] text-[clamp(15px,1.05vw,17px)] leading-[1.65] text-white/[0.82] md:mt-5">
-          Precision aftermarket hydraulic spools, seal kits &amp; wiper seals
+        <p className="mx-auto mt-4 max-w-[38rem] text-base leading-relaxed text-on-dark md:mt-5 md:text-lg">
+          Precision aftermarket <strong className="font-semibold text-white">hydraulic spools, seal kits &amp; wiper seals</strong>{" "}
           for backhoe loaders &amp; excavators. Built to high quality standards.
         </p>
         <div className="mt-6 flex flex-wrap justify-center gap-3 md:mt-9">
@@ -71,10 +71,10 @@ export function Hero() {
         </div>
         <a
           href="#products"
-          className="group mt-6 inline-flex max-w-[32ch] flex-col items-center gap-3 rounded-md text-center text-sm font-bold leading-relaxed text-white"
+          className="group mt-6 inline-flex max-w-[32ch] flex-col items-center gap-3 rounded-md text-center text-base font-bold leading-relaxed text-white"
         >
-          <span className="text-shadow-hero">Scroll down for product catalogue and enquiry</span>
-          <span className="grid h-12 w-12 shrink-0 place-items-center overflow-hidden rounded-md bg-accent text-white shadow-lg transition-colors duration-200 group-hover:bg-[#de6b0d] group-focus-visible:bg-[#de6b0d] motion-reduce:transition-none">
+          <span>Explore our catalogue</span>
+          <span className="grid h-12 w-12 shrink-0 place-items-center overflow-hidden rounded-md bg-accent text-navy shadow-lg transition-colors duration-200 group-hover:bg-[#de6b0d] group-focus-visible:bg-[#de6b0d] motion-reduce:transition-none">
             <ChevronDownIcon
               size={30}
               strokeWidth={4}

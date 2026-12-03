@@ -52,18 +52,18 @@ export function HeroSlides({ slides, active }: { slides: HeroSlide[]; active: nu
 }
 
 /** Advances the background photos every few seconds. */
-export function useSlideshow(count: number) {
+export function useSlideshow(count: number, paused: boolean) {
   const [active, setActive] = useState(0);
 
   useEffect(() => {
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    if (paused || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     const timer = window.setInterval(() => {
       if (document.visibilityState === "visible") {
         setActive((value) => (value + 1) % count);
       }
     }, INTERVAL_MS);
     return () => window.clearInterval(timer);
-  }, [count]);
+  }, [count, paused]);
 
   return active;
 }
@@ -78,7 +78,8 @@ export function HeroStage({
   slides: HeroSlide[];
   children: ReactNode;
 }) {
-  const active = useSlideshow(slides.length);
+  const [paused, setPaused] = useState(false);
+  const active = useSlideshow(slides.length, paused);
 
   return (
     <div className="hero-frame">
@@ -91,10 +92,18 @@ export function HeroStage({
         </div>
         <div
           aria-hidden="true"
-          className="absolute inset-0 hidden bg-[radial-gradient(ellipse_46%_40%_at_50%_50%,rgba(8,17,40,0.62)_0%,rgba(8,17,40,0.3)_60%,rgba(8,17,40,0.18)_100%),linear-gradient(0deg,rgba(8,17,40,0.9)_0%,rgba(8,17,40,0)_34%),linear-gradient(180deg,rgba(8,17,40,0.6)_0%,rgba(8,17,40,0)_24%)] md:block"
+          className="absolute inset-0 hidden bg-[linear-gradient(90deg,rgba(9,19,45,0.34),rgba(9,19,45,0.87)_20%,rgba(9,19,45,0.87)_80%,rgba(9,19,45,0.34))] md:block"
         />
         <div className="relative mx-auto flex w-full max-w-site flex-1 flex-col px-gutter pb-8 pt-6 md:h-full md:pb-[clamp(24px,4vh,40px)] md:pt-28">
           <div className="flex flex-1 flex-col items-center justify-center text-center">{children}</div>
+          <button
+            type="button"
+            aria-pressed={paused}
+            onClick={() => setPaused(!paused)}
+            className="mt-4 min-h-11 self-center rounded-md border border-on-dark bg-ink px-3 text-sm font-semibold text-on-dark hover:bg-navy motion-reduce:hidden md:absolute md:bottom-4 md:right-5"
+          >
+            Pause slideshow
+          </button>
         </div>
       </section>
     </div>

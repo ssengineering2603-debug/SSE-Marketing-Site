@@ -27,24 +27,26 @@ function PillSelect({
   onChange: (value: string | undefined) => void;
 }) {
   return (
-    <div className="relative">
-      <label htmlFor={id} className="sr-only">
+    <div className="min-w-0">
+      <label htmlFor={id} className="mb-1 block text-[0.9375rem] font-semibold">
         {label}
       </label>
-      <select
-        id={id}
-        value={value ?? ""}
-        onChange={(event) => onChange(event.target.value || undefined)}
-        className="select h-11 min-w-[170px] rounded-full border-navy/[0.14] pl-4 pr-[42px] text-sm font-semibold"
-      >
-        <option value="">{allLabel}</option>
-        {options.map((option) => (
-          <option key={option} value={option}>
-            {option}
-          </option>
-        ))}
-      </select>
-      <ChevronDownIcon className="pointer-events-none absolute right-4 top-1/2 -mt-2" />
+      <div className="relative">
+        <select
+          id={id}
+          value={value ?? ""}
+          onChange={(event) => onChange(event.target.value || undefined)}
+          className="select min-h-12 rounded-lg pl-4 pr-10 text-base font-semibold"
+        >
+          <option value="">{allLabel}</option>
+          {options.map((option) => (
+            <option key={option} value={option}>
+              {option}
+            </option>
+          ))}
+        </select>
+        <ChevronDownIcon className="pointer-events-none absolute right-4 top-1/2 -mt-2" />
+      </div>
     </div>
   );
 }
@@ -90,34 +92,32 @@ export function Catalogue({
         intro="Every spool, seal kit and spare in the SSE range — filter by component, machine and valve block, then open a part for full fitment details."
         breadcrumbs={[{ label: "Home", href: "/" }, { label: "Product catalogue" }]}
       >
-        <div className="relative z-[2] -mb-[98px] mt-10 flex h-[68px] items-center gap-3.5 rounded-card bg-white pl-6 pr-2.5 text-navy shadow-[0_30px_60px_-28px_rgba(3,8,22,0.55),0_0_0_1px_rgba(11,23,54,0.06)] focus-within:shadow-[0_30px_60px_-28px_rgba(3,8,22,0.55),0_0_0_3px_var(--acc)] md:-mb-[114px]">
-          <SearchIcon size={20} className="flex-none text-accent" />
-          <label htmlFor="catalogue-search" className="sr-only">
+        <div className="mt-8 max-w-2xl">
+          <label htmlFor="catalogue-search" className="mb-2 block text-base font-semibold">
             Search parts
           </label>
-          <input
-            id="catalogue-search"
-            type="search"
-            value={filters.q ?? ""}
-            onChange={(event) => update({ q: event.target.value || undefined })}
-            placeholder="Search by part, machine or model — e.g. 3DX loader spool"
-            className="h-full min-w-0 flex-1 bg-transparent text-base font-medium text-navy outline-none placeholder:text-muted"
-          />
-          <span aria-live="polite" className="flex-none whitespace-nowrap rounded-xl bg-sand px-3.5 py-2.5 text-[13px] font-semibold text-slate">
-            {results.length} results
-          </span>
+          <div className="relative">
+            <SearchIcon size={20} className="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-muted" />
+            <input
+              id="catalogue-search"
+              type="search"
+              value={filters.q ?? ""}
+              onChange={(event) => update({ q: event.target.value || undefined })}
+              placeholder="Part, machine or model"
+              className="form-control w-full pl-12"
+            />
+          </div>
         </div>
       </PageHeader>
 
-      <div className="sticky top-0 z-30 mt-[52px] border-b border-navy/[0.08] bg-cream/[0.86] backdrop-blur-[14px]">
-        <Container className="flex flex-wrap items-center justify-between gap-3.5 py-3.5">
-          <div role="tablist" aria-label="Component" className="no-scrollbar flex max-w-full gap-2 overflow-x-auto">
+      <div className="border-b border-line bg-cream">
+        <Container className="grid gap-5 py-6">
+          <div role="group" aria-label="Product category" className="flex flex-wrap gap-2">
             {tabs.map((tab) => (
               <button
                 key={tab.label}
                 type="button"
-                role="tab"
-                aria-selected={filters.category === tab.slug}
+                aria-pressed={filters.category === tab.slug}
                 onClick={() => update({ category: tab.slug })}
                 className="ftab"
               >
@@ -126,7 +126,7 @@ export function Catalogue({
               </button>
             ))}
           </div>
-          <div className="flex flex-wrap items-center gap-2.5">
+          <div className="grid items-end gap-3 sm:grid-cols-[minmax(0,13rem)_minmax(0,13rem)_auto]">
             <PillSelect
               id="catalogue-machine"
               label="Machine"
@@ -143,6 +143,11 @@ export function Catalogue({
               options={valveBlocks}
               onChange={(valve) => update({ valve })}
             />
+            {Object.values(filters).some(Boolean) ? (
+              <Button type="button" variant="line" size="sm" className="justify-self-start" onClick={() => setFilters({})}>
+                Clear filters
+              </Button>
+            ) : null}
           </div>
         </Container>
       </div>
@@ -150,7 +155,7 @@ export function Catalogue({
       <section id="grid" className="scroll-mt-24 pb-[clamp(80px,9vw,120px)] pt-10">
         <Container>
           <div className="mb-6 flex flex-wrap items-baseline justify-between gap-3">
-            <h2 className="display text-[clamp(26px,2.4vw,36px)] font-extrabold">
+            <h2 className="display heading-section">
               {filters.category ? getCategoryName(filters.category) : "All parts"}
             </h2>
             <div className="flex flex-wrap items-center gap-3 text-sm text-muted">
@@ -165,14 +170,14 @@ export function Catalogue({
                   <CloseIcon size={14} />
                 </button>
               ) : null}
-              <span>
+              <span aria-live="polite" className="text-base font-semibold">
                 Showing <strong className="text-navy">{results.length}</strong> of {products.length} parts
               </span>
             </div>
           </div>
 
           {results.length > 0 ? (
-            <div className="grid grid-cols-1 gap-4 min-[521px]:grid-cols-2 min-[821px]:grid-cols-3 min-[821px]:gap-6 min-[1181px]:grid-cols-4">
+            <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 lg:gap-6 min-[1440px]:grid-cols-4">
               {results.map((product) => (
                 <ProductCard key={product.id} product={product} />
               ))}
@@ -180,7 +185,7 @@ export function Catalogue({
           ) : (
             <div className="flex flex-col items-center gap-3.5 rounded-3xl border-[1.5px] border-dashed border-navy/20 bg-white px-6 py-[72px] text-center">
               <p className="display text-[28px] font-extrabold">No parts match those filters.</p>
-              <p className="max-w-[44ch] text-[15px] text-[#4A5672]">
+              <p className="max-w-[44ch] text-[15px] text-slate">
                 Try another machine or valve block — or send us a photo of the
                 part and we will find it.
               </p>

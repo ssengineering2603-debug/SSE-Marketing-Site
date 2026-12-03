@@ -12,9 +12,9 @@ type Status = "idle" | "submitting" | "error" | "success";
 type Errors = Record<string, string>;
 
 const labelClass =
-  "block text-xs font-bold uppercase tracking-[0.18em] text-muted";
+  "block text-[0.9375rem] font-semibold text-navy";
 const fieldClass =
-  "mt-2 h-12 w-full border-b border-line bg-transparent text-base text-navy placeholder:text-navy/30 focus:border-navy focus:outline-none";
+  "form-control mt-2 w-full";
 
 function Field({
   label,
@@ -38,7 +38,7 @@ function Field({
       {error ? (
         <p
           id={`${htmlFor}-error`}
-          className="mt-2 text-[11px] leading-snug text-error"
+          className="mt-2 text-sm font-medium leading-normal text-error"
         >
           {error}
         </p>
@@ -102,10 +102,10 @@ export function QuoteForm({ product }: { product?: Product }) {
         <p className="text-xs font-bold uppercase tracking-[0.18em] text-muted">
           Request sent
         </p>
-        <h2 className="mt-3 text-3xl font-medium leading-tight tracking-[-0.035em]">
+        <h2 className="heading-subsection mt-3">
           Thank you. We will be in touch.
         </h2>
-        <p className="mt-3 max-w-md text-sm leading-relaxed text-navy/65">
+        <p className="mt-3 max-w-md text-sm leading-relaxed text-slate">
           We reply during business hours. For urgent parts, call or WhatsApp us
           directly and mention the machine and part number.
         </p>
@@ -118,7 +118,7 @@ export function QuoteForm({ product }: { product?: Product }) {
         <button
           type="button"
           onClick={() => setStatus("idle")}
-          className="mt-6 text-[10px] font-semibold uppercase tracking-[0.16em] text-navy/55 underline-offset-4 hover:text-navy hover:underline"
+          className="mt-6 text-sm font-semibold text-slate underline-offset-4 hover:text-navy hover:underline"
         >
           Send another request
         </button>
@@ -129,7 +129,7 @@ export function QuoteForm({ product }: { product?: Product }) {
   return (
     <>
       <noscript>
-        <p className="mb-6 border-l-2 border-accent pl-3 text-sm leading-relaxed text-navy/70">
+        <p className="mb-6 border-l-2 border-accent pl-3 text-sm leading-relaxed text-slate">
           The quote form needs JavaScript. Please{" "}
           <a href={telHref} className="underline">
             call {site.phone}
@@ -162,7 +162,7 @@ export function QuoteForm({ product }: { product?: Product }) {
         />
 
         <div className="grid gap-x-6 gap-y-6 sm:grid-cols-2">
-          <Field label="Name" htmlFor="quote-name" error={errors.name}>
+          <Field label="Name (required)" htmlFor="quote-name" error={errors.name}>
             <input
               id="quote-name"
               name="name"
@@ -176,7 +176,7 @@ export function QuoteForm({ product }: { product?: Product }) {
             />
           </Field>
 
-          <Field label="Phone" htmlFor="quote-phone" error={errors.phone}>
+          <Field label="Phone (required)" htmlFor="quote-phone" error={errors.phone}>
             <input
               id="quote-phone"
               name="phone"
@@ -191,7 +191,7 @@ export function QuoteForm({ product }: { product?: Product }) {
             />
           </Field>
 
-          <Field label="Email" htmlFor="quote-email" error={errors.email}>
+          <Field label="Email (optional)" htmlFor="quote-email" error={errors.email}>
             <input
               id="quote-email"
               name="email"
@@ -204,7 +204,7 @@ export function QuoteForm({ product }: { product?: Product }) {
             />
           </Field>
 
-          <Field label="Company" htmlFor="quote-company">
+          <Field label="Company (optional)" htmlFor="quote-company">
             <input
               id="quote-company"
               name="company"
@@ -215,7 +215,7 @@ export function QuoteForm({ product }: { product?: Product }) {
             />
           </Field>
 
-          <Field label="State" htmlFor="quote-state">
+          <Field label="State (optional)" htmlFor="quote-state">
             <select
               id="quote-state"
               name="state"
@@ -231,7 +231,7 @@ export function QuoteForm({ product }: { product?: Product }) {
             </select>
           </Field>
 
-          <Field label="Machine" htmlFor="quote-machine">
+          <Field label="Machine (optional)" htmlFor="quote-machine">
             <input
               id="quote-machine"
               name="machine"
@@ -242,7 +242,7 @@ export function QuoteForm({ product }: { product?: Product }) {
             />
           </Field>
 
-          <Field label="Part number" htmlFor="quote-partNumber">
+          <Field label="Part number (optional)" htmlFor="quote-partNumber">
             <input
               id="quote-partNumber"
               name="partNumber"
@@ -253,7 +253,7 @@ export function QuoteForm({ product }: { product?: Product }) {
             />
           </Field>
 
-          <Field label="Quantity" htmlFor="quote-quantity">
+          <Field label="Quantity (optional)" htmlFor="quote-quantity">
             <input
               id="quote-quantity"
               name="quantity"
@@ -264,7 +264,7 @@ export function QuoteForm({ product }: { product?: Product }) {
           </Field>
 
           <Field
-            label="Message"
+            label="Message (optional)"
             htmlFor="quote-message"
             className="sm:col-span-2"
           >
@@ -273,13 +273,13 @@ export function QuoteForm({ product }: { product?: Product }) {
               name="message"
               rows={5}
               placeholder="Machine year, valve block, or anything else we should know."
-              className="mt-2 w-full resize-y border-b border-line bg-transparent py-3 text-base text-navy placeholder:text-navy/30 focus:border-navy focus:outline-none"
+              className="form-control mt-2 w-full resize-y py-3"
             />
           </Field>
         </div>
 
         <div className="mt-8 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
-          <p className="max-w-xs text-[11px] leading-relaxed text-muted">
+          <p className="max-w-xs text-sm leading-relaxed text-muted">
             We use your details only to respond to this enquiry.
           </p>
           <Button

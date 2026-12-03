@@ -24,7 +24,7 @@ export function HeaderBackdrop({ image = catalogueHero }: { image?: StaticImageD
       <div className="absolute bottom-0 right-0 hidden aspect-[16/9] h-[118%] [mask-image:linear-gradient(90deg,transparent_0%,#000_38%)] md:block">
         <Image src={image} alt="" fill priority sizes="60vw" className="object-cover" />
       </div>
-      <div className="absolute inset-0 hidden bg-[linear-gradient(90deg,rgba(9,19,45,0.6)_0%,rgba(9,19,45,0.25)_50%,transparent_75%)] md:block" />
+      <div className="absolute inset-0 hidden bg-[linear-gradient(90deg,rgba(9,19,45,0.93)_0%,rgba(9,19,45,0.82)_52%,rgba(9,19,45,0.35)_100%)] md:block" />
       <div className="absolute inset-x-0 top-0 h-40 bg-gradient-to-b from-ink/70 to-transparent" />
     </div>
   );
@@ -64,11 +64,11 @@ export function PageHeader({
         <Breadcrumbs items={trail} />
         <div className="flex flex-wrap items-end justify-between gap-8">
           <div>
-            <h1 className="display mt-[18px] max-w-[18ch] text-[clamp(40px,4.8vw,76px)] font-extrabold leading-[0.92] tracking-[-0.03em]">
+            <h1 className="display heading-page mt-4 max-w-[24ch]">
               {title}
             </h1>
             {intro ? (
-              <p className="mt-[18px] max-w-[54ch] text-[clamp(15px,1.15vw,17px)] leading-relaxed text-white/80">
+              <p className="mt-[18px] max-w-[60ch] text-base leading-relaxed text-on-dark md:text-lg">
                 {intro}
               </p>
             ) : null}

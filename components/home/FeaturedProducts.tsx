@@ -1,12 +1,10 @@
 "use client";
 
-import Link from "next/link";
 import { useRef } from "react";
 import { Container } from "@/components/ui/Container";
-import { ArrowRightIcon, ChevronDownIcon } from "@/components/ui/Icons";
-import { MediaFrame } from "@/components/ui/MediaFrame";
+import { ProductCard } from "@/components/products/ProductCard";
+import { ChevronDownIcon } from "@/components/ui/Icons";
 import { SectionHeader } from "@/components/ui/SectionHeader";
-import { formatFitment } from "@/lib/format";
 import type { Product } from "@/lib/products";
 
 /** Dark band with the full catalogue in a horizontally scrolling rail. */
@@ -15,7 +13,7 @@ export function FeaturedProducts({ products }: { products: Product[] }) {
 
   const scroll = (direction: 1 | -1) => {
     const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    railRef.current?.scrollBy({ left: direction * 320, behavior: reduce ? "auto" : "smooth" });
+    railRef.current?.scrollBy({ left: direction * ((railRef.current?.firstElementChild?.clientWidth ?? 300) + 20), behavior: reduce ? "auto" : "smooth" });
   };
 
   return (
@@ -43,30 +41,7 @@ export function FeaturedProducts({ products }: { products: Product[] }) {
           className="no-scrollbar flex snap-x snap-mandatory scroll-pl-1 gap-5 overflow-x-auto pb-2"
         >
           {products.map((product) => (
-            <Link
-              key={product.id}
-              href={`/products/${product.slug}`}
-              className="catalog-card group flex shrink-0 basis-[300px] snap-start flex-col overflow-hidden rounded-card bg-white text-navy"
-            >
-              <MediaFrame
-                images={product.images}
-                alt={product.name}
-                label={product.name}
-                category={product.category}
-                ratio="h-[360px]"
-                sizes="300px"
-              />
-              <div className="flex flex-col gap-2 px-[22px] pb-6 pt-5">
-                <span className="text-xs font-bold uppercase tracking-[0.12em] text-muted">
-                  {product.machine} · {product.spool_position}
-                </span>
-                <span className="display text-[22px] font-bold leading-[1.05]">{product.name}</span>
-                <span className="text-sm leading-[1.45] text-[#4A5672]">{formatFitment(product)}</span>
-                <span className="mt-2 inline-flex items-center gap-2 text-sm font-semibold">
-                  Enquire <ArrowRightIcon size={14} />
-                </span>
-              </div>
-            </Link>
+            <ProductCard key={product.id} product={product} className="shrink-0 basis-[min(300px,100%)] snap-start" />
           ))}
         </div>
         <button
@@ -74,7 +49,7 @@ export function FeaturedProducts({ products }: { products: Product[] }) {
           aria-label="Scroll products left"
           aria-controls="catalogue-rail"
           onClick={() => scroll(-1)}
-          className="absolute left-1 top-[180px] z-10 grid h-12 w-12 -translate-y-1/2 place-items-center overflow-hidden rounded-md bg-accent text-white shadow-lg ring-4 ring-navy transition-colors hover:bg-[#de6b0d] motion-reduce:transition-none"
+          className="absolute left-1 top-28 z-10 grid h-12 w-12 -translate-y-1/2 place-items-center overflow-hidden rounded-md bg-accent text-white shadow-lg ring-4 ring-navy transition-colors hover:bg-[#de6b0d] motion-reduce:transition-none"
         >
           <span className="rotate-90">
             <ChevronDownIcon size={30} strokeWidth={4} className="motion-safe:animate-[scroll-down_1.6s_ease-in-out_infinite]" />
@@ -85,7 +60,7 @@ export function FeaturedProducts({ products }: { products: Product[] }) {
           aria-label="Scroll products right"
           aria-controls="catalogue-rail"
           onClick={() => scroll(1)}
-          className="absolute right-1 top-[180px] z-10 grid h-12 w-12 -translate-y-1/2 place-items-center overflow-hidden rounded-md bg-accent text-white shadow-lg ring-4 ring-navy transition-colors hover:bg-[#de6b0d] motion-reduce:transition-none"
+          className="absolute right-1 top-28 z-10 grid h-12 w-12 -translate-y-1/2 place-items-center overflow-hidden rounded-md bg-accent text-white shadow-lg ring-4 ring-navy transition-colors hover:bg-[#de6b0d] motion-reduce:transition-none"
         >
           <span className="-rotate-90">
             <ChevronDownIcon size={30} strokeWidth={4} className="motion-safe:animate-[scroll-down_1.6s_ease-in-out_infinite]" />

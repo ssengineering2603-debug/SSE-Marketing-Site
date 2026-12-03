@@ -93,7 +93,7 @@ export function GalleryGrid() {
             key={item.caption}
             type="button"
             onClick={() => setIndex(itemIndex)}
-            aria-label={`Open image ${itemIndex + 1}: ${item.caption}`}
+            aria-haspopup="dialog"
             className={`group block text-left ${item.span}`}
           >
             <div className={`relative overflow-hidden bg-paper ${item.ratio}`}>
@@ -113,8 +113,8 @@ export function GalleryGrid() {
             </div>
             <div className="mt-3 flex items-start justify-between gap-4">
               <div>
-                <p className="text-sm font-medium">{item.caption}</p>
-                <p className="mt-1 text-xs font-bold uppercase tracking-[0.14em] text-muted">
+                <p className="text-base font-semibold">{item.caption}</p>
+                <p className="mt-1 text-sm font-medium text-muted">
                   {item.meta}
                 </p>
               </div>
@@ -140,7 +140,7 @@ export function GalleryGrid() {
           }
         }}
         aria-labelledby="gallery-viewer-title"
-        className="m-0 h-dvh max-h-none w-full max-w-none border-0 bg-navy p-0 text-white backdrop:bg-navy/80"
+        className="on-dark m-0 h-dvh max-h-none w-full max-w-none border-0 bg-navy p-0 text-white backdrop:bg-navy/80"
       >
         <h2 id="gallery-viewer-title" className="sr-only">
           Image viewer
@@ -148,7 +148,7 @@ export function GalleryGrid() {
         {current && index !== null ? (
           <div className="flex h-dvh flex-col">
             <div className="flex h-16 shrink-0 items-center justify-between border-b border-white/15 px-5">
-              <p className="text-xs font-bold uppercase tracking-[0.16em] text-white/60">
+              <p className="text-xs font-bold uppercase tracking-[0.16em] text-on-dark">
                 {String(index + 1).padStart(2, "0")} /{" "}
                 {String(items.length).padStart(2, "0")}
               </p>
@@ -156,7 +156,7 @@ export function GalleryGrid() {
                 ref={closeRef}
                 type="button"
                 onClick={() => setIndex(null)}
-                className="min-h-11 border border-white/30 px-4 text-[10px] font-semibold uppercase tracking-[0.16em]"
+                className="min-h-11 border border-on-dark px-4 text-sm font-semibold"
               >
                 Close
               </button>
@@ -174,8 +174,8 @@ export function GalleryGrid() {
 
             <div className="flex shrink-0 items-center justify-between gap-4 border-t border-white/15 px-5 py-4">
               <div>
-                <p className="text-sm font-medium">{current.caption}</p>
-                <p className="mt-1 text-xs font-bold uppercase tracking-[0.14em] text-white/50">
+                <p className="text-base font-semibold">{current.caption}</p>
+                <p className="mt-1 text-sm font-medium text-on-dark">
                   {current.meta}
                 </p>
               </div>
@@ -184,7 +184,7 @@ export function GalleryGrid() {
                   type="button"
                   onClick={showPrevious}
                   aria-label="Previous image"
-                  className="flex h-11 w-11 items-center justify-center border border-white/30 text-lg transition-colors hover:bg-white hover:text-navy"
+                  className="flex h-11 w-11 items-center justify-center border border-on-dark text-lg transition-colors hover:bg-white hover:text-navy"
                 >
                   ←
                 </button>
@@ -192,7 +192,7 @@ export function GalleryGrid() {
                   type="button"
                   onClick={showNext}
                   aria-label="Next image"
-                  className="flex h-11 w-11 items-center justify-center border border-white/30 text-lg transition-colors hover:bg-white hover:text-navy"
+                  className="flex h-11 w-11 items-center justify-center border border-on-dark text-lg transition-colors hover:bg-white hover:text-navy"
                 >
                   →
                 </button>

@@ -17,24 +17,24 @@ export function ProductDescription({ product }: { product: Product }) {
     >
       <Container>
         <div className="rounded-panel bg-white p-[clamp(20px,3.4vw,48px)] text-navy">
-          <p className="text-xs font-bold uppercase tracking-[0.14em] text-accent">Product description</p>
-          <h2 id="description-title" className="display mt-2 text-[clamp(26px,2.6vw,36px)] font-extrabold leading-[1.05]">
+          <p className="text-sm font-semibold text-accent-dark">Product description</p>
+          <h2 id="description-title" className="display heading-section mt-2">
             About the {product.name}
           </h2>
 
           <div className="mt-8 grid gap-x-14 gap-y-8 md:grid-cols-2">
             {sections.map((section) => (
               <div key={section.heading}>
-                <h3 className="text-base font-bold">{section.heading}</h3>
+                <h3 className="heading-subsection">{section.heading}</h3>
                 {section.paragraphs.map((paragraph) => (
-                  <p key={paragraph} className="mt-2 text-[15px] leading-[1.7] text-[#34405C]">
+                  <p key={paragraph} className="mt-2 max-w-[70ch] text-base leading-relaxed text-slate">
                     {paragraph}
                   </p>
                 ))}
                 {section.list ? (
                   <ul className="mt-3 space-y-2">
                     {section.list.map((item) => (
-                      <li key={item} className="flex items-start gap-2.5 text-[15px] leading-snug text-[#34405C]">
+                      <li key={item} className="flex items-start gap-2.5 text-base leading-relaxed text-slate">
                         <span className="mt-0.5 grid h-5 w-5 flex-none place-items-center rounded-full bg-accent text-navy">
                           <CheckIcon size={12} />
                         </span>

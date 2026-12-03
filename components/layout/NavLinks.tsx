@@ -14,7 +14,7 @@ export function NavLinks() {
   const pathname = usePathname();
 
   return (
-    <nav aria-label="Primary" className="hidden items-center gap-1.5 min-[1081px]:flex">
+    <nav aria-label="Primary" className="hidden items-center gap-2 min-[1240px]:flex">
       {site.nav.map((item) => (
         <Link
           key={item.href}

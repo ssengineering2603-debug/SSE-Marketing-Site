@@ -8,12 +8,12 @@ export function Breadcrumbs({
   items: Array<{ label: string; href?: string }>;
 }) {
   return (
-    <nav aria-label="Breadcrumb" className="text-[13px] text-white/70">
+    <nav aria-label="Breadcrumb" className="text-[13px] text-on-dark">
       <ol className="flex flex-wrap items-center gap-2.5">
         {items.map((item, index) => (
           <li key={`${item.label}-${index}`} className="flex items-center gap-2.5">
             {item.href ? (
-              <Link href={item.href} className="text-white/85 hover:text-accent">
+              <Link href={item.href} className="text-on-dark hover:text-accent">
                 {item.label}
               </Link>
             ) : (

@@ -26,22 +26,22 @@ export default function ContactPage() {
         <div className="grid grid-cols-4 gap-x-4 gap-y-12 md:grid-cols-8 md:gap-x-6 lg:grid-cols-12 lg:gap-x-8">
           <div className="col-span-4 lg:col-span-6">
             <dl>
-              <div className="grid grid-cols-[6rem_1fr] gap-4 border-t border-navy/20 py-5">
-                <dt className="text-xs font-bold uppercase tracking-[0.18em] text-muted">
+              <div className="grid gap-2 sm:grid-cols-[6rem_minmax(0,1fr)] sm:gap-4 border-t border-navy/20 py-5">
+                <dt className="text-sm font-semibold text-muted">
                   Phone
                 </dt>
                 <dd className="text-base">
                   <a
                     href={telHref}
-                    className="underline-offset-4 hover:underline"
+                    className="font-bold underline underline-offset-4"
                   >
                     {site.phone}
                   </a>
                 </dd>
               </div>
 
-              <div className="grid grid-cols-[6rem_1fr] gap-4 border-t border-navy/20 py-5">
-                <dt className="text-xs font-bold uppercase tracking-[0.18em] text-muted">
+              <div className="grid gap-2 sm:grid-cols-[6rem_minmax(0,1fr)] sm:gap-4 border-t border-navy/20 py-5">
+                <dt className="text-sm font-semibold text-muted">
                   WhatsApp
                 </dt>
                 <dd className="text-base">
@@ -56,25 +56,25 @@ export default function ContactPage() {
                 </dd>
               </div>
 
-              <div className="grid grid-cols-[6rem_1fr] gap-4 border-t border-navy/20 py-5">
-                <dt className="text-xs font-bold uppercase tracking-[0.18em] text-muted">
+              <div className="grid gap-2 sm:grid-cols-[6rem_minmax(0,1fr)] sm:gap-4 border-t border-navy/20 py-5">
+                <dt className="text-sm font-semibold text-muted">
                   Email
                 </dt>
                 <dd className="break-all text-base">
                   <a
                     href={mailHref()}
-                    className="underline-offset-4 hover:underline"
+                    className="font-semibold underline underline-offset-4"
                   >
                     {site.email}
                   </a>
                 </dd>
               </div>
 
-              <div className="grid grid-cols-[6rem_1fr] gap-4 border-t border-navy/20 py-5">
-                <dt className="text-xs font-bold uppercase tracking-[0.18em] text-muted">
+              <div className="grid gap-2 sm:grid-cols-[6rem_minmax(0,1fr)] sm:gap-4 border-t border-navy/20 py-5">
+                <dt className="text-sm font-semibold text-muted">
                   Address
                 </dt>
-                <dd className="text-base leading-relaxed text-navy/80">
+                <dd className="text-base leading-relaxed text-slate">
                   <address className="not-italic">
                     {site.name}
                     <br />
@@ -84,31 +84,31 @@ export default function ContactPage() {
                     href={site.mapsUrl}
                     target="_blank"
                     rel="noreferrer"
-                    className="mt-2 inline-flex min-h-8 items-center border-b border-navy/30 text-[10px] font-semibold uppercase tracking-[0.16em] underline-offset-4 hover:border-navy"
+                    className="mt-2 inline-flex min-h-11 items-center text-sm font-semibold underline underline-offset-4"
                   >
                     Open in maps
                   </a>
                 </dd>
               </div>
 
-              <div className="grid grid-cols-[6rem_1fr] gap-4 border-y border-navy/20 py-5">
-                <dt className="text-xs font-bold uppercase tracking-[0.18em] text-muted">
+              <div className="grid gap-2 sm:grid-cols-[6rem_minmax(0,1fr)] sm:gap-4 border-y border-navy/20 py-5">
+                <dt className="text-sm font-semibold text-muted">
                   Hours
                 </dt>
-                <dd className="text-base text-navy/80">{site.hours}</dd>
+                <dd className="text-base font-medium text-slate">{site.hours}</dd>
               </div>
             </dl>
           </div>
 
           <div className="col-span-4 lg:col-span-5 lg:col-start-8">
             <div className="border border-line bg-paper p-6 md:p-8">
-              <p className="text-xs font-bold uppercase tracking-[0.18em] text-muted">
+              <p className="text-sm font-semibold text-muted">
                 Quote requests
               </p>
-              <h2 className="mt-3 text-2xl font-medium leading-tight tracking-[-0.03em]">
+              <h2 className="heading-subsection mt-3">
                 Send the machine details.
               </h2>
-              <p className="mt-3 text-sm leading-relaxed text-navy/65">
+              <p className="mt-3 text-base leading-relaxed text-slate">
                 Include the machine model, year, valve block and the quantity you
                 need. A photo of the old part helps us confirm the fitment.
               </p>
@@ -118,7 +118,7 @@ export default function ContactPage() {
                   href={whatsappHref(
                     "Hello SSE, I would like to enquire about a part.",
                   )}
-                  variant="outline"
+                  variant="whatsapp"
                 >
                   WhatsApp us
                 </ButtonLink>

@@ -126,12 +126,12 @@ export default function AboutPage() {
         <Container>
           <div className="grid grid-cols-4 gap-x-4 gap-y-12 md:grid-cols-8 md:gap-x-6 lg:grid-cols-12 lg:gap-x-8">
             <div className="col-span-4 md:col-span-8 lg:col-span-7">
-              <p className="text-xl leading-relaxed tracking-[-0.01em] text-navy/85 md:text-2xl">
+              <p className="text-xl leading-relaxed tracking-[-0.01em] text-slate md:text-2xl">
                 We make the hydraulic parts that keep backhoe loaders and
                 excavators working — the spools that steer oil inside the
                 control valve, and the seals, shafts and levers around them.
               </p>
-              <p className="mt-6 max-w-xl text-sm leading-relaxed text-navy/65 md:text-base">
+              <p className="mt-6 max-w-xl text-base leading-relaxed text-slate md:text-base">
                 We specialise in precision-engineered hydraulic spools, seal kits
                 of every type, ram cylinder seal kits, gear lever sets, slew
                 plunger bolts, stub axle shafts, pump gear shafts, turret washers,
@@ -140,7 +140,7 @@ export default function AboutPage() {
                 JCB, L&amp;T, Escorts, Terex, Bull, Caterpillar and Mahindra
                 machines.
               </p>
-              <p className="mt-4 max-w-xl text-sm leading-relaxed text-navy/65 md:text-base">
+              <p className="mt-4 max-w-xl text-base leading-relaxed text-slate md:text-base">
                 With a strong supply network across India — including Rajasthan,
                 Maharashtra, Bihar, Bengaluru and the South — we are committed to
                 consistent quality, precision and dependable service, and we aim
@@ -153,15 +153,15 @@ export default function AboutPage() {
             </div>
 
             <div className="col-span-4 md:col-span-8 lg:col-span-4 lg:col-start-9">
-              <h2 className="text-xs font-bold uppercase tracking-[0.16em] text-muted">What we do</h2>
+              <h2 className="heading-subsection text-navy">What we do</h2>
               <ol className="mt-4 grid gap-6 sm:grid-cols-3 lg:grid-cols-1">
                 {work.map((step, index) => (
                   <li key={step.title} className="border-t-2 border-accent pt-3">
-                    <h3 className="text-[15px] font-bold text-navy">
-                      <span className="mr-2 text-accent">{String(index + 1).padStart(2, "0")}</span>
+                    <h3 className="heading-subsection text-navy">
+                      <span className="mr-2 text-accent-dark">{String(index + 1).padStart(2, "0")}</span>
                       {step.title}
                     </h3>
-                    <p className="mt-1.5 text-sm leading-relaxed text-navy/65">{step.body}</p>
+                    <p className="mt-1.5 text-base leading-relaxed text-slate">{step.body}</p>
                   </li>
                 ))}
               </ol>
@@ -180,7 +180,7 @@ export default function AboutPage() {
               <h2 className="display mt-4 text-[clamp(30px,3.4vw,50px)] font-extrabold leading-[1.02] text-navy">
                 Made for every brand we serve.
               </h2>
-              <p className="mt-4 max-w-md text-sm leading-relaxed text-navy/65 md:text-base">
+              <p className="mt-4 max-w-md text-base leading-relaxed text-slate md:text-base">
                 Spools we manufacture for JCB, L&amp;T, Escorts, Terex,
                 Caterpillar and Mahindra machines — explore the latest
                 catalogue views and full fitment details.
@@ -225,8 +225,8 @@ export default function AboutPage() {
                         <p className="display text-[clamp(26px,2.4vw,36px)] font-extrabold leading-[1.05] text-navy">
                           {item.brand}
                         </p>
-                        <p className="mt-2 text-sm text-navy/65 md:text-base">{item.part}</p>
-                        <span className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-navy group-hover:text-accent">
+                        <p className="mt-2 text-sm text-slate md:text-base">{item.part}</p>
+                        <span className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-navy group-hover:text-accent-dark">
                           View part
                           <span aria-hidden="true" className="transition-transform group-hover:translate-x-1">→</span>
                         </span>
@@ -251,11 +251,11 @@ export default function AboutPage() {
 
           <div className="mt-12 grid grid-cols-4 gap-x-4 gap-y-10 md:mt-16 md:grid-cols-8 md:gap-x-6 lg:grid-cols-12 lg:gap-x-8">
             <div className="col-span-4 lg:col-span-5">
-              <p className="text-lg leading-relaxed text-navy/75 md:text-xl">
+              <p className="text-lg leading-relaxed text-slate md:text-xl">
                 Every listing carries the machine, model, year range, valve block
                 and pack size, so the part you order is the part that fits.
               </p>
-              <p className="mt-4 max-w-md text-sm leading-relaxed text-navy/60">
+              <p className="mt-4 max-w-md text-base leading-relaxed text-slate">
                 If a part is missing from the catalogue, send a photo of the old
                 part with the machine details. We will identify it and confirm
                 availability.
@@ -284,11 +284,11 @@ export default function AboutPage() {
           <ol className="mt-12 grid grid-cols-1 gap-x-8 gap-y-8 sm:grid-cols-2 md:mt-16 lg:grid-cols-3">
             {reasons.map((reason, index) => (
               <li key={reason.title} className="border-t border-navy/20 pt-4">
-                <p className="text-xs font-bold tracking-[0.14em] text-accent">
+                <p className="text-xs font-bold tracking-[0.14em] text-accent-dark">
                   {String(index + 1).padStart(2, "0")}
                 </p>
-                <h3 className="mt-3 text-lg font-semibold tracking-[-0.02em]">{reason.title}</h3>
-                <p className="mt-2 text-sm leading-relaxed text-navy/60">{reason.body}</p>
+                <h3 className="mt-3 heading-subsection tracking-[-0.02em]">{reason.title}</h3>
+                <p className="mt-2 text-base leading-relaxed text-slate">{reason.body}</p>
               </li>
             ))}
           </ol>
@@ -309,7 +309,7 @@ export default function AboutPage() {
               {range.map((item) => (
                 <li
                   key={item}
-                  className="flex items-start gap-3 border-b border-navy/10 py-3.5 text-[15px] text-navy/80"
+                  className="flex items-start gap-3 border-b border-navy/10 py-3.5 text-[15px] text-slate"
                 >
                   <span aria-hidden="true" className="mt-[9px] h-1.5 w-1.5 flex-none rounded-full bg-accent" />
                   {item}
@@ -351,10 +351,10 @@ export default function AboutPage() {
                 <p className="text-xs font-bold tracking-[0.14em] text-muted">
                   {String(index + 1).padStart(2, "0")}
                 </p>
-                <h3 className="mt-3 text-lg font-medium tracking-[-0.02em]">
+                <h3 className="mt-3 heading-subsection tracking-[-0.02em]">
                   {principle.title}
                 </h3>
-                <p className="mt-2 text-sm leading-relaxed text-navy/60">
+                <p className="mt-2 text-base leading-relaxed text-slate">
                   {principle.body}
                 </p>
               </div>

@@ -13,7 +13,7 @@ export function SupportPanel() {
           <span className="display shrink-0 text-5xl font-extrabold leading-none text-accent md:text-6xl">24/7</span>
           <div className="sm:border-l sm:border-white/20 sm:pl-5">
             <h2 className="text-lg font-bold">Support, whenever you need it.</h2>
-            <p className="mt-2 max-w-[38ch] text-sm leading-relaxed text-white/75">
+            <p className="mt-2 max-w-[38ch] text-sm leading-relaxed text-on-dark">
               Need the right part? Call us or send your machine details on WhatsApp.
             </p>
           </div>
@@ -22,14 +22,14 @@ export function SupportPanel() {
           <a href={telHref} className="group flex items-center gap-3 rounded-xl border border-white/20 px-4 py-4 transition-colors hover:bg-white/10 active:bg-white/15 motion-reduce:transition-none">
             <PhoneIcon size={22} className="shrink-0 text-accent" />
             <span>
-              <span className="block text-xs text-white/70">Call our team</span>
+              <span className="block text-xs text-on-dark">Call our team</span>
               <span className="mt-1 block whitespace-nowrap text-base font-semibold">{site.phone}</span>
             </span>
           </a>
           <a href={whatsappHref()} target="_blank" rel="noreferrer" className="group flex items-center gap-3 rounded-xl border border-white/20 px-4 py-4 transition-colors hover:bg-white/10 active:bg-white/15 motion-reduce:transition-none">
             <WhatsAppIcon size={22} className="shrink-0 text-accent" />
             <span>
-              <span className="block text-xs text-white/70">WhatsApp us</span>
+              <span className="block text-xs text-on-dark">WhatsApp us</span>
               <span className="mt-1 block whitespace-nowrap text-base font-semibold">{whatsappDisplay}</span>
             </span>
           </a>

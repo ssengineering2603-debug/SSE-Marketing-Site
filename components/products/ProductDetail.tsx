@@ -2,7 +2,7 @@ import { ProductGallery } from "@/components/products/ProductGallery";
 import { ButtonLink } from "@/components/ui/Button";
 import { CheckIcon } from "@/components/ui/Icons";
 import { getCategoryName } from "@/data/categories";
-import { formatFitment } from "@/lib/format";
+import { ProductFitment } from "@/components/products/ProductFitment";
 import { productWhatsappHref, quoteHref } from "@/lib/links";
 import { getPartType, getSpecRows } from "@/lib/product-content";
 import type { Product } from "@/lib/products";
@@ -27,18 +27,16 @@ export function ProductDetail({ product, priority = false }: { product: Product;
         <p className="text-sm font-semibold text-muted">
           {getCategoryName(product.category)} · {getPartType(product)}
         </p>
-        <h1 className="display mt-2 text-[clamp(28px,2.8vw,42px)] font-extrabold leading-[1.02]">{product.name}</h1>
-        <p className="mt-3 text-[15px] text-slate">
+        <h1 className="heading-page mt-2 [overflow-wrap:anywhere]">{product.name}</h1>
+        <p className="mt-3 text-base text-slate">
           Part number: <strong className="font-mono font-bold text-navy">{product.part_number || "Confirmed on enquiry"}</strong>
         </p>
-        <p className="mt-2 flex items-start gap-2 text-[15px] text-slate">
-          <CheckIcon size={16} strokeWidth={2.4} className="mt-[3px] flex-none text-[#1a8f4c]" />
-          <span>
-            Fits <strong className="font-semibold text-navy">{formatFitment(product)}</strong>
-          </span>
-        </p>
+        <section className="mt-5 rounded-card border border-line bg-white p-5">
+          <h2 className="heading-subsection mb-3">Compatibility</h2>
+          <ProductFitment product={product} />
+        </section>
 
-        <div className="mt-6 grid gap-3 border-t border-navy/10 pt-6 sm:grid-cols-2">
+        <div className="mt-6 grid gap-3 border-t border-navy/10 pt-6 xl:grid-cols-2">
           <ButtonLink
             href={productWhatsappHref(product.part_number, product.name)}
             variant="whatsapp"
@@ -57,28 +55,28 @@ export function ProductDetail({ product, priority = false }: { product: Product;
             "Dealer & bulk rates",
           ].map((point) => (
             <li key={point} className="flex items-center gap-1.5">
-              <CheckIcon size={13} strokeWidth={2.4} className="text-navy/50" />
+              <CheckIcon size={13} strokeWidth={2.4} className="text-slate" />
               {point}
             </li>
           ))}
         </ul>
 
-        <p className="mt-6 text-[15px] leading-[1.7] text-[#34405C]">
+        <p className="mt-6 text-base leading-relaxed text-slate">
           {product.description}{" "}
-          <a href="#description" className="font-semibold text-navy underline decoration-accent decoration-2 underline-offset-4 hover:text-accent">
+          <a href="#description" className="font-semibold text-navy underline decoration-accent-dark decoration-2 underline-offset-4 hover:text-accent-dark">
             Read more
           </a>
         </p>
 
-        <h2 className="mt-7 border-b border-navy/10 pb-3 text-lg font-bold">Specifications</h2>
+        <h2 className="heading-subsection mt-7 border-b border-line pb-3">Specifications</h2>
         <dl className="mt-1">
           {specs.map((spec) => (
             <div
               key={spec.label}
-              className="grid grid-cols-[150px_minmax(0,1fr)] gap-4 border-b border-navy/[0.06] py-2.5 text-sm max-[420px]:grid-cols-[120px_minmax(0,1fr)]"
+              className="grid gap-1 border-b border-line py-3 text-base [overflow-wrap:anywhere] sm:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] sm:gap-4"
             >
-              <dt className="text-muted">{spec.label}</dt>
-              <dd className="font-semibold">{spec.value}</dd>
+              <dt className="font-medium text-slate">{spec.label}</dt>
+              <dd className="font-bold">{spec.value}</dd>
             </div>
           ))}
         </dl>

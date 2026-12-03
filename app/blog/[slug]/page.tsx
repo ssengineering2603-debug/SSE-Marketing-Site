@@ -54,7 +54,7 @@ export default async function BlogPostPage({ params }: Props) {
           { label: post.title },
         ]}
       >
-        <p className="mt-6 text-[13px] font-bold uppercase tracking-[0.14em] text-white/70">
+        <p className="mt-6 text-[13px] font-bold uppercase tracking-[0.14em] text-on-dark">
           {post.category} · {post.readingTime} read
         </p>
       </PageHeader>
@@ -68,7 +68,7 @@ export default async function BlogPostPage({ params }: Props) {
                   return (
                     <h2
                       key={index}
-                      className="mt-10 text-2xl font-medium tracking-[-0.03em] first:mt-0"
+                      className="mt-10 text-2xl font-medium  first:mt-0"
                     >
                       {block.text}
                     </h2>
@@ -79,7 +79,7 @@ export default async function BlogPostPage({ params }: Props) {
                   return (
                     <ul
                       key={index}
-                      className="mt-5 list-disc space-y-2 pl-5 text-base leading-relaxed text-navy/75 marker:text-accent"
+                      className="mt-5 list-disc space-y-2 pl-5 text-base leading-relaxed text-slate marker:text-accent"
                     >
                       {block.items.map((item) => (
                         <li key={item}>{item}</li>
@@ -91,7 +91,7 @@ export default async function BlogPostPage({ params }: Props) {
                 return (
                   <p
                     key={index}
-                    className="mt-5 text-base leading-relaxed text-navy/75 first:mt-0"
+                    className="mt-5 text-base leading-relaxed text-slate first:mt-0"
                   >
                     {block.text}
                   </p>
@@ -100,7 +100,7 @@ export default async function BlogPostPage({ params }: Props) {
             </div>
 
             <div className="mt-10 flex flex-col gap-4 border-t border-navy/20 pt-6 sm:flex-row sm:items-center sm:justify-between">
-              <p className="max-w-md text-sm leading-relaxed text-navy/60">
+              <p className="max-w-md text-base leading-relaxed text-slate">
                 Still unsure? Send a photo of the old part on WhatsApp and we
                 will identify it.
               </p>
@@ -121,16 +121,16 @@ export default async function BlogPostPage({ params }: Props) {
               <p className="text-xs font-bold uppercase tracking-[0.16em] text-muted">
                 {post.category}
               </p>
-              <p className="mt-3 text-sm text-navy/70">
+              <p className="mt-3 text-sm text-slate">
                 <time dateTime={post.date}>{formatDate(post.date)}</time>
               </p>
-              <p className="mt-1 text-sm text-navy/70">{post.readingTime} read</p>
-              <p className="mt-1 text-sm text-navy/70">{post.author}</p>
+              <p className="mt-1 text-sm text-slate">{post.readingTime} read</p>
+              <p className="mt-1 text-sm text-slate">{post.author}</p>
             </div>
 
             <div className="mt-6 border border-line bg-paper p-5">
               <p className="text-sm font-medium">Need this part?</p>
-              <p className="mt-2 text-sm leading-relaxed text-navy/60">
+              <p className="mt-2 text-base leading-relaxed text-slate">
                 Send the machine, year and valve block. We will confirm the
                 fitment and the pack size.
               </p>
@@ -150,7 +150,7 @@ export default async function BlogPostPage({ params }: Props) {
         <div className="border-t border-line bg-paper">
           <Container className="py-12 md:py-16">
             <div className="flex items-end justify-between gap-6">
-              <h2 className="text-2xl font-medium tracking-[-0.03em] sm:text-3xl">
+              <h2 className="text-2xl font-medium  sm:text-3xl">
                 More notes
               </h2>
               <ArrowLink href="/blog">All notes</ArrowLink>
@@ -165,7 +165,7 @@ export default async function BlogPostPage({ params }: Props) {
                   <p className="text-xs font-bold uppercase tracking-[0.16em] text-muted">
                     {item.category} · {formatDate(item.date)}
                   </p>
-                  <h3 className="mt-3 text-lg font-medium leading-snug tracking-[-0.02em] group-hover:underline group-hover:decoration-accent group-hover:underline-offset-4">
+                  <h3 className="mt-3 heading-subsection leading-snug tracking-[-0.02em] group-hover:underline group-hover:decoration-accent group-hover:underline-offset-4">
                     {item.title}
                   </h3>
                 </Link>

@@ -48,7 +48,7 @@ export default function BlogPage() {
                   <h2 className="text-xl font-medium leading-snug tracking-[-0.025em] group-hover:underline group-hover:decoration-accent group-hover:underline-offset-4 sm:text-2xl">
                     {post.title}
                   </h2>
-                  <p className="mt-2 max-w-2xl text-sm leading-relaxed text-navy/60">
+                  <p className="mt-2 max-w-2xl text-base leading-relaxed text-slate">
                     {post.excerpt}
                   </p>
                 </div>
@@ -70,7 +70,7 @@ export default function BlogPage() {
         </div>
 
         <div className="mt-12 flex flex-col gap-4 border-t border-line pt-8 sm:flex-row sm:items-center sm:justify-between">
-          <p className="max-w-lg text-sm leading-relaxed text-navy/60">
+          <p className="max-w-lg text-base leading-relaxed text-slate">
             Have a fitment question that is not covered here? Send us the
             machine details and a photo of the old part.
           </p>

@@ -26,7 +26,7 @@ export default function GalleryPage() {
         <GalleryGrid />
 
         <div className="mt-12 flex flex-col gap-4 border-t border-line pt-8 sm:flex-row sm:items-center sm:justify-between">
-          <p className="max-w-lg text-sm leading-relaxed text-navy/60">
+          <p className="max-w-lg text-base leading-relaxed text-slate">
             Product photography is being updated. Ask for current photos of a
             specific part before you order.
           </p>
