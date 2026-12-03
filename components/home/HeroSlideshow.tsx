@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState, type ReactNode } from "react";
+import { useState, type ReactNode } from "react";
 import { cn } from "@/lib/cn";
 
 type Source = { src: string; srcSet?: string; width: number; height: number };
@@ -11,66 +11,6 @@ export type HeroSlide = {
   caption: string;
 };
 
-const INTERVAL_MS = 6000;
-
-/** Crossfading photos, with desktop-only zoom and parallax. */
-export function HeroSlides({ slides, active }: { slides: HeroSlide[]; active: number }) {
-  return (
-    <div className="absolute inset-0 md:hero-parallax md:-top-[2%] motion-reduce:animate-none">
-      {slides.map((slide, index) => {
-        const on = index === active;
-        return (
-          <div
-            key={slide.desktop.src}
-            aria-hidden={on ? undefined : "true"}
-            className={cn(
-              "absolute inset-0 transition-opacity duration-[1400ms] ease-in-out motion-reduce:transition-none",
-              on ? "opacity-100" : "opacity-0",
-            )}
-          >
-            {/* eslint-disable-next-line @next/next/no-img-element -- Optimized src and srcSet come from getImageProps in Hero.tsx. */}
-            <img
-              src={slide.desktop.src}
-              srcSet={slide.desktop.srcSet}
-              sizes="100vw"
-              alt={on ? slide.alt : ""}
-              width={slide.desktop.width}
-              height={slide.desktop.height}
-              loading={index === 0 ? "eager" : "lazy"}
-              fetchPriority={index === 0 ? "high" : "low"}
-              decoding="async"
-              className={cn(
-                "h-full w-full object-contain object-center transition-transform duration-[7000ms] ease-out md:object-cover motion-reduce:transition-none",
-                on ? "md:scale-[1.08]" : "scale-100",
-              )}
-            />
-          </div>
-        );
-      })}
-    </div>
-  );
-}
-
-/** Advances the background photos every few seconds. */
-export function useSlideshow(count: number, paused: boolean) {
-  const [active, setActive] = useState(0);
-
-  useEffect(() => {
-    if (paused || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    const timer = window.setInterval(() => {
-      if (document.visibilityState === "visible") {
-        setActive((value) => (value + 1) % count);
-      }
-    }, INTERVAL_MS);
-    return () => window.clearInterval(timer);
-  }, [count, paused]);
-
-  return active;
-}
-
-/**
- * Photos lead below the header on mobile; a photo backdrop on desktop.
- */
 export function HeroStage({
   slides,
   children,
@@ -78,33 +18,56 @@ export function HeroStage({
   slides: HeroSlide[];
   children: ReactNode;
 }) {
-  const [paused, setPaused] = useState(false);
-  const active = useSlideshow(slides.length, paused);
+  const [active, setActive] = useState(0);
 
   return (
-    <div className="hero-frame">
-      <section
-        aria-label="Featured"
-        className="hero-stage relative flex flex-col overflow-hidden bg-cream text-navy md:block md:bg-ink md:text-white"
-      >
-        <div className="relative mt-[82px] aspect-[3/2] w-full shrink-0 overflow-hidden md:absolute md:inset-0 md:mt-0 md:aspect-auto">
-          <HeroSlides slides={slides} active={active} />
+    <section
+      aria-label="Featured"
+      className="grid bg-cream pt-[82px] text-navy lg:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)]"
+    >
+      <div className="relative flex flex-col">
+        <div className="relative aspect-[3/2] lg:aspect-auto lg:flex-1">
+          {slides.map((slide, index) => (
+            // Optimized src and srcSet come from getImageProps in Hero.tsx.
+            // eslint-disable-next-line @next/next/no-img-element
+            <img
+              key={slide.desktop.src}
+              src={slide.desktop.src}
+              srcSet={slide.desktop.srcSet}
+              sizes="(min-width: 1024px) 54vw, 100vw"
+              alt={index === active ? slide.alt : ""}
+              aria-hidden={index !== active}
+              width={slide.desktop.width}
+              height={slide.desktop.height}
+              loading={index === 0 ? "eager" : "lazy"}
+              fetchPriority={index === 0 ? "high" : "low"}
+              className={cn(
+                "absolute inset-0 h-full w-full object-contain transition-opacity duration-500 motion-reduce:transition-none lg:object-cover",
+                index === active ? "opacity-100" : "opacity-0",
+              )}
+            />
+          ))}
         </div>
-        <div className="relative mx-auto flex w-full max-w-site flex-1 flex-col px-gutter pb-8 pt-6 md:h-full md:pb-[clamp(24px,4vh,40px)] md:pt-28">
-          <div className="relative isolate flex flex-1 flex-col items-center justify-center text-center">
-            <div aria-hidden="true" className="hero-copy-shade" />
-            {children}
+        <div role="group" aria-label="Select hero photo" className="flex justify-center lg:absolute lg:inset-x-0 lg:bottom-3">
+          <div className="flex rounded-full bg-cream px-2">
+            {slides.map((slide, index) => (
+              <button
+                key={slide.desktop.src}
+                type="button"
+                aria-label={`Show photo ${index + 1}: ${slide.caption}`}
+                aria-pressed={index === active}
+                onClick={() => setActive(index)}
+                className="grid h-11 w-11 place-items-center rounded-full"
+              >
+                <span className={cn("h-2.5 rounded-full border border-navy", index === active ? "w-5 bg-navy" : "w-2.5")} />
+              </button>
+            ))}
           </div>
-          <button
-            type="button"
-            aria-pressed={paused}
-            onClick={() => setPaused(!paused)}
-            className="mt-4 min-h-11 self-center rounded-md border border-control bg-white px-3 text-sm font-semibold text-navy hover:bg-sand md:border-on-dark md:bg-ink md:text-on-dark md:hover:bg-navy motion-reduce:hidden md:absolute md:bottom-4 md:right-5"
-          >
-            Pause slideshow
-          </button>
         </div>
-      </section>
-    </div>
+      </div>
+      <div className="flex min-w-0 flex-col items-center justify-center px-gutter pb-8 pt-3 text-center lg:py-14">
+        {children}
+      </div>
+    </section>
   );
 }

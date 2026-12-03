@@ -64,52 +64,6 @@
 }
 
 @layer components {
-  /* Inset the desktop slideshow and let the mobile photo span the screen. */
-  .site-shell:has(.hero-frame) {
-    --hero-frame-gap: clamp(10px, 1.5vw, 24px);
-  }
-
-  .hero-frame {
-    padding: var(--hero-frame-gap);
-    background: #fff;
-  }
-
-  .hero-stage {
-    height: calc(100svh - 2 * var(--hero-frame-gap));
-    min-height: 640px;
-    max-height: 1000px;
-    border-radius: clamp(20px, 2.5vw, 40px);
-  }
-
-  .hero-copy-shade {
-    display: none;
-  }
-
-  @media (min-width: 768px) {
-    .hero-copy-shade {
-      display: block;
-      position: absolute;
-      z-index: -1;
-      inset: -3rem max(-4rem, calc((100% - 68rem) / 2)) -2rem;
-      pointer-events: none;
-      background: radial-gradient(ellipse closest-side, rgb(0 0 0 / 86%) 70%, rgb(0 0 0 / 60%) 84%, transparent 100%);
-    }
-
-    .hero-stage :focus-visible {
-      outline-color: var(--acc);
-    }
-  }
-
-  @media (max-width: 767px) {
-    .hero-frame { padding: 0; }
-    .hero-stage {
-      height: auto;
-      min-height: 0;
-      max-height: none;
-      border-radius: 0;
-    }
-  }
-
   /* Display headings and shared text scales */
   .display {
     font-family: var(--font-display), "Arial Narrow", sans-serif;
