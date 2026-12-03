@@ -167,6 +167,34 @@ export default function AboutPage() {
               </ol>
             </div>
           </div>
+
+          <div className="mt-16 grid items-center gap-8 border-t border-line pt-12 lg:grid-cols-[minmax(0,1fr)_minmax(220px,280px)]">
+            <div className="max-w-2xl">
+              <p className="text-xs font-bold uppercase tracking-[0.18em] text-muted">
+                Inside the SSE workshop
+              </p>
+              <h2 className="display heading-section mt-3 text-navy">
+                Precision work, on the floor.
+              </h2>
+              <p className="mt-4 text-base leading-relaxed text-slate">
+                A short look at the machinery behind the hydraulic components
+                and aftermarket parts we make in Faridabad.
+              </p>
+            </div>
+            <figure className="mx-auto w-full max-w-[280px] lg:mx-0 lg:justify-self-end">
+              <video
+                controls
+                playsInline
+                preload="metadata"
+                poster="/videos/sse-workshop-poster.png"
+                aria-label="A look inside the SSE workshop"
+                className="aspect-[9/16] w-full rounded-panel bg-ink object-cover shadow-xl"
+              >
+                <source src="/videos/sse-workshop.mp4" type="video/mp4" />
+                Your browser does not support the video element.
+              </video>
+            </figure>
+          </div>
         </Container>
       </Section>
 
