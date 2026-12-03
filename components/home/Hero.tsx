@@ -7,7 +7,7 @@ import weldingDesktop from "@/assets/images/hero/welding-desktop.jpg";
 import weldingMobile from "@/assets/images/hero/welding-mobile.jpg";
 import { HeroStage, type HeroSlide } from "@/components/home/HeroSlideshow";
 import { ButtonLink } from "@/components/ui/Button";
-import { ArrowRightIcon } from "@/components/ui/Icons";
+import { ChevronDownIcon } from "@/components/ui/Icons";
 import { site } from "@/lib/site";
 
 function source(image: StaticImageData, alt: string, maxWidth: number) {
@@ -86,13 +86,15 @@ export function Hero() {
         </div>
         <a
           href="#products"
-          className="group mt-6 inline-flex max-w-[34ch] items-center gap-3 rounded-full border border-white/25 bg-white/5 py-2 pl-5 pr-2 text-left text-sm font-bold leading-relaxed text-white backdrop-blur-sm transition-colors duration-300 hover:border-accent hover:bg-white/10 focus-visible:border-accent motion-reduce:transition-none"
+          className="group mt-6 inline-flex max-w-[32ch] flex-col items-center gap-3 rounded-md text-center text-sm font-bold leading-relaxed text-white"
         >
-          <span>Scroll down for product catalogue and enquiry</span>
-          <span className="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-accent text-navy transition-shadow duration-300 group-hover:shadow-[0_0_20px_rgba(245,130,31,0.45)] group-focus-visible:shadow-[0_0_20px_rgba(245,130,31,0.45)] motion-reduce:transition-none">
-            <span className="motion-safe:animate-bounce motion-safe:[animation-duration:1.8s]">
-              <ArrowRightIcon size={22} className="rotate-90" />
-            </span>
+          <span className="text-shadow-hero">Scroll down for product catalogue and enquiry</span>
+          <span className="grid h-12 w-12 shrink-0 place-items-center overflow-hidden rounded-md bg-accent text-white shadow-lg transition-colors duration-200 group-hover:bg-[#de6b0d] group-focus-visible:bg-[#de6b0d] motion-reduce:transition-none">
+            <ChevronDownIcon
+              size={30}
+              strokeWidth={4}
+              className="motion-safe:animate-[scroll-down_1.6s_ease-in-out_infinite]"
+            />
           </span>
         </a>
       </HeroStage>
