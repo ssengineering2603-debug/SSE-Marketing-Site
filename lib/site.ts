@@ -6,6 +6,15 @@ const url = process.env.NEXT_PUBLIC_SITE_URL ?? "https://sse-rosy.vercel.app";
  */
 const contactPhone = process.env.NEXT_PUBLIC_CONTACT_PHONE?.trim() || "+91 00000 00000";
 const contactDigits = contactPhone.replace(/\D/g, "");
+const address = {
+  streetAddress: "FCA-125, East Chawla Colony",
+  locality: "Ballabgarh",
+  region: "Haryana",
+  postalCode: "121004",
+  country: "IN",
+  full: "FCA-125, East Chawla Colony, Ballabgarh, Faridabad, Haryana 121004, India",
+};
+const addressQuery = encodeURIComponent(address.full);
 
 export const site = {
   name: "S S Engineering",
@@ -20,16 +29,10 @@ export const site = {
   phone: contactPhone,
   phoneHref: `+${contactDigits}`,
   whatsappNumber: "917834920393",
-  address: {
-    locality: "Faridabad",
-    region: "Haryana",
-    postalCode: "121001",
-    country: "IN",
-    full: "Faridabad, Haryana 121001, India",
-  },
+  address,
   hours: "Mon–Sat · 9:30–18:30 IST",
-  mapsUrl:
-    "https://www.google.com/maps/search/?api=1&query=S+S+Engineering+Faridabad",
+  mapsUrl: `https://www.google.com/maps/search/?api=1&query=${addressQuery}`,
+  directionsUrl: `https://www.google.com/maps/dir/?api=1&destination=${addressQuery}`,
   machines: ["JCB", "L&T", "Escorts", "Terex", "Bull", "Caterpillar", "Mahindra"],
   stats: [
     { value: 7, suffix: "+", label: "Years of industry experience" },

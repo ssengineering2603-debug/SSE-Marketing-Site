@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import backhoe from "@/assets/images/hero/jcb-3dx-super-desktop.jpg";
+import { IndiaLocation } from "@/components/about/IndiaLocation";
 import { StatCounters } from "@/components/home/StatCounters";
 import { ArrowLink } from "@/components/ui/ArrowLink";
 import { Container } from "@/components/ui/Container";
@@ -171,7 +172,7 @@ export default function AboutPage() {
             </div>
           </div>
 
-          <div className="mt-16 grid items-center gap-8 border-t border-line pt-12 lg:grid-cols-[minmax(0,1fr)_minmax(220px,280px)]">
+          <div className="mt-16 grid items-center gap-8 border-t border-line pt-12 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)]">
             <div className="max-w-2xl">
               <p className="text-xs font-bold uppercase tracking-[0.18em] text-muted">
                 Inside the SSE workshop
@@ -184,19 +185,22 @@ export default function AboutPage() {
                 and aftermarket parts we make in Faridabad.
               </p>
             </div>
-            <figure className="mx-auto w-full max-w-[280px] lg:mx-0 lg:justify-self-end">
-              <video
-                controls
-                playsInline
-                preload="metadata"
-                poster="/videos/sse-workshop-poster.png"
-                aria-label="A look inside the SSE workshop"
-                className="aspect-[9/16] w-full rounded-panel bg-ink object-cover shadow-xl"
-              >
-                <source src="/videos/sse-workshop.mp4" type="video/mp4" />
-                Your browser does not support the video element.
-              </video>
-            </figure>
+            <div className="grid items-start gap-5 sm:grid-cols-2">
+              <figure className="mx-auto w-full max-w-[320px] sm:mx-0">
+                <video
+                  controls
+                  playsInline
+                  preload="metadata"
+                  poster="/videos/sse-workshop-poster.png"
+                  aria-label="A look inside the SSE workshop"
+                  className="aspect-[9/16] w-full rounded-panel bg-ink object-cover shadow-xl"
+                >
+                  <source src="/videos/sse-workshop.mp4" type="video/mp4" />
+                  Your browser does not support the video element.
+                </video>
+              </figure>
+              <IndiaLocation />
+            </div>
           </div>
         </Container>
       </Section>

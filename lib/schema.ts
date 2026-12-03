@@ -16,6 +16,7 @@ export function organizationSchema() {
     description: site.description,
     address: {
       "@type": "PostalAddress",
+      streetAddress: site.address.streetAddress,
       addressLocality: site.address.locality,
       addressRegion: site.address.region,
       postalCode: site.address.postalCode,

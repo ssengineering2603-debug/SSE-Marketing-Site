@@ -146,6 +146,9 @@ export function SiteFooter() {
                 <ContactRow icon={<PinIcon size={16} />} href={site.mapsUrl}>
                   {site.address.full}
                 </ContactRow>
+                <ContactRow icon={<PinIcon size={16} />} href={site.directionsUrl}>
+                  Get directions to our workshop
+                </ContactRow>
                 <ContactRow icon={<ClockIcon size={16} />}>{site.hours}</ContactRow>
               </ul>
             </address>
