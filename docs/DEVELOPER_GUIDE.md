@@ -108,7 +108,7 @@ To add or update a part:
 1. Copy a structurally similar record in `data/products.json`, assign a unique ID and slug, and confirm technical facts with the owner.
 2. Place final images under `public/images/products/<slug>/`; reference them as `/images/products/<slug>/<filename>` and keep labels aligned with image order.
 3. Check `lib/product-content.ts` when adding a new category or spool position; descriptions depend on these values. Add category content/artwork and machine or valve options where necessary.
-4. Edit `featuredSlugs` in `lib/products.ts` only if the homepage should feature the part. Related products are derived automatically.
+4. The homepage carousel includes every catalogue product automatically. Related products are also derived automatically.
 5. Check filtering, the detail URL, image captions, quote prefilling and WhatsApp message. Rebuild and deploy so the static route and sitemap include the record.
 
 To add journal content, follow the `Post` type in `data/posts.ts`: unique slug, title, excerpt, date, reading time, category, author and `p`, `h2` or `ul` body blocks. Article routes and sitemap entries are derived from this data.

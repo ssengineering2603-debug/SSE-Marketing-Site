@@ -9,7 +9,7 @@ import { SectionHeader } from "@/components/ui/SectionHeader";
 import { formatFitment } from "@/lib/format";
 import type { Product } from "@/lib/products";
 
-/** Dark band with a horizontally scrolling rail of product cards. */
+/** Dark band with the full catalogue in a horizontally scrolling rail. */
 export function FeaturedProducts({ products }: { products: Product[] }) {
   const railRef = useRef<HTMLDivElement>(null);
 
@@ -26,9 +26,10 @@ export function FeaturedProducts({ products }: { products: Product[] }) {
           label="From the catalogue"
           title={
             <>
-              Current <span className="text-accent">fitments.</span>
+              The full <span className="text-accent">catalogue.</span>
             </>
           }
+          intro={`${products.length} products. Use the arrows or swipe to browse.`}
           action={
             <div className="flex gap-2.5">
               <button
@@ -56,7 +57,7 @@ export function FeaturedProducts({ products }: { products: Product[] }) {
         <div
           ref={railRef}
           role="region"
-          aria-label="Featured products"
+          aria-label="Full product catalogue"
           tabIndex={0}
           className="no-scrollbar flex snap-x snap-mandatory scroll-pl-1 gap-5 overflow-x-auto pb-2"
         >
