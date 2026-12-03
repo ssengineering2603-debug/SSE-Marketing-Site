@@ -7,6 +7,7 @@ import weldingDesktop from "@/assets/images/hero/welding-desktop.jpg";
 import weldingMobile from "@/assets/images/hero/welding-mobile.jpg";
 import { HeroStage, type HeroSlide } from "@/components/home/HeroSlideshow";
 import { ButtonLink } from "@/components/ui/Button";
+import { ArrowRightIcon } from "@/components/ui/Icons";
 import { site } from "@/lib/site";
 
 function source(image: StaticImageData, alt: string, maxWidth: number) {
@@ -83,10 +84,17 @@ export function Hero() {
             Get a quote
           </ButtonLink>
         </div>
-        <p className="text-shadow-hero mt-6 max-w-[32ch] text-sm font-bold leading-relaxed text-white">
-          Scroll down for product catalogue and enquiry
-          <span aria-hidden="true" className="mt-1 block text-xl">↓</span>
-        </p>
+        <a
+          href="#products"
+          className="group mt-6 inline-flex max-w-[34ch] items-center gap-3 rounded-full border border-white/25 bg-white/5 py-2 pl-5 pr-2 text-left text-sm font-bold leading-relaxed text-white backdrop-blur-sm transition-colors duration-300 hover:border-accent hover:bg-white/10 focus-visible:border-accent motion-reduce:transition-none"
+        >
+          <span>Scroll down for product catalogue and enquiry</span>
+          <span className="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-accent text-navy transition-shadow duration-300 group-hover:shadow-[0_0_20px_rgba(245,130,31,0.45)] group-focus-visible:shadow-[0_0_20px_rgba(245,130,31,0.45)] motion-reduce:transition-none">
+            <span className="motion-safe:animate-bounce motion-safe:[animation-duration:1.8s]">
+              <ArrowRightIcon size={22} className="rotate-90" />
+            </span>
+          </span>
+        </a>
       </HeroStage>
     </>
   );
