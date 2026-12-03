@@ -80,7 +80,7 @@ export function Hero() {
           for backhoe loaders &amp; excavators. Built to high quality standards.
         </p>
         <div className="mt-9 flex flex-wrap justify-center gap-3">
-          <ButtonLink href="#finder" variant="light">
+          <ButtonLink href="/products?category=spool-valves" variant="light">
             Find your spool
           </ButtonLink>
           <ButtonLink href="/quote" variant="ghost">

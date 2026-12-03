@@ -92,12 +92,3 @@ export function getMachineCounts() {
   }));
 }
 
-export function getYears(): number[] {
-  const years = products
-    .map((product) => product.year_from)
-    .filter((year): year is number => year !== null);
-  const min = Math.min(...years, 2005);
-  const max = new Date().getFullYear();
-  return Array.from({ length: max - min + 1 }, (_, index) => max - index);
-}
-

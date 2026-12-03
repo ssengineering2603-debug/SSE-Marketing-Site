@@ -6,7 +6,6 @@ import { FeaturedProducts } from "@/components/home/FeaturedProducts";
 import { Hero } from "@/components/home/Hero";
 import { ProductRange } from "@/components/home/ProductRange";
 import { Quality } from "@/components/home/Quality";
-import { SpoolFinder } from "@/components/home/SpoolFinder";
 import { pageMetadata } from "@/lib/seo";
 import { getFeaturedProducts } from "@/lib/products";
 import { site } from "@/lib/site";
@@ -30,7 +29,6 @@ export default function HomePage() {
       <About />
       <ProductRange />
       <FeaturedProducts products={getFeaturedProducts()} />
-      <SpoolFinder />
       <BrandMarquee />
       <Quality />
       <Coverage />

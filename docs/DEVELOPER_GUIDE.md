@@ -36,7 +36,7 @@ The complete catalogue is small enough to filter in the browser. Product JSON is
 | `app/globals.css` | Global styles, component classes, animation and reduced-motion rules |
 | `app/api/quote/route.ts` | Server-side quotation validation and email submission |
 | `components/layout/` | Navigation, mobile menu, quick search, footer and floating contact button |
-| `components/home/` | Hero, product range, featured products, spool finder, quality and supply coverage |
+| `components/home/` | Hero, product range, featured products, quality and supply coverage |
 | `components/products/` | Catalogue, product cards, details, image gallery and descriptions |
 | `components/quote/QuoteForm.tsx` | Submission state, field errors and success message |
 | `components/gallery/GalleryGrid.tsx` | Site gallery and modal image viewer |
@@ -61,7 +61,7 @@ The complete catalogue is small enough to filter in the browser. Product JSON is
 
 | Route | Behavior |
 | --- | --- |
-| `/` | Homepage, featured parts, machine/year/valve spool finder and supply coverage |
+| `/` | Homepage, featured parts and supply coverage |
 | `/products` | Catalogue with category, machine, valve and text filters |
 | `/products/[slug]` | Product images, specifications, explanation, enquiry actions and related parts |
 | `/about` | Business background and part imagery |
@@ -73,7 +73,7 @@ The complete catalogue is small enough to filter in the browser. Product JSON is
 | `POST /api/quote` | JSON quotation submission endpoint |
 | `/sitemap.xml`, `/robots.txt` | Generated discovery metadata; robots excludes `/api/` |
 
-Catalogue query keys are `category`, `machine`, `valve`, `year` and `q`. Example: `/products?machine=JCB&valve=Husco&year=2006&q=loader`. The spool finder submits a normal GET form to this route. Catalogue changes use `history.replaceState`, so the current filters can be shared without adding a history entry for every selection.
+Catalogue query keys are `category`, `machine`, `valve`, `year` and `q`. Example: `/products?machine=JCB&valve=Husco&year=2006&q=loader`. The hero's "Find your spool" link opens `/products?category=spool-valves`. Catalogue changes use `history.replaceState`, so the current filters can be shared without adding a history entry for every selection.
 
 `lib/filters.ts` validates known category, machine and valve options on initial load. Text search requires every word to match somewhere across the name, part number, machine, model, valve block, spool position, category or description. Matching is case-insensitive and normalizes dashes. A year filter excludes records with an unknown start year; a `null` end year means onwards.
 
@@ -115,7 +115,7 @@ To add journal content, follow the `Post` type in `data/posts.ts`: unique slug, 
 
 ## Shared contact behavior
 
-`NEXT_PUBLIC_CONTACT_PHONE` feeds `lib/site.ts`. Non-digits are removed to derive the `tel:` and WhatsApp numbers; the code does not infer a country code or validate that the number is registered with WhatsApp. Supply the complete international number.
+`NEXT_PUBLIC_CONTACT_PHONE` feeds `lib/site.ts`. Non-digits are removed to derive the `tel:` number; supply the complete international number. WhatsApp uses the separate `site.whatsappNumber` value, `917834920393`, for every enquiry link through `lib/links.ts`.
 
 `lib/links.ts` creates `https://wa.me/<digits>?text=<encoded message>`. Footer links, the floating button, mobile menu and enquiry actions use this helper. Product enquiry messages include the product name and, when available, part number. Change configuration once rather than adding numbers to individual components. Missing configuration currently falls back to an unusable all-zero number; see the incident record in [operations](OPERATIONS.md#whatsapp-fix).
 

@@ -20,7 +20,7 @@ A new maintainer needs repository access and access to the correct Vercel team/p
 | Variable | Used by | Current fallback and setup |
 | --- | --- | --- |
 | `NEXT_PUBLIC_SITE_URL` | Metadata, canonical URLs, sitemap and structured data | Defaults to `https://sse-rosy.vercel.app`; set to the final canonical origin when a custom domain is connected |
-| `NEXT_PUBLIC_CONTACT_PHONE` | Footer, calls, WhatsApp and business schema | Required for usable contact links; missing/blank value becomes an all-zero placeholder |
+| `NEXT_PUBLIC_CONTACT_PHONE` | Footer, calls and business schema | Required for usable call links; missing/blank value becomes an all-zero placeholder. WhatsApp uses `site.whatsappNumber` in `lib/site.ts`. |
 | `RESEND_API_KEY` | Server-side quote API | Missing value returns `503`; keep secret and never prefix with `NEXT_PUBLIC_` |
 | `QUOTE_TO_EMAIL` | Recipient of quote emails | Defaults to `site.email`, currently the business Yahoo address |
 | `QUOTE_FROM_EMAIL` | Sender of quote emails | Defaults to `SSE Website <onboarding@resend.dev>`, a testing sender; configure an address on the verified sending domain for production |

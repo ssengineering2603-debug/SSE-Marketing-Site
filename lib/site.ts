@@ -1,7 +1,7 @@
 const url = process.env.NEXT_PUBLIC_SITE_URL ?? "https://sse-rosy.vercel.app";
 
 /**
- * Contact number for calls and WhatsApp, kept out of the repository. Set
+ * Contact number for calls, kept out of the repository. Set
  * NEXT_PUBLIC_CONTACT_PHONE (e.g. "+91 98765 43210") in Vercel and .env.local.
  */
 const contactPhone = process.env.NEXT_PUBLIC_CONTACT_PHONE?.trim() || "+91 00000 00000";
@@ -18,7 +18,7 @@ export const site = {
   email: "mavi_65@yahoo.in",
   phone: contactPhone,
   phoneHref: `+${contactDigits}`,
-  whatsappNumber: contactDigits,
+  whatsappNumber: "917834920393",
   address: {
     locality: "Faridabad",
     region: "Haryana",
@@ -40,7 +40,6 @@ export const site = {
     { label: "Home", href: "/" },
     { label: "About", href: "/about" },
     { label: "Catalogue", href: "/products" },
-    { label: "Spool finder", href: "/#finder" },
     { label: "Quality", href: "/#quality" },
     { label: "Contact", href: "/contact" },
   ],
