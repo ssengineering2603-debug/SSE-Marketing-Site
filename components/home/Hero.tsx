@@ -7,6 +7,7 @@ import weldingDesktop from "@/assets/images/hero/welding-desktop.jpg";
 import weldingMobile from "@/assets/images/hero/welding-mobile.jpg";
 import { HeroStage, type HeroSlide } from "@/components/home/HeroSlideshow";
 import { ButtonLink } from "@/components/ui/Button";
+import { ChevronDownIcon } from "@/components/ui/Icons";
 import { site } from "@/lib/site";
 
 function source(image: StaticImageData, alt: string, maxWidth: number) {
@@ -72,17 +73,30 @@ export function Hero() {
           Manufacturer &amp; supplier · {site.address.locality}
         </p>
         <p className="text-shadow-hero mx-auto mt-5 max-w-[44ch] text-[clamp(15px,1.05vw,17px)] leading-[1.65] text-white/[0.82]">
-          Hydraulic spools, seal kits and aftermarket spares for backhoe
-          loaders and excavators.
+          Precision aftermarket hydraulic spools, seal kits &amp; wiper seals
+          for backhoe loaders &amp; excavators. Built to high quality standards.
         </p>
         <div className="mt-9 flex flex-wrap justify-center gap-3">
-          <ButtonLink href="#finder" variant="light">
+          <ButtonLink href="/products?category=spool-valves" variant="light">
             Find your spool
           </ButtonLink>
           <ButtonLink href="/quote" variant="ghost">
             Get a quote
           </ButtonLink>
         </div>
+        <a
+          href="#products"
+          className="group mt-6 inline-flex max-w-[32ch] flex-col items-center gap-3 rounded-md text-center text-sm font-bold leading-relaxed text-white"
+        >
+          <span className="text-shadow-hero">Scroll down for product catalogue and enquiry</span>
+          <span className="grid h-12 w-12 shrink-0 place-items-center overflow-hidden rounded-md bg-accent text-white shadow-lg transition-colors duration-200 group-hover:bg-[#de6b0d] group-focus-visible:bg-[#de6b0d] motion-reduce:transition-none">
+            <ChevronDownIcon
+              size={30}
+              strokeWidth={4}
+              className="motion-safe:animate-[scroll-down_1.6s_ease-in-out_infinite]"
+            />
+          </span>
+        </a>
       </HeroStage>
     </>
   );

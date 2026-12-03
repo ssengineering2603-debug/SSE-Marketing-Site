@@ -40,7 +40,6 @@ export const site = {
     { label: "Home", href: "/" },
     { label: "About", href: "/about" },
     { label: "Catalogue", href: "/products" },
-    { label: "Spool finder", href: "/#finder" },
     { label: "Quality", href: "/#quality" },
     { label: "Contact", href: "/contact" },
   ],

@@ -5,7 +5,7 @@ type Tone = "light" | "dark" | "accent";
 
 const tones: Record<Tone, string> = {
   light: "text-muted",
-  dark: "text-white/70",
+  dark: "text-on-dark",
   accent: "text-navy [--eyebrow-rule:theme(colors.navy)]",
 };
 

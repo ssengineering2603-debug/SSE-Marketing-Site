@@ -58,9 +58,9 @@ export function MediaFrame({
         <span className="ph-empty">
           <ProductArt
             category={category}
-            className={cn("ph-art", large ? "w-[78%] text-white/50" : "w-[72%]")}
+            className={cn("ph-art", large ? "w-[78%] text-on-dark" : "w-[72%]")}
           />
-          <span className="inline-flex items-center gap-[7px] rounded-full border border-white/[0.12] bg-white/[0.08] px-[11px] py-1.5 text-[11.5px] font-semibold tracking-[0.04em] text-white/75">
+          <span className="inline-flex items-center gap-[7px] rounded-full border border-white/[0.12] bg-white/[0.08] px-[11px] py-1.5 text-[11.5px] font-semibold tracking-[0.04em] text-on-dark">
             <CameraIcon size={14} />
             Photo coming soon
           </span>

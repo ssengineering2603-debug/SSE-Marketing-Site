@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Archivo } from "next/font/google";
+import { Barlow_Semi_Condensed, Inter } from "next/font/google";
 import "./globals.css";
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import { SiteHeader } from "@/components/layout/SiteHeader";
@@ -8,10 +8,15 @@ import { JsonLd } from "@/components/ui/JsonLd";
 import { organizationSchema, websiteSchema } from "@/lib/schema";
 import { site } from "@/lib/site";
 
-// Variable width axis powers the condensed `.display` headings (font-stretch: 72%).
-const sans = Archivo({
+const display = Barlow_Semi_Condensed({
   subsets: ["latin"],
-  axes: ["wdth"],
+  weight: ["700", "800"],
+  variable: "--font-display",
+  display: "swap",
+});
+
+const sans = Inter({
+  subsets: ["latin"],
   variable: "--font-sans",
   display: "swap",
 });
@@ -83,7 +88,7 @@ export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en-IN" className={sans.variable}>
+    <html lang="en-IN" className={`${sans.variable} ${display.variable}`}>
       <body>
         <a
           href="#main"
