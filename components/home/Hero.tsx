@@ -52,26 +52,26 @@ export function Hero() {
         <h1 className="display heading-hero">
           Precision engineering.
           <br />
-          <span className="text-accent">Reliable performance.</span>
+          <span className="text-accent-dark md:text-accent">Reliable performance.</span>
         </h1>
-        <p className="mt-4 flex items-center gap-3 text-sm font-semibold text-on-dark before:h-px before:w-6 before:shrink-0 before:bg-accent after:h-px after:w-6 after:shrink-0 after:bg-accent md:mt-6">
+        <p className="mt-4 flex items-center gap-3 text-sm font-semibold text-slate md:text-on-dark before:h-px before:w-6 before:shrink-0 before:bg-accent after:h-px after:w-6 after:shrink-0 after:bg-accent md:mt-6">
           Manufacturer &amp; supplier · {site.address.locality}
         </p>
-        <p className="mx-auto mt-4 max-w-[38rem] text-base leading-relaxed text-on-dark md:mt-5 md:text-lg">
-          Precision aftermarket <strong className="font-semibold text-white">hydraulic spools, seal kits &amp; wiper seals</strong>{" "}
+        <p className="mx-auto mt-4 max-w-[38rem] text-base leading-relaxed text-slate md:mt-5 md:text-on-dark md:text-lg">
+          Precision aftermarket <strong className="font-semibold text-navy md:text-white">hydraulic spools, seal kits &amp; wiper seals</strong>{" "}
           for backhoe loaders &amp; excavators. Built to high quality standards.
         </p>
         <div className="mt-6 flex flex-wrap justify-center gap-3 md:mt-9">
-          <ButtonLink href="/products?category=spool-valves" variant="light">
+          <ButtonLink href="/products?category=spool-valves" variant="light" className="max-md:!border-control">
             Find your spool
           </ButtonLink>
-          <ButtonLink href="/quote" variant="ghost">
+          <ButtonLink href="/quote" variant="ghost" className="max-md:!border-control max-md:!text-navy">
             Get a quote
           </ButtonLink>
         </div>
         <a
           href="#products"
-          className="group mt-6 inline-flex max-w-[32ch] flex-col items-center gap-3 rounded-md text-center text-base font-bold leading-relaxed text-white"
+          className="group mt-6 inline-flex max-w-[32ch] flex-col items-center gap-3 rounded-md text-center text-base font-bold leading-relaxed text-navy md:text-white"
         >
           <span>Explore our catalogue</span>
           <span className="grid h-12 w-12 shrink-0 place-items-center overflow-hidden rounded-md bg-accent text-navy shadow-lg transition-colors duration-200 group-hover:bg-[#de6b0d] group-focus-visible:bg-[#de6b0d] motion-reduce:transition-none">

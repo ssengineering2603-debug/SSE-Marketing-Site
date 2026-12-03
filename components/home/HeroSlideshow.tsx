@@ -85,22 +85,21 @@ export function HeroStage({
     <div className="hero-frame">
       <section
         aria-label="Featured"
-        className="hero-stage on-dark relative flex flex-col overflow-hidden bg-ink text-white md:block"
+        className="hero-stage relative flex flex-col overflow-hidden bg-cream text-navy md:block md:bg-ink md:text-white"
       >
-        <div className="relative mt-24 aspect-[3/2] w-full shrink-0 overflow-hidden md:absolute md:inset-0 md:mt-0 md:aspect-auto">
+        <div className="relative mt-[82px] aspect-[3/2] w-full shrink-0 overflow-hidden md:absolute md:inset-0 md:mt-0 md:aspect-auto">
           <HeroSlides slides={slides} active={active} />
         </div>
-        <div
-          aria-hidden="true"
-          className="absolute inset-0 hidden bg-[linear-gradient(90deg,rgba(9,19,45,0.34),rgba(9,19,45,0.87)_20%,rgba(9,19,45,0.87)_80%,rgba(9,19,45,0.34))] md:block"
-        />
         <div className="relative mx-auto flex w-full max-w-site flex-1 flex-col px-gutter pb-8 pt-6 md:h-full md:pb-[clamp(24px,4vh,40px)] md:pt-28">
-          <div className="flex flex-1 flex-col items-center justify-center text-center">{children}</div>
+          <div className="relative isolate flex flex-1 flex-col items-center justify-center text-center">
+            <div aria-hidden="true" className="hero-copy-shade" />
+            {children}
+          </div>
           <button
             type="button"
             aria-pressed={paused}
             onClick={() => setPaused(!paused)}
-            className="mt-4 min-h-11 self-center rounded-md border border-on-dark bg-ink px-3 text-sm font-semibold text-on-dark hover:bg-navy motion-reduce:hidden md:absolute md:bottom-4 md:right-5"
+            className="mt-4 min-h-11 self-center rounded-md border border-control bg-white px-3 text-sm font-semibold text-navy hover:bg-sand md:border-on-dark md:bg-ink md:text-on-dark md:hover:bg-navy motion-reduce:hidden md:absolute md:bottom-4 md:right-5"
           >
             Pause slideshow
           </button>
