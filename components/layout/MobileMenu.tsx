@@ -51,7 +51,7 @@ export function MobileMenu() {
         aria-label="Open menu"
         aria-expanded={open}
         aria-controls="mobile-menu"
-        className="icbtn icbtn-light h-[46px] w-[46px] min-[1240px]:hidden"
+        className="icbtn icbtn-light h-[46px] w-[46px] min-[1081px]:hidden"
       >
         <MenuIcon size={20} />
       </button>
@@ -61,7 +61,7 @@ export function MobileMenu() {
         id="mobile-menu"
         aria-labelledby="mobile-menu-title"
         onClose={close}
-        className="m-0 h-dvh max-h-none w-full max-w-none overflow-hidden border-0 bg-ink p-0 text-white min-[1240px]:hidden"
+        className="m-0 h-dvh max-h-none w-full max-w-none overflow-hidden border-0 bg-ink p-0 text-white min-[1081px]:hidden"
       >
         <div className="flex h-dvh flex-col">
           <div className="flex h-[96px] shrink-0 items-center justify-between border-b border-white/[0.12] px-5">
@@ -85,7 +85,7 @@ export function MobileMenu() {
               {site.nav.map((item) =>
                 item.label === "Catalogue" ? (
                   <details key={item.href} className="group border-b border-white/[0.12]">
-                    <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between py-3 text-lg font-semibold">
+                    <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between py-3 text-lg font-medium">
                       Catalogue
                       <span
                         aria-hidden="true"
@@ -107,10 +107,10 @@ export function MobileMenu() {
                           key={category.slug}
                           href={`/products?category=${category.slug}`}
                           onClick={close}
-                          className="flex min-h-11 items-center justify-between gap-4 border-t border-white/[0.08] py-2 text-[15px] text-on-dark"
+                          className="flex min-h-11 items-center justify-between gap-4 border-t border-white/[0.08] py-2 text-[15px] text-white/85"
                         >
                           <span>{category.name}</span>
-                          <span className="text-xs text-on-dark">{category.index}</span>
+                          <span className="text-xs text-white/40">{category.index}</span>
                         </Link>
                       ))}
                     </div>
@@ -120,7 +120,7 @@ export function MobileMenu() {
                     key={item.href}
                     href={item.href}
                     onClick={close}
-                    className="flex min-h-14 items-center border-b border-white/[0.12] py-3 text-lg font-semibold"
+                    className="flex min-h-14 items-center border-b border-white/[0.12] py-3 text-lg font-medium"
                   >
                     {item.label}
                   </Link>

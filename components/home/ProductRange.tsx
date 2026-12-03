@@ -15,7 +15,7 @@ export function ProductRange() {
       <Container>
         <SectionHeader
           label="The components"
-          title={`${categoryCounts.length} product categories. One catalogue.`}
+          title={`${categoryCounts.length === 7 ? "Seven" : categoryCounts.length} components. One catalogue.`}
           intro="Hydraulic spools and cylinders for backhoes and loaders, seal kits for valves and rams, and the specialised parts that keep machines working."
         />
 
@@ -24,27 +24,28 @@ export function ProductRange() {
             <Link
               key={category.slug}
               href={`/products?category=${category.slug}`}
-              className="card-surface group flex flex-col overflow-hidden text-navy transition-shadow hover:shadow-md"
+              className="catalog-card lift reveal group flex flex-col overflow-hidden rounded-card bg-white text-navy"
             >
-              <div className="relative aspect-[16/10] overflow-hidden border-b border-line bg-cream">
+              <div className="relative h-[170px] overflow-hidden bg-[#0D1A3D]">
                 <Image
                   src={category.image}
-                  alt={category.slug === "spool-valves" ? "JCB 3DX Excavator Spool" : category.name}
+                  alt=""
                   fill
                   sizes="(min-width: 1101px) 25vw, (min-width: 761px) 33vw, (min-width: 481px) 50vw, 100vw"
-                  className="object-contain p-3"
+                  className="zoom-img object-contain"
                 />
               </div>
+              <div className="grow-bar" />
               <div className="flex flex-1 flex-col gap-2.5 px-[22px] pb-6 pt-[22px]">
                 <div className="flex items-center justify-between">
-                  <span className="text-sm font-medium text-muted">{category.index}</span>
+                  <span className="display text-lg font-bold text-muted">{category.index}</span>
                   <span className="rounded-full bg-sand px-2.5 py-[5px] text-[13px] font-semibold">
                     {category.count} {category.count === 1 ? "part" : "parts"}
                   </span>
                 </div>
-                <h3 className="text-[clamp(1.375rem,2vw,1.625rem)] font-bold leading-tight">{category.name}</h3>
-                <p className="flex-1 text-base leading-relaxed text-slate">{category.description}</p>
-                <span className="mt-2 inline-flex items-center gap-2 border-t border-line pt-3 text-base font-bold group-hover:underline">
+                <h3 className="display text-2xl font-bold leading-[1.05]">{category.name}</h3>
+                <p className="flex-1 text-sm leading-normal text-[#4A5672]">{category.description}</p>
+                <span className="mt-1 inline-flex items-center gap-2 text-sm font-semibold">
                   View parts <ArrowRightIcon size={14} />
                 </span>
               </div>
@@ -59,7 +60,7 @@ export function ProductRange() {
               <h3 className="display mt-[22px] text-[28px] font-bold leading-none">
                 The full product catalogue
               </h3>
-              <p className="mt-3 text-[15px] leading-[1.55] text-on-dark">
+              <p className="mt-3 text-[15px] leading-[1.55] text-white/75">
                 {products.length} parts across spools, cylinders, seal kits and
                 other spares. Confirm the right fitment with SSE.
               </p>

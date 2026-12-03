@@ -65,13 +65,13 @@ export function StatCounters() {
           <div aria-hidden="true" className="relative h-px bg-navy/20">
             <span className="absolute left-0 top-0 h-px w-8 bg-accent" />
           </div>
-          <dt className="mt-4 text-base font-semibold text-slate">
+          <dt className="mt-4 text-xs font-bold uppercase tracking-[0.18em] text-muted">
             {stat.label}
           </dt>
           <dd
-            className="display mt-2 text-[clamp(2.75rem,5vw,4.5rem)] font-bold leading-none"
+            className="mt-2 text-[clamp(2.75rem,5vw,4.5rem)] font-medium leading-none tracking-[-0.06em]"
+            aria-label={`${stat.value}${stat.suffix} ${stat.label}`}
           >
-            <span className="sr-only">{stat.value}{stat.suffix}</span>
             <span aria-hidden="true">
               {values[index]}
               {stat.suffix}

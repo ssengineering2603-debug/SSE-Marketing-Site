@@ -18,7 +18,7 @@ import { site } from "@/lib/site";
 
 function ColumnHeading({ children }: { children: string }) {
   return (
-    <h2 className="text-base font-bold text-white">
+    <h2 className="text-xs font-bold uppercase tracking-[0.14em] text-white">
       {children}
     </h2>
   );
@@ -39,7 +39,7 @@ function ContactRow({
       <span>{children}</span>
     </>
   );
-  const classes = "flex items-start gap-3 text-[0.9375rem] leading-relaxed text-on-dark";
+  const classes = "flex items-start gap-3 text-sm leading-snug text-white/70";
 
   if (!href) return <li className={classes}>{content}</li>;
 
@@ -48,7 +48,7 @@ function ContactRow({
     <li>
       <a
         href={href}
-        className={`${classes} transition-colors hover:text-white hover:underline`}
+        className={`${classes} transition-colors hover:text-white`}
         {...(external ? { target: "_blank", rel: "noreferrer" } : {})}
       >
         {content}
@@ -70,7 +70,7 @@ export function SiteFooter() {
             <p className="display text-[clamp(30px,3.2vw,46px)] font-extrabold leading-tight">
               Need a part matched to your machine?
             </p>
-            <p className="mt-4 max-w-[48ch] text-base leading-relaxed text-on-dark">
+            <p className="mt-4 max-w-[48ch] text-base leading-relaxed text-white/80">
               Share the machine, year and valve block — or a photo of the old
               part. Dealer and bulk rates available.
             </p>
@@ -94,7 +94,7 @@ export function SiteFooter() {
         <div className="grid grid-cols-2 gap-x-6 gap-y-10 py-12 lg:grid-cols-[1.5fr_1fr_1.2fr_1.4fr] lg:gap-x-10">
           <div className="col-span-2 lg:col-span-1">
             <Logo className="h-14" />
-            <p className="mt-5 max-w-[34ch] text-sm leading-relaxed text-on-dark">
+            <p className="mt-5 max-w-[34ch] text-sm leading-relaxed text-white/65">
               Precision hydraulic components and aftermarket spares for
               backhoe loaders and excavators. 7+ years of experience,
               supplying across India from {site.address.locality}.
@@ -132,13 +132,13 @@ export function SiteFooter() {
             <address className="mt-4 not-italic">
               <ul className="space-y-3">
                 <ContactRow icon={<PhoneIcon size={16} />} href={telHref}>
-                  <strong>{site.phone}</strong>
+                  {site.phone}
                 </ContactRow>
                 <ContactRow icon={<WhatsAppIcon size={16} />} href={whatsappHref()}>
                   WhatsApp a part photo
                 </ContactRow>
                 <ContactRow icon={<MailIcon size={16} />} href={mailHref()}>
-                  <span className="break-all font-semibold">{site.email}</span>
+                  {site.email}
                 </ContactRow>
                 <ContactRow icon={<PinIcon size={16} />} href={site.mapsUrl}>
                   {site.address.full}
@@ -149,7 +149,7 @@ export function SiteFooter() {
           </div>
         </div>
 
-        <div className="flex flex-col gap-3 border-t border-white/10 py-5 text-sm text-on-dark sm:flex-row md:pr-20 sm:items-center sm:justify-between">
+        <div className="flex flex-col gap-3 border-t border-white/10 py-5 text-xs text-white/50 sm:flex-row sm:items-center sm:justify-between">
           <p>
             © {new Date().getFullYear()} {site.name}. All rights reserved.
           </p>
@@ -157,7 +157,7 @@ export function SiteFooter() {
             <p>Prices on request</p>
             <a
               href="#main"
-              className="inline-flex items-center gap-1.5 font-semibold text-on-dark transition-colors hover:text-accent"
+              className="inline-flex items-center gap-1.5 font-semibold text-white/70 transition-colors hover:text-accent"
             >
               Back to top
               <ArrowUpIcon size={14} />

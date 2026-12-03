@@ -64,6 +64,29 @@
 }
 
 @layer components {
+  /* The home hero and its overlaid navbar share one responsive white frame. */
+  .site-shell:has(.hero-frame) {
+    --hero-frame-gap: clamp(10px, 1.5vw, 24px);
+  }
+
+  .hero-frame {
+    padding: var(--hero-frame-gap);
+    background: #fff;
+  }
+
+  .hero-stage {
+    height: calc(100svh - 2 * var(--hero-frame-gap));
+    min-height: 640px;
+    max-height: 1000px;
+    border-radius: clamp(20px, 2.5vw, 40px);
+  }
+
+  .site-shell:has(.hero-frame) > header {
+    top: var(--hero-frame-gap);
+    left: var(--hero-frame-gap);
+    right: var(--hero-frame-gap);
+  }
+
   /* Display headings and shared text scales */
   .display {
     font-family: var(--font-display), "Arial Narrow", sans-serif;
@@ -167,17 +190,15 @@
     background: var(--navy);
     color: #fff;
   }
-  .btn-dark:hover,
-  .btn-dark:focus-visible {
+  .btn-dark:hover {
     color: var(--navy);
   }
   .btn-ghost {
     background: transparent;
     color: #fff;
-    border-color: #e2e8f0;
+    border-color: rgba(255, 255, 255, 0.45);
   }
-  .btn-ghost:hover,
-  .btn-ghost:focus-visible {
+  .btn-ghost:hover {
     color: var(--navy);
     border-color: var(--acc);
   }
@@ -187,7 +208,7 @@
     border-color: rgba(11, 23, 54, 0.25);
   }
   .btn-line:hover {
-    border-color: var(--acc-dark);
+    border-color: var(--acc);
   }
   .btn-whatsapp {
     gap: 10px;
@@ -206,8 +227,7 @@
   .btn-on-accent .btn-ic {
     color: var(--acc);
   }
-  .btn-on-accent:hover,
-  .btn-on-accent:focus-visible {
+  .btn-on-accent:hover {
     color: #fff;
   }
   .btn-sm {
@@ -336,6 +356,24 @@
   }
 
   /* ---------- Cards ---------- */
+  .catalog-card {
+    position: relative;
+    isolation: isolate;
+  }
+  /* One satin tint across the photo and card body, including white photo backgrounds. */
+  .catalog-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    border-radius: inherit;
+    pointer-events: none;
+    mix-blend-mode: multiply;
+    background-image:
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='grain'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' opacity='.045' filter='url(%23grain)'/%3E%3C/svg%3E"),
+      linear-gradient(135deg, #fbf8f1 0%, #f3f0e9 55%, #e8e9e3 100%);
+    background-size: 160px 160px, 100% 100%;
+  }
   .lift {
     transition:
       transform 0.5s var(--ease-out),
@@ -350,6 +388,16 @@
   }
   .group:hover .zoom-img {
     transform: scale(1.06);
+  }
+  .grow-bar {
+    height: 4px;
+    background: var(--acc);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.6s var(--ease-swift);
+  }
+  .group:hover .grow-bar {
+    transform: scaleX(1);
   }
   .more-ic {
     width: 32px;
@@ -429,10 +477,10 @@
     background: #fff;
     color: var(--navy);
     cursor: pointer;
-    border: 1.5px solid #69778b;
+    border: 1.5px solid rgba(11, 23, 54, 0.2);
   }
   .select:focus {
-    outline: 3px solid var(--acc-dark);
+    outline: 3px solid var(--acc);
     outline-offset: 1px;
   }
 
@@ -445,7 +493,7 @@
     min-height: 44px;
     padding: 0 8px 0 16px;
     border-radius: 999px;
-    border: 1.5px solid #69778b;
+    border: 1.5px solid rgba(11, 23, 54, 0.14);
     background: #fff;
     color: var(--navy);
     font-size: 14px;
@@ -459,7 +507,7 @@
   .ftab:hover {
     border-color: var(--navy);
   }
-  .ftab[aria-pressed="true"] {
+  .ftab[aria-selected="true"] {
     background: var(--navy);
     border-color: var(--navy);
     color: #fff;
@@ -473,10 +521,10 @@
     place-items: center;
     background: #f1eee8;
     color: #3b4763;
-    font-size: 0.8125rem;
+    font-size: 12px;
     font-weight: 700;
   }
-  .ftab[aria-pressed="true"] .ftab-count {
+  .ftab[aria-selected="true"] .ftab-count {
     background: var(--acc);
     color: var(--navy);
   }
@@ -492,7 +540,7 @@
   }
   .flink:hover {
     color: var(--acc);
-    text-decoration: underline;
+    padding-left: 6px;
   }
 
   /* ---------- Floating WhatsApp ---------- */
@@ -507,25 +555,6 @@
   }
   .group:hover .wa-btn {
     background: #1fb855;
-  }
-
-  @keyframes scroll-down {
-    0% {
-      transform: translateY(-5px);
-      opacity: 0;
-    }
-    25% {
-      transform: translateY(0);
-      opacity: 1;
-    }
-    70% {
-      transform: translateY(5px);
-      opacity: 1;
-    }
-    100% {
-      transform: translateY(10px);
-      opacity: 0;
-    }
   }
 
   /* ---------- Marquee ---------- */
@@ -709,4 +738,7 @@
     display: none;
   }
 
+  .text-shadow-hero {
+    text-shadow: 0 2px 40px rgba(4, 10, 26, 0.35);
+  }
 }

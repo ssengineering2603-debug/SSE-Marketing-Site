@@ -28,17 +28,15 @@ export function Quality() {
   return (
     <section id="quality" className="scroll-mt-24 py-section">
       <Container className="grid grid-cols-1 items-center gap-[clamp(32px,5vw,80px)] min-[901px]:grid-cols-2">
-        <figure className="swipe-in relative m-0 overflow-hidden rounded-panel bg-navy">
-          <div className="relative aspect-[3/2]">
-            <Image
-              src={jcbDesktop}
-              alt="JCB and XCMG crawler excavators parked on a sandy site"
-              fill
-              sizes="(min-width: 901px) 50vw, 100vw"
-              className="object-contain md:object-cover md:object-[50%_60%]"
-            />
-          </div>
-          <figcaption className="flex items-center justify-between gap-3 px-[18px] py-3.5 text-sm text-white md:absolute md:inset-x-5 md:bottom-5 md:rounded-2xl md:bg-ink/90 md:backdrop-blur-md">
+        <figure className="swipe-in relative m-0 aspect-[3/2] overflow-hidden rounded-panel bg-navy">
+          <Image
+            src={jcbDesktop}
+            alt="JCB and XCMG crawler excavators parked on a sandy site"
+            fill
+            sizes="(min-width: 901px) 50vw, 100vw"
+            className="object-cover object-[50%_60%]"
+          />
+          <figcaption className="absolute inset-x-5 bottom-5 flex items-center justify-between gap-3 rounded-2xl bg-ink/[0.78] px-[18px] py-3.5 text-sm text-white backdrop-blur-md">
             <span>Built for abrasive site conditions</span>
             <span className="font-semibold text-accent">{site.address.locality}</span>
           </figcaption>
@@ -46,7 +44,7 @@ export function Quality() {
 
         <div className="reveal flex flex-col justify-center">
           <Eyebrow>Quality</Eyebrow>
-          <h2 className="display heading-section mt-4">
+          <h2 className="display mt-[18px] text-[clamp(32px,3.8vw,58px)] font-extrabold">
             Measured, matched, packed.
           </h2>
           <ol className="mt-10 grid grid-cols-1 gap-5 min-[761px]:grid-cols-2">
@@ -61,11 +59,11 @@ export function Quality() {
                 <span className="display block text-[30px] font-extrabold leading-none">
                   {String(index + 1).padStart(2, "0")}
                 </span>
-                <h3 className="heading-subsection mt-3">{step.title}</h3>
+                <h3 className="mt-3 text-[17px] font-bold">{step.title}</h3>
                 <p
                   className={cn(
-                    "mt-2 text-base leading-relaxed",
-                    index === steps.length - 1 ? "text-navy" : "text-slate",
+                    "mt-2 text-sm leading-[1.55]",
+                    index === steps.length - 1 ? "text-navy" : "text-[#4A5672]",
                   )}
                 >
                   {step.body}

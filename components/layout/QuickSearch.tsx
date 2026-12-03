@@ -100,7 +100,7 @@ export function QuickSearch({ className }: { className?: string }) {
         aria-label="Search parts"
         aria-haspopup="dialog"
         className={cn(
-          "flex h-[46px] items-center gap-2.5 rounded-full border-[1.5px] border-on-dark px-3.5 text-sm text-on-dark transition-colors hover:border-accent hover:bg-accent hover:text-navy",
+          "flex h-[46px] items-center gap-2.5 rounded-full border-[1.5px] border-white/[0.22] px-3.5 text-sm text-white/80 transition-colors hover:border-accent hover:bg-accent hover:text-navy",
           className,
         )}
       >
@@ -134,13 +134,13 @@ export function QuickSearch({ className }: { className?: string }) {
             aria-activedescendant={results[active] ? `qs-${results[active].slug}` : undefined}
             autoComplete="off"
             enterKeyHint="search"
-            className="h-16 min-w-0 flex-1 bg-transparent text-[17px] outline-none placeholder:text-muted [&::-webkit-search-cancel-button]:hidden"
+            className="h-16 min-w-0 flex-1 bg-transparent text-[17px] outline-none placeholder:text-[#9AA1B2] [&::-webkit-search-cancel-button]:hidden"
           />
           <button
             type="button"
             onClick={() => setOpen(false)}
             aria-label="Close search"
-            className="grid h-11 w-11 flex-none place-items-center rounded-full text-muted hover:bg-[#F4F3F0] hover:text-navy"
+            className="grid h-9 w-9 flex-none place-items-center rounded-full text-muted hover:bg-[#F4F3F0] hover:text-navy"
           >
             <CloseIcon size={18} />
           </button>
@@ -189,8 +189,8 @@ export function QuickSearch({ className }: { className?: string }) {
                       )}
                     </span>
                     <span className="min-w-0 flex-1">
-                      <span className="block text-base font-semibold">{product.name}</span>
-                      <span className="mt-0.5 block text-sm text-muted">
+                      <span className="block truncate text-[15px] font-semibold">{product.name}</span>
+                      <span className="mt-0.5 block truncate text-[13px] text-muted">
                         {getCategoryName(product.category)} · {formatFitment(product)}
                       </span>
                     </span>
@@ -216,7 +216,7 @@ export function QuickSearch({ className }: { className?: string }) {
           <button
             type="button"
             onClick={showAll}
-            className="ml-auto inline-flex items-center gap-1.5 font-semibold text-navy hover:text-accent-dark"
+            className="ml-auto inline-flex items-center gap-1.5 font-semibold text-navy hover:text-accent"
           >
             {trimmed ? `See all ${matches.length} result${matches.length === 1 ? "" : "s"}` : "Browse the full catalogue"}
             <ArrowRightIcon size={15} />
