@@ -49,19 +49,19 @@ export function Hero() {
       <HeroStage
         slides={slides}
       >
-        <h1 className="display text-shadow-hero text-[clamp(38px,4.4vw,72px)] font-extrabold leading-[0.98] tracking-[-0.03em]">
+        <h1 className="display text-shadow-hero text-[clamp(30px,8vw,38px)] font-extrabold leading-[0.98] tracking-[-0.03em] md:text-[clamp(38px,4.4vw,72px)]">
           Precision engineering.
           <br />
           <span className="text-accent">Reliable performance.</span>
         </h1>
-        <p className="text-shadow-hero mt-6 flex items-center gap-3 text-[12px] font-semibold uppercase tracking-[0.2em] text-white/80 before:h-px before:w-6 before:bg-accent after:h-px after:w-6 after:bg-accent">
+        <p className="text-shadow-hero mt-4 flex items-center gap-3 text-[10px] font-semibold uppercase tracking-[0.16em] text-white/80 before:h-px before:w-6 before:shrink-0 before:bg-accent after:h-px after:w-6 after:shrink-0 after:bg-accent md:mt-6 md:text-[12px] md:tracking-[0.2em]">
           Manufacturer &amp; supplier · {site.address.locality}
         </p>
-        <p className="text-shadow-hero mx-auto mt-5 max-w-[44ch] text-[clamp(15px,1.05vw,17px)] leading-[1.65] text-white/[0.82]">
+        <p className="text-shadow-hero mx-auto mt-4 max-w-[44ch] text-[clamp(15px,1.05vw,17px)] leading-[1.65] text-white/[0.82] md:mt-5">
           Precision aftermarket hydraulic spools, seal kits &amp; wiper seals
           for backhoe loaders &amp; excavators. Built to high quality standards.
         </p>
-        <div className="mt-9 flex flex-wrap justify-center gap-3">
+        <div className="mt-6 flex flex-wrap justify-center gap-3 md:mt-9">
           <ButtonLink href="/products?category=spool-valves" variant="light">
             Find your spool
           </ButtonLink>

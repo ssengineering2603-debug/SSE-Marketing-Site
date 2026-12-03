@@ -3,6 +3,7 @@ import backhoe from "@/assets/images/hero/jcb-3dx-super-desktop.jpg";
 import { ButtonLink } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
 import { Eyebrow } from "@/components/ui/Eyebrow";
+import { SupportPanel } from "@/components/ui/SupportPanel";
 import { site } from "@/lib/site";
 
 /** Orange panel that opens like a curtain as it scrolls in, with headline numbers. */
@@ -57,6 +58,7 @@ export function About() {
               partnership.
             </p>
           </div>
+          <SupportPanel />
         </Container>
       </div>
     </section>

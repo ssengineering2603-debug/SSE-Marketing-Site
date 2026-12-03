@@ -40,7 +40,7 @@ export function HeroSlides({ slides, active }: { slides: HeroSlide[]; active: nu
               fetchPriority={index === 0 ? "high" : "low"}
               decoding="async"
               className={cn(
-                "h-full w-full object-contain object-bottom transition-transform duration-[7000ms] ease-out md:object-cover md:object-center motion-reduce:transition-none",
+                "h-full w-full object-contain object-center transition-transform duration-[7000ms] ease-out md:object-cover motion-reduce:transition-none",
                 on ? "md:scale-[1.08]" : "scale-100",
               )}
             />
@@ -69,7 +69,7 @@ export function useSlideshow(count: number) {
 }
 
 /**
- * Full-width photos below the copy on mobile; a photo backdrop on desktop.
+ * Photos lead below the header on mobile; a photo backdrop on desktop.
  */
 export function HeroStage({
   slides,
@@ -86,15 +86,14 @@ export function HeroStage({
         aria-label="Featured"
         className="hero-stage on-dark relative flex flex-col overflow-hidden bg-ink text-white md:block"
       >
-        <div className="relative order-2 aspect-[3/2] w-full overflow-hidden md:absolute md:inset-0 md:aspect-auto">
+        <div className="relative mt-24 aspect-[3/2] w-full shrink-0 overflow-hidden md:absolute md:inset-0 md:mt-0 md:aspect-auto">
           <HeroSlides slides={slides} active={active} />
-          <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 top-0 h-24 bg-gradient-to-b from-ink to-transparent md:hidden" />
         </div>
         <div
           aria-hidden="true"
           className="absolute inset-0 hidden bg-[radial-gradient(ellipse_46%_40%_at_50%_50%,rgba(8,17,40,0.62)_0%,rgba(8,17,40,0.3)_60%,rgba(8,17,40,0.18)_100%),linear-gradient(0deg,rgba(8,17,40,0.9)_0%,rgba(8,17,40,0)_34%),linear-gradient(180deg,rgba(8,17,40,0.6)_0%,rgba(8,17,40,0)_24%)] md:block"
         />
-        <div className="relative order-1 mx-auto flex w-full max-w-site flex-1 flex-col px-gutter pb-8 pt-28 md:h-full md:pb-[clamp(24px,4vh,40px)]">
+        <div className="relative mx-auto flex w-full max-w-site flex-1 flex-col px-gutter pb-8 pt-6 md:h-full md:pb-[clamp(24px,4vh,40px)] md:pt-28">
           <div className="flex flex-1 flex-col items-center justify-center text-center">{children}</div>
         </div>
       </section>

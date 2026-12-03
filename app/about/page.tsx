@@ -8,6 +8,7 @@ import { MediaFrame } from "@/components/ui/MediaFrame";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { Section } from "@/components/ui/Section";
 import { SectionHeader } from "@/components/ui/SectionHeader";
+import { SupportPanel } from "@/components/ui/SupportPanel";
 import { pageMetadata } from "@/lib/seo";
 import { getProductBySlug } from "@/lib/products";
 import { site } from "@/lib/site";
@@ -359,6 +360,7 @@ export default function AboutPage() {
               </div>
             ))}
           </div>
+          <SupportPanel />
         </Container>
       </Section>
     </>
