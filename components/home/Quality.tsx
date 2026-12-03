@@ -1,5 +1,5 @@
 import Image from "next/image";
-import jcbDesktop from "@/assets/images/hero/jcb-xcmg-desktop.jpg";
+import backhoe from "@/assets/images/hero/jcb-3dx-super-desktop.jpg";
 import { Container } from "@/components/ui/Container";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { cn } from "@/lib/cn";
@@ -30,8 +30,8 @@ export function Quality() {
       <Container className="grid grid-cols-1 items-center gap-[clamp(32px,5vw,80px)] min-[901px]:grid-cols-2">
         <figure className="swipe-in relative m-0 aspect-[3/2] overflow-hidden rounded-panel bg-navy">
           <Image
-            src={jcbDesktop}
-            alt="JCB and XCMG crawler excavators parked on a sandy site"
+            src={backhoe}
+            alt="JCB 3DX backhoe loader working on a gravel site"
             fill
             sizes="(min-width: 901px) 50vw, 100vw"
             className="object-cover object-[50%_60%]"
