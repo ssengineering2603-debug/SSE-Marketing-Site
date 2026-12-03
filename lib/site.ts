@@ -16,6 +16,7 @@ export const site = {
   url: url.replace(/\/$/, ""),
   locale: "en_IN",
   email: "mavi_65@yahoo.in",
+  gstin: "06ALCPM1417A1ZV",
   phone: contactPhone,
   phoneHref: `+${contactDigits}`,
   whatsappNumber: "917834920393",

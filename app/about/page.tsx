@@ -146,6 +146,9 @@ export default function AboutPage() {
                 consistent quality, precision and dependable service, and we aim
                 to serve both domestic and international markets.
               </p>
+              <p className="mt-5 text-sm font-semibold text-navy">
+                GSTIN: <span className="font-medium text-slate">{site.gstin}</span>
+              </p>
 
               <div className="mt-8">
                 <ArrowLink href="/products">Browse the catalogue</ArrowLink>

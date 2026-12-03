@@ -18,6 +18,9 @@ export function About() {
               precision and dependable service across India.
             </span>
           </p>
+          <p className="mt-5 text-sm font-semibold tracking-wide">
+            GSTIN: <span className="font-medium">{site.gstin}</span>
+          </p>
 
           <dl className="mt-[clamp(56px,7vw,96px)] grid grid-cols-2 border-t-2 border-navy min-[761px]:grid-cols-4">
             {site.stats.map((stat) => (

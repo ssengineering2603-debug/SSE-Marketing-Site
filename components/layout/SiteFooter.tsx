@@ -99,6 +99,9 @@ export function SiteFooter() {
               backhoe loaders and excavators. 7+ years of experience,
               supplying across India from {site.address.locality}.
             </p>
+            <p className="mt-3 text-sm text-white/65">
+              GSTIN: <span className="font-semibold text-white/85">{site.gstin}</span>
+            </p>
           </div>
 
           <nav aria-label="Explore">
