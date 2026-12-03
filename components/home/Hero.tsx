@@ -72,8 +72,8 @@ export function Hero() {
           Manufacturer &amp; supplier · {site.address.locality}
         </p>
         <p className="text-shadow-hero mx-auto mt-5 max-w-[44ch] text-[clamp(15px,1.05vw,17px)] leading-[1.65] text-white/[0.82]">
-          Hydraulic spools, seal kits and aftermarket spares for backhoe
-          loaders and excavators.
+          Precision-engineered hydraulic spools, seal kits &amp; aftermarket spares
+          for backhoe loaders &amp; excavators. Reliable performance. Uncompromising quality.
         </p>
         <div className="mt-9 flex flex-wrap justify-center gap-3">
           <ButtonLink href="#finder" variant="light">
