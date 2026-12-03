@@ -76,6 +76,14 @@
     border-radius: clamp(20px, 2.5vw, 40px);
   }
 
+  @media (max-width: 767px) {
+    .hero-stage {
+      height: auto;
+      min-height: calc(100svh - 2 * var(--hero-frame-gap));
+      max-height: none;
+    }
+  }
+
   .site-shell:has(.hero-frame) > header {
     top: var(--hero-frame-gap);
     left: var(--hero-frame-gap);

@@ -102,7 +102,7 @@ export function GalleryGrid() {
                 alt={item.alt}
                 fill
                 sizes={item.sizes}
-                className="object-cover transition-transform duration-500 group-hover:scale-[1.02]"
+                className="object-contain transition-transform duration-500 md:object-cover md:group-hover:scale-[1.02] motion-reduce:transition-none"
               />
               <span
                 aria-hidden="true"

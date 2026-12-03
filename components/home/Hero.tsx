@@ -1,12 +1,8 @@
 import { getImageProps, type StaticImageData } from "next/image";
 import backhoeDesktop from "@/assets/images/hero/jcb-3dx-super-desktop.jpg";
-import backhoeMobile from "@/assets/images/hero/jcb-3dx-super-mobile.jpg";
 import caseDesktop from "@/assets/images/hero/case-desktop.jpg";
-import caseMobile from "@/assets/images/hero/case-mobile.jpg";
 import jcbDesktop from "@/assets/images/hero/jcb-xcmg-desktop.jpg";
-import jcbMobile from "@/assets/images/hero/jcb-xcmg-mobile.jpg";
 import weldingDesktop from "@/assets/images/hero/welding-desktop.jpg";
-import weldingMobile from "@/assets/images/hero/welding-mobile.jpg";
 import { HeroStage, type HeroSlide } from "@/components/home/HeroSlideshow";
 import { ButtonLink } from "@/components/ui/Button";
 import { ChevronDownIcon } from "@/components/ui/Icons";
@@ -21,13 +17,11 @@ function source(image: StaticImageData, alt: string, maxWidth: number) {
 
 function slide(
   desktop: StaticImageData,
-  mobile: StaticImageData | null,
   alt: string,
   caption: string,
 ): HeroSlide {
   return {
     desktop: source(desktop, alt, 2400),
-    mobile: mobile ? source(mobile, alt, 1200) : undefined,
     alt,
     caption,
   };
@@ -35,26 +29,15 @@ function slide(
 
 export function Hero() {
   const slides = [
-    slide(backhoeDesktop, backhoeMobile, "JCB 3DX Super backhoe loader with front bucket and rear digging arm", "Backhoe loaders · JCB 3DX Super"),
-    slide(caseDesktop, caseMobile, "CASE CX210B excavator on a construction site", "Excavators · Caterpillar, L&T, Mahindra"),
-    slide(weldingDesktop, weldingMobile, "Welder in a protective mask working in an engineering workshop", "Workshop · precision engineering"),
-    slide(jcbDesktop, jcbMobile, "JCB and XCMG crawler excavators side by side", "Crawler excavators · on-site spares"),
+    slide(backhoeDesktop, "JCB 3DX Super backhoe loader with front bucket and rear digging arm", "Backhoe loaders · JCB 3DX Super"),
+    slide(caseDesktop, "CASE CX210B excavator on a construction site", "Excavators · Caterpillar, L&T, Mahindra"),
+    slide(weldingDesktop, "Welder in a protective mask working in an engineering workshop", "Workshop · precision engineering"),
+    slide(jcbDesktop, "JCB and XCMG crawler excavators side by side", "Crawler excavators · on-site spares"),
   ];
   const first = slides[0];
 
   return (
     <>
-      {first.mobile ? (
-        <link
-          rel="preload"
-          as="image"
-          href={first.mobile.src}
-          imageSrcSet={first.mobile.srcSet}
-          imageSizes="100vw"
-          fetchPriority="high"
-          media="(max-width: 767px)"
-        />
-      ) : null}
       <link
         rel="preload"
         as="image"
@@ -62,7 +45,6 @@ export function Hero() {
         imageSrcSet={first.desktop.srcSet}
         imageSizes="100vw"
         fetchPriority="high"
-        media="(min-width: 768px)"
       />
       <HeroStage
         slides={slides}
