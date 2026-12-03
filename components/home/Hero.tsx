@@ -83,6 +83,10 @@ export function Hero() {
             Get a quote
           </ButtonLink>
         </div>
+        <p className="text-shadow-hero mt-6 max-w-[32ch] text-sm font-bold leading-relaxed text-white">
+          Scroll down for product catalogue and enquiry
+          <span aria-hidden="true" className="mt-1 block text-xl">↓</span>
+        </p>
       </HeroStage>
     </>
   );
