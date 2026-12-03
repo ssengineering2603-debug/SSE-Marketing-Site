@@ -15,7 +15,7 @@ export const categories: Category[] = [
     index: "01",
     description:
       "Loader, excavator and unloader spools for Husco, Hydra Control and Walvoil valve blocks.",
-    image: "/images/categories/spool-valves.jpg",
+    image: "/images/products/jcb-3dx-excavator-spool/ai-front-v1.webp",
   },
   {
     slug: "seal-kits",
