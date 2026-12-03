@@ -31,7 +31,7 @@ export function SectionHeader({
     >
       <div>
         <Eyebrow tone={tone}>{label}</Eyebrow>
-        <h2 className="display heading-section mt-4 max-w-[24ch]">
+        <h2 className="display mt-[18px] max-w-[16ch] text-[clamp(32px,3.8vw,58px)] font-extrabold">
           {title}
         </h2>
       </div>
@@ -41,7 +41,7 @@ export function SectionHeader({
             <p
               className={cn(
                 "text-base leading-relaxed",
-                tone === "dark" ? "text-on-dark" : "text-slate",
+                tone === "dark" ? "text-white/75" : "text-slate",
               )}
             >
               {intro}

@@ -28,8 +28,27 @@ export const products = productsData as Product[];
 
 export const valveBlocks = ["Husco", "Hydra Control", "Walvoil"] as const;
 
+const featuredSlugs = [
+  "jcb-3dx-xtra-loader-spool-hydra-control",
+  "jcb-3dx-loader-spool-husco-2013-onwards",
+  "mahindra-excavator-spool-husco",
+  "lnt-terex-escorts-case-loader-spool-walvoil",
+  "lnt-escorts-terex-excavator-spool",
+  "cat-424b-excavator-spool",
+  "jcb-3dx-xtra-unloader-spool-hydra-control",
+  "gear-lever-set-jcb-3dx",
+  "jcb-loader-valve-block-wiper-seal-kit",
+  "stub-axle-jcb-3dx",
+];
+
 export function getProductBySlug(slug: string): Product | undefined {
   return products.find((product) => product.slug === slug);
+}
+
+export function getFeaturedProducts(): Product[] {
+  return featuredSlugs
+    .map((slug) => getProductBySlug(slug))
+    .filter((product): product is Product => Boolean(product));
 }
 
 export function getRelatedProducts(product: Product, limit = 3): Product[] {
@@ -71,5 +90,14 @@ export function getMachineCounts() {
     brand,
     count: products.filter((product) => machineMatches(product, brand)).length,
   }));
+}
+
+export function getYears(): number[] {
+  const years = products
+    .map((product) => product.year_from)
+    .filter((year): year is number => year !== null);
+  const min = Math.min(...years, 2005);
+  const max = new Date().getFullYear();
+  return Array.from({ length: max - min + 1 }, (_, index) => max - index);
 }
 

@@ -15,7 +15,7 @@ export const categories: Category[] = [
     index: "01",
     description:
       "Loader, excavator and unloader spools for Husco, Hydra Control and Walvoil valve blocks.",
-    image: "/images/products/jcb-3dx-excavator-spool/ai-front-v1.webp",
+    image: "/images/categories/spool-valves.jpg",
   },
   {
     slug: "seal-kits",
@@ -37,12 +37,12 @@ export const categories: Category[] = [
   },
   {
     slug: "hydro-clamp-seals",
-    name: "Hydra Clamp Seals",
+    name: "Hydro Clamp Seals",
     shortName: "Clamp seals",
     index: "04",
     description:
-      "Hydra clamp seal sets for hydraulic clamp circuits on loaders and excavators.",
-    image: "/images/products/hydra-clamp-seal-kit.jpg",
+      "Hydro clamp seal sets for hydraulic clamp circuits on loaders and excavators.",
+    image: "/images/categories/hydro-clamp-seals.jpg",
   },
   {
     slug: "slew-plunger-bolts",

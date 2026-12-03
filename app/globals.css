@@ -5,17 +5,15 @@
 @layer base {
   :root {
     color-scheme: light;
-    --acc: #ff851c;
-    --acc-dark: #ad4808;
-    --navy: #101b32;
+    --acc: #f5821f;
+    --navy: #0b1736;
     --ease-swift: cubic-bezier(0.7, 0, 0.2, 1);
     --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
   }
 
   html {
     -webkit-text-size-adjust: 100%;
-    scroll-padding: 6rem 0 5rem;
-    overflow-x: clip;
+    scroll-padding-top: 6rem;
   }
 
   @media (prefers-reduced-motion: no-preference) {
@@ -27,7 +25,7 @@
   body {
     @apply bg-cream font-sans text-navy antialiased;
     overflow-x: clip;
-    line-height: 1.65;
+    font-stretch: 100%;
     text-rendering: optimizeLegibility;
   }
 
@@ -37,17 +35,14 @@
   }
 
   :focus-visible {
-    outline: 3px solid var(--acc-dark);
+    outline: 3px solid var(--acc);
     outline-offset: 3px;
   }
-
-  .on-dark :focus-visible { outline-color: var(--acc); }
 
   h1,
   h2,
   h3 {
     text-wrap: balance;
-    overflow-wrap: anywhere;
   }
 
   p {
@@ -87,18 +82,19 @@
     right: var(--hero-frame-gap);
   }
 
-  /* Display headings and shared text scales */
+  /* Condensed display face: Archivo at 72% width */
   .display {
-    font-family: var(--font-display), "Arial Narrow", sans-serif;
-    letter-spacing: -0.01em;
+    font-stretch: 72%;
+    letter-spacing: -0.025em;
     text-wrap: balance;
-    overflow-wrap: anywhere;
   }
 
   h2.display {
-    line-height: 1.12;
+    letter-spacing: -0.03em;
+    line-height: 0.94;
   }
 
+  /* Shared helpers retained for the newer inner-page layouts. */
   .heading-hero { font-size: clamp(2rem, 7.5vw, 3rem); line-height: 1.1; font-weight: 800; }
   .heading-page { font-size: clamp(2.5rem, 4vw, 3.5rem); line-height: 1.1; font-weight: 800; }
   .heading-section { font-size: clamp(2rem, 3.5vw, 2.75rem); line-height: 1.12; font-weight: 700; }
@@ -107,9 +103,6 @@
   .card-surface { @apply rounded-card border border-line bg-white shadow-sm; }
   .form-control { @apply min-h-12 rounded-lg border border-control bg-white px-3 text-base text-navy placeholder:text-muted; }
   .form-control[aria-invalid="true"] { @apply border-error; }
-  @media (min-width: 768px) {
-    .heading-hero { font-size: clamp(3.5rem, 5.5vw, 4.75rem); }
-  }
 
   /* ---------- Buttons: pill + orange dot that floods on hover ---------- */
   .btn {
@@ -233,7 +226,7 @@
   .btn-sm {
     min-height: 46px;
     padding: 6px 6px 6px 20px;
-    font-size: 15px;
+    font-size: 14px;
     gap: 12px;
   }
   .btn-sm::before,
@@ -326,10 +319,10 @@
   /* ---------- Nav ---------- */
   .navlink {
     position: relative;
-    color: #e2e8f0;
+    color: rgba(255, 255, 255, 0.86);
     text-decoration: none;
-    font-size: 1rem;
-    font-weight: 600;
+    font-size: 15px;
+    font-weight: 500;
     padding: 10px 14px;
     transition: color 0.3s;
     text-shadow: 0 1px 12px rgba(4, 10, 26, 0.35);
@@ -531,8 +524,8 @@
 
   /* ---------- Footer ---------- */
   .flink {
-    color: #e2e8f0;
-    font-size: 0.9375rem;
+    color: rgba(255, 255, 255, 0.78);
+    font-size: 14px;
     line-height: 1.4;
     transition:
       color 0.3s,
