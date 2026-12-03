@@ -29,9 +29,9 @@ export function SectionHeader({
         className,
       )}
     >
-      <div>
+      <div className="min-w-0 w-full md:w-auto">
         <Eyebrow tone={tone}>{label}</Eyebrow>
-        <h2 className="display heading-section mt-4 max-w-[24ch]">
+        <h2 className="display heading-section mt-4 max-w-full [overflow-wrap:anywhere]">
           {title}
         </h2>
       </div>
