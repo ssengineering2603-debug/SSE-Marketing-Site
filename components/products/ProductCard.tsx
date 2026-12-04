@@ -27,7 +27,7 @@ export function ProductCard({ product, className }: { product: Product; classNam
         ratio="aspect-[4/3]"
         sizes="(min-width: 1440px) 25vw, (min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
         className="border-b border-line bg-cream"
-        imageClassName="!transform-none !bg-cream p-3"
+        imageClassName={cn("!transform-none p-3", product.image_background === "white" ? "!bg-white" : "!bg-cream")}
       />
       <div className="flex flex-1 flex-col gap-3 p-5">
         <p className="text-sm font-semibold text-muted">{category?.name ?? product.category}</p>

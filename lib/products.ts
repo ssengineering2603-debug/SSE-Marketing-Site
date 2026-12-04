@@ -17,6 +17,7 @@ export type Product = {
   pack_size: string;
   material: string;
   images: string[];
+  image_background?: "white";
   image_labels?: string[];
   image_note?: string;
   description: string;

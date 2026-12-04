@@ -76,9 +76,10 @@ for (const [slug, pack] of [
   const kit = getProductBySlug(slug);
   assert.equal(kit.category, "seal-kits");
   assert.equal(kit.pack_size, pack);
-  assert.equal(kit.images.length, 5);
-  assert.equal(kit.image_labels[0], "Original supplied photo");
-  assert.equal(new Set(kit.images).size, 5);
+  assert.equal(kit.image_background, "white");
+  assert.deepEqual(Array.from(kit.images), ["overhead", "front", "left", "rear"].map(view =>
+    `/images/products/${slug}/studio-${view}.webp`
+  ));
 }
 const lntPacket = getProductBySlug("lnt-seal-kit");
 assert.equal(getPartType(lntPacket), "Seal kit");
