@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import backhoe from "@/assets/images/hero/jcb-3dx-super-desktop.jpg";
 import { IndiaLocation } from "@/components/about/IndiaLocation";
+import { WorkshopFilm } from "@/components/about/WorkshopFilm";
 import { StatCounters } from "@/components/home/StatCounters";
 import { ArrowLink } from "@/components/ui/ArrowLink";
 import { Container } from "@/components/ui/Container";
@@ -171,36 +172,14 @@ export default function AboutPage() {
             </div>
           </div>
 
-          <div className="mt-16 grid items-center gap-8 border-t border-line pt-12 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)]">
-            <div className="max-w-2xl">
-              <p className="text-xs font-bold uppercase tracking-[0.18em] text-muted">
-                Inside the SSE workshop
-              </p>
-              <h2 className="display heading-section mt-3 text-navy">
-                Precision work, on the floor.
-              </h2>
-              <p className="mt-4 text-base leading-relaxed text-slate">
-                A short look at the machinery behind the hydraulic components
-                and aftermarket parts we make in Faridabad.
-              </p>
-            </div>
-            <div className="grid items-start gap-5 sm:grid-cols-2">
-              <figure className="mx-auto w-full max-w-[320px] sm:mx-0">
-                <video
-                  controls
-                  playsInline
-                  preload="metadata"
-                  poster="/videos/sse-workshop-poster.png"
-                  aria-label="A look inside the SSE workshop"
-                  className="aspect-[9/16] w-full rounded-panel bg-ink object-cover shadow-xl"
-                >
-                  <source src="/videos/sse-workshop.mp4" type="video/mp4" />
-                  Your browser does not support the video element.
-                </video>
-              </figure>
-              <IndiaLocation />
-            </div>
-          </div>
+          <section
+            id="workshop"
+            aria-labelledby="workshop-title"
+            className="mt-14 grid min-w-0 scroll-mt-24 gap-4 border-t border-line pt-8 md:mt-16 md:gap-5 lg:grid-cols-[minmax(0,2fr)_minmax(0,1fr)]"
+          >
+            <WorkshopFilm />
+            <IndiaLocation />
+          </section>
         </Container>
       </Section>
 

@@ -1,93 +1,45 @@
 import Image from "next/image";
+import { ArrowLink } from "@/components/ui/ArrowLink";
+import { ChevronDownIcon } from "@/components/ui/Icons";
 import { site } from "@/lib/site";
 
 export function IndiaLocation() {
   return (
-    <section className="overflow-hidden rounded-panel border border-line bg-white shadow-sm">
+    <section aria-labelledby="workshop-location" className="grid min-w-0 overflow-hidden rounded-panel border border-line bg-white sm:grid-cols-[minmax(0,1fr)_minmax(0,1.3fr)] lg:flex lg:flex-col">
       <a
         href={site.mapsUrl}
         target="_blank"
         rel="noreferrer"
         aria-label={`Open ${site.address.full} in Google Maps`}
-        className="group block"
+        className="relative grid min-h-44 place-items-center border-b border-line bg-sand bg-[linear-gradient(to_right,theme(colors.navy/6%)_1px,transparent_1px),linear-gradient(to_bottom,theme(colors.navy/6%)_1px,transparent_1px)] bg-[size:26px_26px] focus-visible:-outline-offset-4 sm:border-b-0 sm:border-r lg:flex-1 lg:border-b lg:border-r-0"
       >
-        <div className="relative aspect-[5/6] overflow-hidden bg-[#173b3a]">
-          <div className="absolute inset-[6%]">
-            <Image
-              src="/images/india-satellite.webp"
-              alt="Satellite-derived terrain view of India with SSE marked near Ballabgarh, Haryana"
-              fill
-              sizes="(max-width: 640px) 90vw, 30vw"
-              className="object-contain drop-shadow-[0_2px_4px_rgba(0,0,0,0.3)] transition-transform duration-500 group-hover:scale-[1.03]"
-            />
-            <span
-              aria-hidden="true"
-              className="absolute flex size-5 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border-[3px] border-white bg-accent shadow-[0_0_0_5px_rgba(255,128,26,0.22)]"
-              style={{ left: "34%", top: "29%" }}
-            >
-              <span className="size-1.5 rounded-full bg-navy" />
-            </span>
-            <span
-              aria-hidden="true"
-              className="absolute rounded-full bg-navy px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider text-white shadow"
-              style={{ left: "38%", top: "26%" }}
-            >
-              SSE
-            </span>
-          </div>
+        <div className="relative my-4 aspect-[667/777] h-40 sm:h-44 lg:h-40 xl:h-48">
+          <Image src="/images/india-satellite.webp" alt="" fill sizes="180px" className="object-contain" />
+          <span aria-hidden="true" className="absolute left-[34%] top-[29%] size-3 -translate-x-1/2 -translate-y-1/2 rounded-full border-2 border-white bg-accent ring-4 ring-accent/30" />
+          <span aria-hidden="true" className="absolute left-[40%] top-[29%] -translate-y-1/2 rounded bg-navy px-2 py-1 text-[10px] font-bold tracking-wide text-white">SSE</span>
         </div>
       </a>
-
-      <div className="p-5">
-        <p className="text-xs font-bold uppercase tracking-[0.16em] text-muted">
-          Our location
-        </p>
-        <p className="mt-2 font-bold text-navy">
+      <div className="p-5 sm:p-6">
+        <p className="text-xs font-bold uppercase tracking-[0.15em] text-muted">Workshop location</p>
+        <h3 id="workshop-location" className="display mt-1.5 text-[clamp(1.55rem,2.2vw,2rem)] font-bold leading-tight text-navy">
           {site.address.locality}, {site.address.region}
-        </p>
-        <p className="mt-1 text-sm leading-relaxed text-slate">
-          {site.address.full}
-        </p>
-        <a
-          href={site.directionsUrl}
-          target="_blank"
-          rel="noreferrer"
-          className="mt-4 inline-flex min-h-11 items-center gap-2 font-semibold text-navy underline decoration-accent decoration-2 underline-offset-4 hover:text-accent-dark"
-        >
-          Get directions <span aria-hidden="true">→</span>
-        </a>
-        <p className="mt-3 text-[10px] leading-relaxed text-muted">
-          Satellite imagery:{" "}
-          <a
-            href="https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/base-map/"
-            target="_blank"
-            rel="noreferrer"
-            className="underline underline-offset-2"
-          >
-            NASA Blue Marble Next Generation
-          </a>{" "}
-          (July 2004 composite).
-        </p>
-        <p className="mt-2 text-[10px] leading-relaxed text-muted">
-          India outline adapted from Thryduulf, via{" "}
-          <a
-            href="https://commons.wikimedia.org/wiki/File:India_outline.svg"
-            target="_blank"
-            rel="noreferrer"
-            className="underline underline-offset-2"
-          >
-            Wikimedia Commons
-          </a>
-          {" · "}
-          <a
-            href="https://creativecommons.org/licenses/by-sa/3.0/"
-            target="_blank"
-            rel="noreferrer"
-            className="underline underline-offset-2"
-          >
-            CC BY-SA 3.0
-          </a>
-        </p>
+        </h3>
+        <address className="mt-2 text-sm not-italic leading-relaxed text-slate">
+          {site.address.streetAddress}<br />Faridabad, {site.address.region} {site.address.postalCode}, India
+        </address>
+        <div className="mt-4 flex flex-wrap items-start justify-between gap-x-3 border-t border-line pt-2">
+          <ArrowLink href={site.directionsUrl} className="min-h-11 whitespace-nowrap">Get directions</ArrowLink>
+          <details className="group text-xs text-muted open:basis-full">
+            <summary className="flex min-h-11 cursor-pointer list-none items-center gap-1 hover:text-navy">
+              Map credits <ChevronDownIcon size={12} className="group-open:rotate-180" />
+            </summary>
+            <p className="pb-1 leading-relaxed">
+              Satellite imagery from <a href="https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/base-map/" target="_blank" rel="noreferrer" className="underline">NASA Blue Marble Next Generation</a>, July 2004.
+              {" "}India outline adapted from <a href="https://commons.wikimedia.org/wiki/File:India_outline.svg" target="_blank" rel="noreferrer" className="underline">Thryduulf via Wikimedia Commons</a>
+              {" "}under <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noreferrer" className="underline">CC BY-SA 3.0</a>.
+            </p>
+          </details>
+        </div>
       </div>
     </section>
   );
