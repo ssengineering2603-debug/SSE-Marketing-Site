@@ -682,10 +682,12 @@
         transform: translateY(18vh);
       }
     }
-    .swipe-in {
-      animation: swipe linear both;
-      animation-timeline: view();
-      animation-range: entry 10% cover 50%;
+    @media (min-width: 901px) {
+      .swipe-in {
+        animation: swipe linear both;
+        animation-timeline: view();
+        animation-range: entry 10% cover 50%;
+      }
     }
     @keyframes swipe {
       from {

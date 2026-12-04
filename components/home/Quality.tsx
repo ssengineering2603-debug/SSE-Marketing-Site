@@ -28,15 +28,14 @@ export function Quality() {
   return (
     <section id="quality" className="scroll-mt-24 py-section">
       <Container className="grid grid-cols-1 items-center gap-[clamp(32px,5vw,80px)] min-[901px]:grid-cols-2">
-        <figure className="swipe-in relative m-0 aspect-[3/2] overflow-hidden rounded-panel bg-navy">
+        <figure className="swipe-in relative m-0 overflow-hidden rounded-panel bg-navy min-[901px]:aspect-[3/2]">
           <Image
             src={backhoe}
             alt="JCB 3DX backhoe loader working on a gravel site"
-            fill
             sizes="(min-width: 901px) 50vw, 100vw"
-            className="object-cover object-[50%_60%]"
+            className="block h-auto w-full min-[901px]:absolute min-[901px]:inset-0 min-[901px]:h-full min-[901px]:object-cover min-[901px]:object-[50%_60%]"
           />
-          <figcaption className="absolute inset-x-5 bottom-5 flex items-center justify-between gap-3 rounded-2xl bg-ink/[0.78] px-[18px] py-3.5 text-sm text-white backdrop-blur-md">
+          <figcaption className="flex items-center justify-between gap-3 px-[18px] py-3.5 text-sm text-white min-[901px]:absolute min-[901px]:inset-x-5 min-[901px]:bottom-5 min-[901px]:rounded-2xl min-[901px]:bg-ink/[0.78] min-[901px]:backdrop-blur-md">
             <span>Built for abrasive site conditions</span>
             <span className="font-semibold text-accent">{site.address.locality}</span>
           </figcaption>
