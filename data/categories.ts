@@ -42,7 +42,7 @@ export const categories: Category[] = [
     index: "04",
     description:
       "Hydra clamp seal sets for hydraulic clamp circuits on loaders and excavators.",
-    image: "/images/categories/hydro-clamp-seals.jpg",
+    image: "/images/products/hydro-clamp-seal-kit/original-photo.jpg",
   },
   {
     slug: "slew-plunger-bolts",
