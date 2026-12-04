@@ -15,7 +15,7 @@ export function ProductRange() {
       <Container>
         <SectionHeader
           label="The components"
-          title="Precision components we deal in:"
+          title="Precision parts for your machine"
           intro="Hydraulic spools and cylinders for backhoes and loaders, seal kits for valves and rams, and the specialised parts that keep machines working."
         />
 
