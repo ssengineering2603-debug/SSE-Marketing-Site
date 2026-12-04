@@ -64,7 +64,7 @@ export function Hero() {
       <HeroStage
         slides={slides}
       >
-        <h1 className="display text-shadow-hero text-[clamp(38px,4.4vw,72px)] font-extrabold leading-[0.98] tracking-[-0.03em]">
+        <h1 className="display text-shadow-hero text-[clamp(38px,4.4vw,72px)] font-extrabold leading-[0.98] tracking-[-0.03em] max-[380px]:text-[8.9vw]">
           Precision engineering.
           <br />
           <span className="text-accent">Reliable performance.</span>
@@ -76,7 +76,7 @@ export function Hero() {
           Precision aftermarket hydraulic spools, seal kits &amp; wiper seals
           for backhoe loaders &amp; excavators. Built to high quality standards.
         </p>
-        <div className="mt-9 flex flex-wrap justify-center gap-3">
+        <div className="hero-actions mt-9 flex flex-wrap justify-center gap-3">
           <ButtonLink href="/products?category=spool-valves" variant="light">
             Find your spool
           </ButtonLink>
@@ -86,16 +86,14 @@ export function Hero() {
         </div>
         <a
           href="#products"
-          className="group mt-6 inline-flex max-w-[32ch] flex-col items-center gap-3 rounded-md text-center text-sm font-bold leading-relaxed text-white"
+          className="group mt-6 inline-flex min-h-16 max-w-full items-center gap-3 rounded-md border-2 border-white bg-accent px-4 py-2 text-left text-base font-bold leading-tight text-ink shadow-lg transition-colors hover:bg-white focus-visible:bg-white motion-reduce:transition-none sm:min-h-[72px] sm:px-5 sm:text-lg"
         >
-          <span className="text-shadow-hero">Scroll down for product catalogue and enquiry</span>
-          <span className="grid h-12 w-12 shrink-0 place-items-center overflow-hidden rounded-md bg-accent text-white shadow-lg transition-colors duration-200 group-hover:bg-[#de6b0d] group-focus-visible:bg-[#de6b0d] motion-reduce:transition-none">
-            <ChevronDownIcon
-              size={30}
-              strokeWidth={4}
-              className="motion-safe:animate-[scroll-down_1.6s_ease-in-out_infinite]"
-            />
-          </span>
+          <span className="max-w-[23ch] text-balance">Scroll down for product catalogue and enquiry</span>
+          <ChevronDownIcon
+            size={40}
+            strokeWidth={4}
+            className="shrink-0 motion-safe:transition-transform motion-safe:group-hover:translate-y-1 motion-safe:group-focus-visible:translate-y-1"
+          />
         </a>
       </HeroStage>
     </>

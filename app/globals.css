@@ -87,6 +87,36 @@
     right: var(--hero-frame-gap);
   }
 
+  @media (max-width: 380px) {
+    .hero-stage {
+      height: auto;
+      min-height: 0;
+    }
+
+    .hero-stage > .hero-copy {
+      min-height: calc(100svh - 2 * var(--hero-frame-gap));
+      padding-block: 6rem 5rem;
+    }
+
+    .hero-stage .hero-actions {
+      margin-top: 1.25rem;
+      gap: 0.5rem;
+    }
+
+    .hero-actions .btn {
+      min-height: 44px;
+      padding-inline: 12px;
+    }
+
+    .hero-actions .btn-ic {
+      display: none;
+    }
+
+    .hero-actions .btn:not(:hover):not(:focus-visible)::before {
+      transform: translateY(-50%) scale(0);
+    }
+  }
+
   /* Display headings and shared text scales */
   .display {
     font-family: var(--font-display), "Arial Narrow", sans-serif;
