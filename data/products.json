@@ -994,7 +994,7 @@
   {
     "id": 32,
     "slug": "cat-424-excavator-seal-kit",
-    "name": "CAT 424 Excavator Seal Kit",
+    "name": "CAT 424 Excavator Valve Block Wiper Seal Kit",
     "category": "seal-kits",
     "part_number": "SSE-SK-CAT-424",
     "machine": "CAT",
@@ -1002,13 +1002,27 @@
     "year_from": null,
     "year_to": null,
     "valve_block": "—",
-    "spool_position": "Valve block",
-    "pack_size": "1 kit",
+    "spool_position": "Excavator valve block",
+    "pack_size": "1 kit (12 sets)",
     "material": "NBR seals with PU wipers",
-    "images": [],
-    "description": "Excavator seal kit for CAT 424 machines.",
+    "images": [
+      "/images/products/cat-424-excavator-seal-kit/packet.jpg",
+      "/images/products/cat-424-excavator-seal-kit/overhead.webp",
+      "/images/products/cat-424-excavator-seal-kit/front.webp",
+      "/images/products/cat-424-excavator-seal-kit/left.webp",
+      "/images/products/cat-424-excavator-seal-kit/rear.webp"
+    ],
+    "description": "Wiper seal kit for the CAT 424 excavator valve block. The packet contains one kit of 12 sets.",
     "price": "",
-    "in_stock": ""
+    "in_stock": "",
+    "image_labels": [
+      "Original supplied photo",
+      "Overhead · reference illustration",
+      "Low front · reference illustration",
+      "Front left · reference illustration",
+      "Rear right · reference illustration"
+    ],
+    "image_note": "The first photo shows the supplied packet. The four illustrations show seal profiles from different angles. Refer to the packet for kit contents."
   },
   {
     "id": 33,
@@ -1071,5 +1085,104 @@
       "Right three-quarter",
       "Overhead"
     ]
+  },
+  {
+    "id": 35,
+    "slug": "excavator-valve-block-wiper-seal-kit",
+    "name": "Excavator Valve Block Wiper Seal Kit",
+    "category": "seal-kits",
+    "part_number": "",
+    "machine": "Excavator",
+    "model": "",
+    "year_from": null,
+    "year_to": null,
+    "valve_block": "—",
+    "spool_position": "Excavator valve block",
+    "pack_size": "1 kit",
+    "material": "Confirmed on enquiry",
+    "images": [
+      "/images/products/excavator-valve-block-wiper-seal-kit/packet.jpg",
+      "/images/products/excavator-valve-block-wiper-seal-kit/overhead.webp",
+      "/images/products/excavator-valve-block-wiper-seal-kit/front.webp",
+      "/images/products/excavator-valve-block-wiper-seal-kit/left.webp",
+      "/images/products/excavator-valve-block-wiper-seal-kit/rear.webp"
+    ],
+    "image_labels": [
+      "Original supplied photo",
+      "Overhead · reference illustration",
+      "Low front · reference illustration",
+      "Front left · reference illustration",
+      "Rear right · reference illustration"
+    ],
+    "image_note": "The first photo shows the supplied packet. The four illustrations show seal profiles from different angles. Refer to the packet for kit contents.",
+    "description": "The packet identifies one excavator valve block wiper seal kit. Send the machine model and valve block identification to confirm fitment.",
+    "price": "",
+    "in_stock": ""
+  },
+  {
+    "id": 36,
+    "slug": "jcb-2d-excavator-wiper-seal-kit-12-sets",
+    "name": "JCB 2D Excavator Wiper Seal Kit (12 Sets)",
+    "category": "seal-kits",
+    "part_number": "",
+    "machine": "JCB",
+    "model": "2D",
+    "year_from": null,
+    "year_to": null,
+    "valve_block": "—",
+    "spool_position": "Excavator valve block",
+    "pack_size": "1 kit (12 sets)",
+    "material": "Confirmed on enquiry",
+    "images": [
+      "/images/products/jcb-2d-excavator-wiper-seal-kit-12-sets/packet.jpg",
+      "/images/products/jcb-2d-excavator-wiper-seal-kit-12-sets/overhead.webp",
+      "/images/products/jcb-2d-excavator-wiper-seal-kit-12-sets/front.webp",
+      "/images/products/jcb-2d-excavator-wiper-seal-kit-12-sets/left.webp",
+      "/images/products/jcb-2d-excavator-wiper-seal-kit-12-sets/rear.webp"
+    ],
+    "image_labels": [
+      "Original supplied photo",
+      "Overhead · reference illustration",
+      "Low front · reference illustration",
+      "Front left · reference illustration",
+      "Rear right · reference illustration"
+    ],
+    "image_note": "The first photo shows the supplied packet. The four illustrations show seal profiles from different angles. Refer to the packet for kit contents.",
+    "description": "Wiper seal kit for the JCB 2D excavator valve block. This packet is the 12-set version.",
+    "price": "",
+    "in_stock": ""
+  },
+  {
+    "id": 37,
+    "slug": "lnt-seal-kit",
+    "name": "L&T Seal Kit",
+    "category": "seal-kits",
+    "part_number": "",
+    "machine": "L&T",
+    "model": "",
+    "year_from": null,
+    "year_to": null,
+    "valve_block": "—",
+    "spool_position": "—",
+    "pack_size": "1 kit (contents confirmed on enquiry)",
+    "material": "Confirmed on enquiry",
+    "images": [
+      "/images/products/lnt-seal-kit/packet.jpg",
+      "/images/products/lnt-seal-kit/overhead.webp",
+      "/images/products/lnt-seal-kit/front.webp",
+      "/images/products/lnt-seal-kit/left.webp",
+      "/images/products/lnt-seal-kit/rear.webp"
+    ],
+    "image_labels": [
+      "Original supplied photo",
+      "Overhead · reference illustration",
+      "Low front · reference illustration",
+      "Front left · reference illustration",
+      "Rear right · reference illustration"
+    ],
+    "image_note": "The first photo shows the supplied packet. The four illustrations show seal profiles from different angles. Refer to the packet for kit contents.",
+    "description": "The supplied packet carries a handwritten L&T marking. Confirm the machine model, seal sizes and application when ordering.",
+    "price": "",
+    "in_stock": ""
   }
 ]

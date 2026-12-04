@@ -66,4 +66,21 @@ for (const [slug, query, type] of [
 const existing = products.find(p => p.part_number);
 assert.equal(productSchema(existing).sku, existing.part_number);
 assert.ok(new URL(productWhatsappHref(existing.part_number, existing.name)).searchParams.get("text").includes(existing.part_number));
+
+for (const [slug, pack] of [
+  ["cat-424-excavator-seal-kit", "1 kit (12 sets)"],
+  ["excavator-valve-block-wiper-seal-kit", "1 kit"],
+  ["jcb-2d-excavator-wiper-seal-kit-12-sets", "1 kit (12 sets)"],
+  ["lnt-seal-kit", "1 kit (contents confirmed on enquiry)"],
+]) {
+  const kit = getProductBySlug(slug);
+  assert.equal(kit.category, "seal-kits");
+  assert.equal(kit.pack_size, pack);
+  assert.equal(kit.images.length, 5);
+  assert.equal(kit.image_labels[0], "Original supplied photo");
+  assert.equal(new Set(kit.images).size, 5);
+}
+const lntPacket = getProductBySlug("lnt-seal-kit");
+assert.equal(getPartType(lntPacket), "Seal kit");
+assert.ok(!JSON.stringify(getDescriptionSections(lntPacket)).includes("valve block"));
 console.log(`Catalogue checks passed for ${products.length} products and ${categories.length} categories.`);

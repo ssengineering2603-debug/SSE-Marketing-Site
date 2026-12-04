@@ -15,6 +15,7 @@ export function getPartType(product: Product): string {
       if (position.includes("3 spools")) return "Loader spool set (3 spools)";
       return `${position} spool`;
     case "seal-kits":
+      if (!hasValue(position)) return "Seal kit";
       if (position === "Ram cylinder") return "Ram cylinder seals";
       return position === "Pump" ? "Hydraulic pump seal kit" : "Valve block seal kit";
     case "hydraulic-cylinders":
@@ -40,7 +41,7 @@ export function getSpecRows(product: Product): SpecRow[] {
   const rows: SpecRow[] = [
     { label: "Part type", value: getPartType(product) },
     { label: "Material", value: product.material },
-    { label: "Usage / application", value: `${product.machine} ${product.model}` },
+    { label: "Usage / application", value: `${product.machine} ${product.model}`.trim() },
   ];
   if (hasValue(product.valve_block)) rows.push({ label: "Valve block", value: product.valve_block });
   rows.push(
@@ -81,6 +82,13 @@ function explainer(product: Product): Explainer {
         signs: ["The boom or dipper creeps down on its own", "Digging movements are slow, weak or jerky", "Oil leaking around the spool ends", "A lever that sticks or does not spring back to neutral"],
       };
     case "seal-kits":
+      if (!hasValue(position)) {
+        return {
+          what: product.description,
+          where: "SSE can identify the application from the machine model, the assembly being repaired and the dimensions of the old seals.",
+          signs: ["Seals found worn or damaged during inspection", "The assembly is being resealed during repair"],
+        };
+      }
       if (position === "Ram cylinder") {
         return {
           what: "Ram cylinder seals are replacement sealing components for hydraulic cylinders. The required seal profiles and sizes depend on the cylinder being serviced; the supplied photo shows a reference assortment.",
@@ -148,6 +156,7 @@ export function getDescriptionSections(product: Product): DescriptionSection[] {
   const brands = product.machine.split("/").map((value) => value.trim()).join(", ");
   const years = formatYearRange(product.year_from, product.year_to);
   const cylinderPart = product.category === "hydraulic-cylinders" || product.spool_position === "Ram cylinder";
+  const unnumberedSealKit = product.category === "seal-kits" && !product.part_number && !cylinderPart;
   const fitChecks = [
     `Machine and model: ${product.machine} ${product.model}`.trim(),
     years ? `Model year: ${years}` : "Model year: tell us the year of your machine",
@@ -156,7 +165,9 @@ export function getDescriptionSections(product: Product): DescriptionSection[] {
       : "",
     cylinderPart
       ? "Send photos of the cylinder and old seals, any identification marks, and the required dimensions. We will confirm the correct assembly or seal sizes before dispatch."
-      : "If unsure, send a photo of the old part and its valve block. We will confirm before dispatch.",
+      : unnumberedSealKit
+        ? "Send photos of the old seals and the assembly they came from so SSE can confirm the kit."
+        : "If unsure, send a photo of the old part and its valve block. We will confirm before dispatch.",
   ].filter(Boolean);
 
   return [
@@ -169,7 +180,9 @@ export function getDescriptionSections(product: Product): DescriptionSection[] {
       paragraphs: [
         cylinderPart
           ? "The cylinder assembly or seal selection agreed in your quotation. Confirm part number, dimensions, material, quantity and supplied contents with SSE before ordering. The reference images do not specify a complete kit or guarantee compatibility."
-          : `${product.pack_size}, SSE part number ${product.part_number}. Material: ${product.material.toLowerCase()}. Spools are sleeved in protective tubes; seal kits come in sealed, labelled packs.`,
+          : unnumberedSealKit
+            ? `${product.pack_size}. SSE will confirm the part number and seal material on enquiry.`
+            : `${product.pack_size}, SSE part number ${product.part_number}. Material: ${product.material.toLowerCase()}. Spools are sleeved in protective tubes; seal kits come in sealed, labelled packs.`,
       ],
     },
     {
@@ -177,7 +190,9 @@ export function getDescriptionSections(product: Product): DescriptionSection[] {
       paragraphs: [
         cylinderPart
           ? "These listings cover parts available on enquiry, not a confirmed fit for every backhoe or loader. Additional AI-generated views are illustrations based on the supplied photograph; use the original reference and confirmed measurements when selecting a part."
-          : `Brand names and model numbers (${brands} ${product.model}) are used only to identify fitment. ${site.name} is not affiliated with these manufacturers. This is an aftermarket replacement part made to match the original fitment.`,
+          : unnumberedSealKit
+            ? "Match the packet label, seal profiles and dimensions to the application before ordering."
+            : `Brand names and model numbers (${brands} ${product.model}) are used only to identify fitment. ${site.name} is not affiliated with these manufacturers. This is an aftermarket replacement part made to match the original fitment.`,
       ],
     },
     {
