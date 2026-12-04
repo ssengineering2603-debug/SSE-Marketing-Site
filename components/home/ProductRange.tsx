@@ -15,7 +15,7 @@ export function ProductRange() {
       <Container>
         <SectionHeader
           label="The components"
-          title={`${categoryCounts.length} product categories. One catalogue.`}
+          title="Precision components we deal in:"
           intro="Hydraulic spools and cylinders for backhoes and loaders, seal kits for valves and rams, and the specialised parts that keep machines working."
         />
 
