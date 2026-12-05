@@ -93,6 +93,7 @@ export async function POST(request: Request) {
       headers: {
         "Content-Type": "application/json",
         Accept: "application/json",
+        Origin: new URL(quotePage).origin,
         Referer: quotePage,
       },
       body: JSON.stringify({
@@ -103,13 +104,30 @@ export async function POST(request: Request) {
       }),
       signal: AbortSignal.timeout(15000),
     });
-    const receipt = await response.json();
+    // FormSubmit can return JSON with a text/html content type.
+    const receipt = await response.json().catch(() => null);
     if (response.ok && (receipt?.success === true || receipt?.success === "true")) {
       return NextResponse.json({ ok: true });
     }
-    console.error("FormSubmit rejected the quote request", response.status);
-  } catch {
-    console.error("Could not obtain a FormSubmit receipt.");
+    if (response.ok && typeof receipt?.message === "string" && /needs activation/i.test(receipt.message)) {
+      console.warn("FormSubmit recipient activation pending");
+      return NextResponse.json(
+        { error: "Email delivery is awaiting activation. For a quote now, please call or WhatsApp us." },
+        { status: 503 },
+      );
+    }
+    console.error("FormSubmit rejected the quote request", {
+      status: response.status,
+      contentType: response.headers.get("content-type"),
+      challenge: response.headers.get("cf-mitigated"),
+      hasReceipt: receipt !== null,
+    });
+  } catch (error) {
+    const cause = error instanceof Error ? error.cause : undefined;
+    console.error("FormSubmit connection failed", {
+      name: error instanceof Error ? error.name : "Unknown",
+      code: cause && typeof cause === "object" && "code" in cause ? cause.code : undefined,
+    });
   }
 
   return NextResponse.json(
