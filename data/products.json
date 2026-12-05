@@ -850,23 +850,24 @@
     "spool_position": "Front axle",
     "material": "Forged steel, machined",
     "images": [
-      "/images/products/stub-axle-with-front-hub-seal/ai-front-v1.webp",
-      "/images/products/stub-axle-with-front-hub-seal/ai-three-quarter-left-v1.webp",
-      "/images/products/stub-axle-with-front-hub-seal/ai-three-quarter-right-v1.webp",
-      "/images/products/stub-axle-with-front-hub-seal/ai-end-oblique-v1.webp",
+      "/images/products/stub-axle-with-front-hub-seal/axle-seal-front.webp",
+      "/images/products/stub-axle-with-front-hub-seal/axle-seal-side.webp",
+      "/images/products/stub-axle-with-front-hub-seal/axle-seal-threaded-end.webp",
+      "/images/products/stub-axle-with-front-hub-seal/axle-seal-elevated.webp",
       "/images/products/stub-axle-with-front-hub-seal/original-catalog.jpg"
     ],
     "description": "Stub axle for JCB 3DX supplied with the matching front hub seal.",
     "price": "",
     "in_stock": "",
-    "image_note": "Front hub seal shown; the stub axle assembly is not pictured. Confirm complete set contents when enquiring.",
+    "image_note": "The four illustrations show one JCB 3DX stub axle variant beside the front hub seal. Confirm the axle variant and seal dimensions with SSE before ordering. The original catalogue photograph shows the seal only.",
     "image_labels": [
-      "Front",
-      "Left three-quarter",
-      "Right three-quarter",
-      "End oblique",
-      "Original catalog"
-    ]
+      "Front view · illustration",
+      "Side profile · illustration",
+      "Threaded-end view · illustration",
+      "Elevated view · illustration",
+      "Original catalogue photo · seal only"
+    ],
+    "image_background": "white"
   },
   {
     "id": 28,

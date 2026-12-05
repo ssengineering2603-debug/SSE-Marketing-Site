@@ -69,7 +69,7 @@ export const categories: Category[] = [
     index: "07",
     description:
       "Stub axle assemblies supplied with the matching front hub seal.",
-    image: "/images/products/stub-axle-with-front-hub-seal/ai-front-v1.webp",
+    image: "/images/products/stub-axle-with-front-hub-seal/axle-seal-front.webp",
   },
   {
     slug: "hydraulic-cylinders",
