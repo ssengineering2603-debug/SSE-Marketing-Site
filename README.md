@@ -36,7 +36,7 @@ Edit `.env.local` before starting:
 
 - `NEXT_PUBLIC_CONTACT_PHONE` can override the primary call number; the site defaults to `+91 78349 20393`. WhatsApp uses `+91 63603 10110`, and the additional call number is `+91 98918 83446`.
 - Set `NEXT_PUBLIC_SITE_URL=http://localhost:3000` for local development. The domain in `.env.example` is an example, not evidence of a configured production domain.
-- Set `QUOTE_TO_EMAIL` to your test inbox to enable FormSubmit locally. Leave it empty to disable local email.
+- Set `QUOTE_PUBLIC_FORM_ID` to your FormSubmit alias or a public test address for browser submissions. `QUOTE_TO_EMAIL` configures server-side submissions. Leave both empty to disable local email.
 
 ```sh
 npm run dev

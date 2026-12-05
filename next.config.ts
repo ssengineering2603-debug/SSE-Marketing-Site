@@ -20,7 +20,7 @@ const csp = [
   "frame-ancestors 'none'",
   "object-src 'none'",
   "base-uri 'self'",
-  "form-action 'self'",
+  "form-action 'self' https://formsubmit.co",
   // Safari otherwise upgrades localhost assets to HTTPS, but next dev serves HTTP.
   ...(isDev ? [] : ["upgrade-insecure-requests"]),
 ].join("; ");

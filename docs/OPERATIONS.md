@@ -22,6 +22,7 @@ A new maintainer needs repository access and access to the correct Vercel team/p
 | `NEXT_PUBLIC_SITE_URL` | Metadata, canonical URLs, sitemap and structured data | Defaults to `https://sse-rosy.vercel.app`; set to the final canonical origin when a custom domain is connected |
 | `NEXT_PUBLIC_CONTACT_PHONE` | Footer, calls and business schema | Defaults to `+91 78349 20393`; `site.phoneNumbers` also includes `+91 98918 83446`. WhatsApp uses `site.whatsappNumber` in `lib/site.ts`. |
 | `QUOTE_TO_EMAIL` | FormSubmit recipient | Set the destination inbox in Production. An empty value disables forwarding. |
+| `QUOTE_PUBLIC_FORM_ID` | Browser form destination | Set the FormSubmit alias from the activation email, or an address intended to be visible to visitors. This enables browser verification when FormSubmit challenges server traffic. |
 
 `NEXT_PUBLIC_` values are public build configuration. Updating them requires rebuilding and redeploying; restarting a browser does not rewrite an old deployment. Server secrets must also be applied to a new deployment before relying on the updated configuration. Restart the local dev server after changing `.env.local`. See [Vercel environment variables](https://vercel.com/docs/environment-variables) for the current deployment and environment-scope rules.
 
@@ -60,7 +61,7 @@ When this symptom reappears, inspect the relevant environment scope and deployme
 
 ## Activate quotation emails
 
-1. Set `QUOTE_TO_EMAIL` in the Vercel production environment and deploy the change.
+1. Configure the browser destination in `QUOTE_PUBLIC_FORM_ID` and deploy. If the recipient address should stay private, use the alias supplied by FormSubmit after activation. `QUOTE_TO_EMAIL` is the separate destination for server-side submissions.
 2. Submit a test enquiry at `/quote`. Open the FormSubmit activation email in the recipient inbox and confirm the form.
 3. Submit a second enquiry and check the inbox for the quote details. Repeat activation and delivery checks when the recipient changes.
 

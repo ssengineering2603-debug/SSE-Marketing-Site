@@ -65,13 +65,15 @@ export function QuoteForm({ product }: { product?: Product }) {
     try {
       const response = await fetch("/api/quote", {
         method: "POST",
-        headers: { "Content-Type": "application/json" },
+        headers: { "Content-Type": "application/json", "X-Quote-Delivery": "browser" },
         body: JSON.stringify(payload),
       });
       const result = (await response.json()) as {
         ok?: boolean;
         error?: string;
         errors?: Errors;
+        action?: string;
+        fields?: Record<string, string>;
       };
 
       if (!response.ok) {
@@ -89,6 +91,25 @@ export function QuoteForm({ product }: { product?: Product }) {
         return;
       }
 
+      if (result.action && result.fields) {
+        // A top-level form lets the customer complete FormSubmit's verification.
+        const delivery = document.createElement("form");
+        delivery.method = "POST";
+        delivery.action = result.action;
+        for (const [name, value] of Object.entries(result.fields)) {
+          const field = document.createElement("input");
+          field.type = "hidden";
+          field.name = name;
+          field.value = value;
+          delivery.appendChild(field);
+        }
+        document.body.appendChild(delivery);
+        delivery.submit();
+        delivery.remove();
+        setStatus("idle");
+        return;
+      }
+      if (result.ok !== true) throw new Error("Missing quote confirmation");
       setStatus("success");
     } catch {
       setStatus("error");

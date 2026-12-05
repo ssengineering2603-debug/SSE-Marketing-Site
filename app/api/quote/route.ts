@@ -77,6 +77,23 @@ export async function POST(request: Request) {
     return NextResponse.json({ ok: true });
   }
 
+  const quotePage = `${site.url}/quote`;
+  const subject = fields.partNumber || fields.product || fields.machine || "General enquiry";
+  const submission = {
+    ...fields,
+    _subject: `Quote request — ${subject.replace(/[\r\n]+/g, " ")}`,
+    _template: "table",
+    _url: quotePage,
+  };
+
+  const publicFormId = process.env.QUOTE_PUBLIC_FORM_ID?.trim();
+  if (publicFormId && request.headers.get("X-Quote-Delivery") === "browser") {
+    return NextResponse.json({
+      action: `https://formsubmit.co/${encodeURIComponent(publicFormId)}`,
+      fields: submission,
+    }, { headers: { "Cache-Control": "no-store" } });
+  }
+
   const recipient = process.env.QUOTE_TO_EMAIL?.trim();
   if (!recipient) {
     return NextResponse.json(
@@ -85,8 +102,6 @@ export async function POST(request: Request) {
     );
   }
 
-  const quotePage = `${site.url}/quote`;
-  const subject = fields.partNumber || fields.product || fields.machine || "General enquiry";
   try {
     const response = await fetch(`https://formsubmit.co/ajax/${encodeURIComponent(recipient)}`, {
       method: "POST",
@@ -96,12 +111,7 @@ export async function POST(request: Request) {
         Origin: new URL(quotePage).origin,
         Referer: quotePage,
       },
-      body: JSON.stringify({
-        ...fields,
-        _subject: `Quote request — ${subject.replace(/[\r\n]+/g, " ")}`,
-        _template: "table",
-        _url: quotePage,
-      }),
+      body: JSON.stringify(submission),
       signal: AbortSignal.timeout(15000),
     });
     // FormSubmit can return JSON with a text/html content type.

@@ -125,7 +125,7 @@ The browser sends JSON to `/api/quote` and displays submitting, success or error
 
 The server checks request origin and JSON content type, applies a nominal 8 KiB body limit and a 10-request-per-10-minute IP window, then parses and validates fields. Strings are trimmed, null characters removed and overlong values truncated to the limits in `lib/validation.ts`. The body check uses declared bytes and, after reading, JavaScript string length; it is not a streaming byte cap.
 
-After validation, a filled honeypot receives `{ "ok": true }` without sending email. The server posts validated fields to the FormSubmit AJAX endpoint for `QUOTE_TO_EMAIL`. The subject prefers part number, then product, then machine. The submitted email field lets the recipient reply to the customer when provided.
+After validation, a filled honeypot receives `{ "ok": true }` without sending email. For the website form, the browser asks for a handoff with `X-Quote-Delivery: browser`. When `QUOTE_PUBLIC_FORM_ID` is configured, the server returns the FormSubmit action and validated fields. The browser posts those fields to FormSubmit so the visitor can complete verification and see the provider's confirmation. Other clients use the server-side AJAX endpoint for `QUOTE_TO_EMAIL`. The subject prefers part number, then product, then machine.
 
 | HTTP status | Current meaning |
 | --- | --- |
