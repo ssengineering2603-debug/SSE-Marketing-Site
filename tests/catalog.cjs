@@ -25,7 +25,7 @@ function load(relative) {
 
 const { products, getProductBySlug } = load("lib/products");
 const { categories } = load("data/categories");
-const { filterProducts } = load("lib/filters");
+const { filterProducts, parseProductFilters } = load("lib/filters");
 const { getPartType, getSpecRows, getDescriptionSections } = load("lib/product-content");
 const { productWhatsappHref } = load("lib/links");
 const { productSchema } = load("lib/schema");
@@ -64,6 +64,10 @@ for (const [slug, query, type] of [
   assert.ok(!message.includes("()"));
 }
 const existing = products.find(p => p.part_number);
+const walvoilFilters = parseProductFilters({ machine: "Case", valve: "Walvoil", q: "excavator" });
+assert.equal(walvoilFilters.machine, "Case");
+assert.ok(filterProducts(walvoilFilters).some(p => p.slug === "lnt-terex-escorts-case-excavator-spool-walvoil"));
+assert.ok(filterProducts({ machine: "Caterpillar" }).some(p => p.slug === "cat-424b-excavator-spool"));
 assert.equal(productSchema(existing).sku, existing.part_number);
 assert.ok(new URL(productWhatsappHref(existing.part_number, existing.name)).searchParams.get("text").includes(existing.part_number));
 

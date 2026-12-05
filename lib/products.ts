@@ -61,10 +61,11 @@ export function getCategoryImage(slug: string): string | undefined {
 }
 
 export function machineMatches(product: Product, brand: string): boolean {
+  const query = brand.trim().toLowerCase();
   return product.machine
     .split("/")
     .map((value) => value.trim().toLowerCase())
-    .includes(brand.trim().toLowerCase());
+    .some((value) => value === query || (query === "caterpillar" && value === "cat"));
 }
 
 export function getMachineCounts() {

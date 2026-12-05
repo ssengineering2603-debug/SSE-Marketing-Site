@@ -18,7 +18,7 @@ export const site = {
   shortName: "SSE",
   tagline: "Precision Engineering. Reliable Performance.",
   description:
-    "Manufacturer and supplier of high-precision hydraulic spools, seal kits and aftermarket spares for backhoe loaders and excavators — JCB, L&T, Escorts, Terex, Bull, Caterpillar and Mahindra. 7+ years of experience, based in Faridabad.",
+    "Manufacturer and supplier of high-precision hydraulic spools, seal kits and aftermarket spares for backhoe loaders and excavators — JCB, L&T, Escorts, Terex, Bull, Caterpillar, Case and Mahindra. 7+ years of experience, based in Faridabad.",
   url: url.replace(/\/$/, ""),
   locale: "en_IN",
   emails: ["ssengineering2603@gmail.com", "mavi_65@yahoo.in"],
@@ -31,12 +31,12 @@ export const site = {
   hours: "Mon–Sat · 9:30–18:30 IST",
   mapsUrl: "https://maps.apple/p/L-AhtmVcMXE-uw",
   directionsUrl: "https://maps.apple.com/directions?destination=28.346136,77.322861",
-  machines: ["JCB", "L&T", "Escorts", "Terex", "Bull", "Caterpillar", "Mahindra"],
+  machines: ["JCB", "L&T", "Escorts", "Terex", "Bull", "Caterpillar", "Case", "Mahindra"],
   stats: [
     { value: 7, suffix: "+", label: "Years of industry experience" },
     { value: 15, suffix: "+", label: "States supplied across India" },
     { value: 70, suffix: "+", label: "Product variants" },
-    { value: 7, suffix: "", label: "Equipment brands served" },
+    { value: 8, suffix: "", label: "Equipment brands served" },
   ],
   nav: [
     { label: "Home", href: "/" },

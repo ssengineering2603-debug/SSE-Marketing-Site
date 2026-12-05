@@ -17,7 +17,10 @@ export function getPartType(product: Product): string {
     case "seal-kits":
       if (!hasValue(position)) return "Seal kit";
       if (position === "Ram cylinder") return "Ram cylinder seals";
-      return position === "Pump" ? "Hydraulic pump seal kit" : "Valve block seal kit";
+      if (position === "Pump") return "Hydraulic pump seal kit";
+      return position.toLowerCase().includes("valve block")
+        ? "Valve block seal kit"
+        : position;
     case "hydraulic-cylinders":
       return "Slew and hydraulic cylinders";
     case "hydro-clamp-seals":
@@ -103,6 +106,13 @@ function explainer(product: Product): Explainer {
           signs: ["Oil leaking from the pump body or shaft", "Loss of pressure across all hydraulic services", "The pump has been opened for repair (always fit new seals)"],
         };
       }
+      if (!position.toLowerCase().includes("valve block")) {
+        return {
+          what: product.description,
+          where: `At the ${position.toLowerCase()} application named in this listing. Confirm the machine and exact fitment before ordering.`,
+          signs: ["Wear or damage identified during inspection", "Leakage or failure at the listed application", "The assembly is being repaired or resealed"],
+        };
+      }
       return {
         what: "A seal kit is a set of wiper seals and O-rings for the control valve block. Wiper seals sit at the ends of each spool: they stop oil leaking out and stop dust getting in, which would scratch the spools.",
         where: `On the control valve block of the ${machine}, at both ends of every spool. It is fitted when spools are serviced or when the valve block starts to leak.`,
@@ -180,8 +190,8 @@ export function getDescriptionSections(product: Product): DescriptionSection[] {
       paragraphs: [
         cylinderPart
           ? "The cylinder assembly or seal selection agreed in your quotation. Confirm part number, dimensions, material, quantity and supplied contents with SSE before ordering. The reference images do not specify a complete kit or guarantee compatibility."
-          : unnumberedSealKit
-            ? `${product.pack_size}. SSE will confirm the part number and seal material on enquiry.`
+          : !product.part_number
+            ? `${product.pack_size}. SSE will confirm the part number and material on enquiry.`
             : `${product.pack_size}, SSE part number ${product.part_number}. Material: ${product.material.toLowerCase()}. Spools are sleeved in protective tubes; seal kits come in sealed, labelled packs.`,
       ],
     },

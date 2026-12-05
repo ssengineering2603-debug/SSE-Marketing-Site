@@ -23,7 +23,7 @@ export const categories: Category[] = [
     shortName: "Seals",
     index: "02",
     description:
-      "Seal kits for hydraulic rams, spools, pumps and loader or excavator valve blocks.",
+      "Spool wiper kits, pump and transmission seals, O-rings and other sealing parts for earthmoving equipment.",
     image: "/images/products/jcb-hydraulic-pump-seal-kit-parker/packet/ai-front-v2.webp",
   },
   {

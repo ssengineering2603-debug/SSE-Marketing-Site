@@ -20,7 +20,7 @@
       "/images/products/jcb-3dx-loader-spool-husco-2005-2007/ai-end-oblique-v1.webp",
       "/images/products/jcb-3dx-loader-spool-husco-2005-2007/original-catalog.png"
     ],
-    "description": "Aftermarket loader spool for JCB 3DX machines with the Husco valve block, 2005–2007. Supplied as a matched set of two with the correct land spacing and end detail.",
+    "description": "Aftermarket loader spool for JCB 3DX machines with the Husco valve block, 2005–2007. Supplied as a matched set of two with the correct land spacing and end detail. Pages 45 and 55 list 2005–2007. Page 13 labels a Husco loader spool 2005–2008. For a 2008 machine, send a photo of the old spool and the block identification so SSE can match the variant.",
     "price": "",
     "in_stock": "",
     "image_labels": [
@@ -52,7 +52,7 @@
       "/images/products/jcb-3dx-loader-spool-husco-2008-2010/ai-end-oblique-v1.webp",
       "/images/products/jcb-3dx-loader-spool-husco-2008-2010/original-catalog.png"
     ],
-    "description": "Aftermarket loader spool for JCB 3DX machines with the Husco valve block, 2008–2010. Supplied as a matched set of two.",
+    "description": "Aftermarket loader spool for JCB 3DX machines with the Husco valve block, 2008–2010. Supplied as a matched set of two. The catalog also shows reference 70102-8002; confirm the valve block and fitment before ordering. For 2008 machines, the catalog also shows a 2005–2008 Husco variant on page 13.",
     "price": "",
     "in_stock": "",
     "image_labels": [
@@ -130,7 +130,7 @@
   {
     "id": 5,
     "slug": "jcb-3dx-3-spool-loader-set-husco",
-    "name": "JCB 3DX 3-Spool Loader Set — Husco",
+    "name": "JCB 3DX Loader Spools for 3-Spool Valve Block — Husco",
     "category": "spool-valves",
     "part_number": "SSE-SV-3DX-3SP-H",
     "machine": "JCB",
@@ -138,8 +138,8 @@
     "year_from": null,
     "year_to": null,
     "valve_block": "Husco",
-    "spool_position": "Loader — 3 spools",
-    "pack_size": "1 set (3 pcs)",
+    "spool_position": "Loader",
+    "pack_size": "Set contents confirmed on enquiry",
     "material": "Hardened alloy steel, ground and lapped",
     "images": [
       "/images/products/jcb-3dx-3-spool-loader-set-husco/ai-front-v1.webp",
@@ -148,7 +148,7 @@
       "/images/products/jcb-3dx-3-spool-loader-set-husco/ai-end-oblique-v1.webp",
       "/images/products/jcb-3dx-3-spool-loader-set-husco/original-catalog.png"
     ],
-    "description": "Complete three-spool loader set for JCB 3DX with the Husco valve block. Each spool is matched to its position in the block.",
+    "description": "Loader spools for the JCB 3DX Husco three-spool loader valve block. Confirm the required spool positions when ordering.",
     "price": "",
     "in_stock": "",
     "image_labels": [
@@ -158,7 +158,7 @@
       "End oblique",
       "Original catalog"
     ],
-    "image_note": "Photo reproduces the two spools visible in the catalog reference. Confirm all three set components when enquiring."
+    "image_note": "The catalog photos show two spools. SSE will confirm the supplied set contents."
   },
   {
     "id": 6,
@@ -751,7 +751,7 @@
     "year_to": null,
     "valve_block": "—",
     "spool_position": "Valve block",
-    "pack_size": "1 kit (variant dependent)",
+    "pack_size": "Loader: 1 kit (2 sets); excavator: 1 kit (6 sets)",
     "material": "NBR seals with PU wipers",
     "images": [
       "/images/products/jcb-2d-wiper-seal-kit/packet/ai-front-v1.webp",
@@ -761,7 +761,7 @@
       "/images/products/jcb-2d-wiper-seal-kit/packet/original-catalog.png",
       "/images/products/jcb-2d-wiper-seal-kit/packet/original-catalog-excavator.png"
     ],
-    "description": "Wiper seal kits for JCB 2D loader and excavator valve blocks. Confirm the application and kit contents when enquiring.",
+    "description": "Wiper seal kits for JCB 2D loader and excavator valve blocks. The catalog lists the loader kit as 2 sets and the excavator kit as 6 sets; confirm the required valve block when enquiring.",
     "price": "",
     "in_stock": "",
     "image_labels": [
@@ -786,7 +786,7 @@
     "year_to": null,
     "valve_block": "—",
     "spool_position": "Valve block",
-    "pack_size": "1 kit",
+    "pack_size": "Loader: 1 kit (2 sets); excavator: 1 kit (6 sets)",
     "material": "NBR seals with PU wipers",
     "images": [
       "/images/products/lnt-escorts-terex-wiper-seal-kit/packet/ai-front-v1.webp",
@@ -796,7 +796,7 @@
       "/images/products/lnt-escorts-terex-wiper-seal-kit/packet/original-catalog.png",
       "/images/products/lnt-escorts-terex-wiper-seal-kit/packet/original-catalog-excavator.png"
     ],
-    "description": "Wiper seal kit for L&T, Escorts and Terex valve blocks.",
+    "description": "Wiper seal kits for L&T, Escorts and Terex loader and excavator valve blocks. The catalog lists the loader kit as 2 sets and the excavator kit as 6 sets; confirm the required valve block when enquiring.",
     "price": "",
     "in_stock": "",
     "image_labels": [
@@ -1194,5 +1194,302 @@
     "price": "",
     "in_stock": "",
     "image_background": "white"
+  },
+  {
+    "id": 38,
+    "slug": "jcb-49hp-unloader-spool-hydra-control",
+    "name": "JCB 49 HP Loader Unloader Spool — Hydra Control",
+    "category": "spool-valves",
+    "part_number": "",
+    "machine": "JCB",
+    "model": "49 HP loader",
+    "year_from": null,
+    "year_to": null,
+    "valve_block": "Hydra Control",
+    "spool_position": "Unloader",
+    "pack_size": "1 pc (confirm on enquiry)",
+    "material": "Confirmed on enquiry",
+    "images": [
+      "/images/products/jcb-49hp-unloader-spool-hydra-control/catalog-photo.webp",
+      "/images/products/jcb-49hp-unloader-spool-hydra-control/studio-front.webp",
+      "/images/products/jcb-49hp-unloader-spool-hydra-control/studio-left.webp",
+      "/images/products/jcb-49hp-unloader-spool-hydra-control/studio-right.webp",
+      "/images/products/jcb-49hp-unloader-spool-hydra-control/studio-upper-oblique.webp"
+    ],
+    "image_labels": [
+      "Original catalog photo",
+      "Front illustration",
+      "Left oblique illustration",
+      "Right oblique illustration",
+      "Upper oblique illustration"
+    ],
+    "image_note": "The catalog lists a 49 HP loader-valve-block unloader spool for a Hydra Control valve block. Confirm the exact machine and supplied quantity on enquiry. The four studio views are AI illustrations based on the original catalog photo. Use the original to identify the part.",
+    "description": "Unloader spool for a 49 HP loader valve block with Hydra Control. Confirm the machine identification and fitment before ordering.",
+    "price": "",
+    "in_stock": ""
+  },
+  {
+    "id": 39,
+    "slug": "crown-pinion-seal-904-50023",
+    "name": "Crown Pinion Seal",
+    "category": "seal-kits",
+    "part_number": "904-50023",
+    "machine": "Earthmoving equipment",
+    "model": "Crown pinion",
+    "year_from": null,
+    "year_to": null,
+    "valve_block": "—",
+    "spool_position": "Crown pinion seal",
+    "pack_size": "1 pc",
+    "material": "Confirmed on enquiry",
+    "images": [
+      "/images/products/crown-pinion-seal-904-50023/packet/catalog-photo.webp",
+      "/images/products/crown-pinion-seal-904-50023/packet/studio-front.webp",
+      "/images/products/crown-pinion-seal-904-50023/packet/studio-left.webp",
+      "/images/products/crown-pinion-seal-904-50023/packet/studio-right.webp",
+      "/images/products/crown-pinion-seal-904-50023/packet/studio-upper-oblique.webp"
+    ],
+    "image_labels": [
+      "Catalog photo",
+      "Front illustration",
+      "Left oblique illustration",
+      "Right oblique illustration",
+      "Upper oblique illustration"
+    ],
+    "image_note": "Catalog label: 904-50023 Crown Pinion Seal; package marked 1 pc. Confirm exact machine fitment before ordering. The four studio views are AI illustrations based on the original catalog photo. Use the original to identify the part.",
+    "description": "Crown pinion seal identified in the SSE catalog as part 904-50023. Confirm the machine application before ordering.",
+    "price": "",
+    "in_stock": ""
+  },
+  {
+    "id": 40,
+    "slug": "jcb-3dx-charging-pump-seal-904-20226",
+    "name": "JCB 3DX Charging Pump Seal",
+    "category": "seal-kits",
+    "part_number": "904-20226",
+    "machine": "JCB",
+    "model": "3DX charging pump",
+    "year_from": null,
+    "year_to": null,
+    "valve_block": "—",
+    "spool_position": "Charging pump seal",
+    "pack_size": "1 pc",
+    "material": "Confirmed on enquiry",
+    "images": [
+      "/images/products/jcb-3dx-charging-pump-seal-904-20226/packet/catalog-photo.webp",
+      "/images/products/jcb-3dx-charging-pump-seal-904-20226/packet/studio-front.webp",
+      "/images/products/jcb-3dx-charging-pump-seal-904-20226/packet/studio-left.webp",
+      "/images/products/jcb-3dx-charging-pump-seal-904-20226/packet/studio-right.webp",
+      "/images/products/jcb-3dx-charging-pump-seal-904-20226/packet/studio-upper-oblique.webp"
+    ],
+    "image_labels": [
+      "Catalog photo",
+      "Front illustration",
+      "Left oblique illustration",
+      "Right oblique illustration",
+      "Upper oblique illustration"
+    ],
+    "image_note": "Catalog label: 904-20226 Seal Charging Pump, Model 3DX; package marked 1 pc. The four studio views are AI illustrations based on the original catalog photo. Use the original to identify the part.",
+    "description": "Charging pump seal for JCB 3DX, catalog part 904-20226. Confirm pump identification and fitment before ordering.",
+    "price": "",
+    "in_stock": ""
+  },
+  {
+    "id": 41,
+    "slug": "jcb-3dx-transmission-repair-kit-904-14311",
+    "name": "JCB 3DX Transmission Repair Kit",
+    "category": "seal-kits",
+    "part_number": "904-14311",
+    "machine": "JCB",
+    "model": "3DX transmission",
+    "year_from": null,
+    "year_to": null,
+    "valve_block": "—",
+    "spool_position": "Transmission repair kit",
+    "pack_size": "1 kit",
+    "material": "Confirmed on enquiry",
+    "images": [
+      "/images/products/jcb-3dx-transmission-repair-kit-904-14311/packet/catalog-photo.webp",
+      "/images/products/jcb-3dx-transmission-repair-kit-904-14311/packet/studio-front.webp",
+      "/images/products/jcb-3dx-transmission-repair-kit-904-14311/packet/studio-left.webp",
+      "/images/products/jcb-3dx-transmission-repair-kit-904-14311/packet/studio-right.webp",
+      "/images/products/jcb-3dx-transmission-repair-kit-904-14311/packet/studio-upper-oblique.webp"
+    ],
+    "image_labels": [
+      "Catalog photo",
+      "Front illustration",
+      "Left oblique illustration",
+      "Right oblique illustration",
+      "Upper oblique illustration"
+    ],
+    "image_note": "Catalog label: 904-14311 Repairing Kit Transmission 3DX; package marked 1 kit. The four studio views are AI illustrations based on the original catalog photo. Use the original to identify the part.",
+    "description": "Transmission repair kit for JCB 3DX, catalog part 904-14311. Confirm the transmission variant and kit contents before ordering.",
+    "price": "",
+    "in_stock": ""
+  },
+  {
+    "id": 42,
+    "slug": "planetary-hub-o-ring-01-828-00196",
+    "name": "Planetary Hub O-Ring",
+    "category": "seal-kits",
+    "part_number": "01-828-00196",
+    "machine": "Earthmoving equipment",
+    "model": "Planetary hub",
+    "year_from": null,
+    "year_to": null,
+    "valve_block": "—",
+    "spool_position": "Planetary hub O-ring",
+    "pack_size": "Quantity confirmed on enquiry",
+    "material": "Confirmed on enquiry",
+    "images": [
+      "/images/products/planetary-hub-o-ring-01-828-00196/packet/catalog-photo.webp",
+      "/images/products/planetary-hub-o-ring-01-828-00196/packet/studio-front.webp",
+      "/images/products/planetary-hub-o-ring-01-828-00196/packet/studio-left.webp",
+      "/images/products/planetary-hub-o-ring-01-828-00196/packet/studio-right.webp",
+      "/images/products/planetary-hub-o-ring-01-828-00196/packet/studio-upper-oblique.webp"
+    ],
+    "image_labels": [
+      "Catalog photo",
+      "Front illustration",
+      "Left oblique illustration",
+      "Right oblique illustration",
+      "Upper oblique illustration"
+    ],
+    "image_note": "Catalog label: 01-828-00196 Planetary Hub O-Ring. Confirm exact application and quantity on enquiry. The four studio views are AI illustrations based on the original catalog photo. Use the original to identify the part.",
+    "description": "Planetary hub O-ring identified in the SSE catalog as part 01-828-00196. Confirm the machine application and quantity before ordering.",
+    "price": "",
+    "in_stock": ""
+  },
+  {
+    "id": 43,
+    "slug": "brake-piston-seals-813-50012-26",
+    "name": "Brake Piston Seals",
+    "category": "seal-kits",
+    "part_number": "813-50012-26",
+    "machine": "Earthmoving equipment",
+    "model": "Brake piston",
+    "year_from": null,
+    "year_to": null,
+    "valve_block": "—",
+    "spool_position": "Brake piston seals",
+    "pack_size": "1 set",
+    "material": "Confirmed on enquiry",
+    "images": [
+      "/images/products/brake-piston-seals-813-50012-26/packet/catalog-photo.webp",
+      "/images/products/brake-piston-seals-813-50012-26/packet/studio-front.webp",
+      "/images/products/brake-piston-seals-813-50012-26/packet/studio-left.webp",
+      "/images/products/brake-piston-seals-813-50012-26/packet/studio-right.webp",
+      "/images/products/brake-piston-seals-813-50012-26/packet/studio-upper-oblique.webp"
+    ],
+    "image_labels": [
+      "Catalog photo",
+      "Front illustration",
+      "Left oblique illustration",
+      "Right oblique illustration",
+      "Upper oblique illustration"
+    ],
+    "image_note": "Catalog label: 813-50012-26 Brake Piston Seals; package marked 1 set. Confirm exact application before ordering. The four studio views are AI illustrations based on the original catalog photo. Use the original to identify the part.",
+    "description": "Brake piston seal set identified in the SSE catalog as part 813-50012-26. Confirm brake assembly fitment before ordering.",
+    "price": "",
+    "in_stock": ""
+  },
+  {
+    "id": 44,
+    "slug": "jcb-3dx-parker-pump-gear-shaft-seal",
+    "name": "JCB 3DX Parker Pump Gear Shaft Seal",
+    "category": "seal-kits",
+    "part_number": "",
+    "machine": "JCB",
+    "model": "3DX Parker hydraulic pump",
+    "year_from": null,
+    "year_to": null,
+    "valve_block": "—",
+    "spool_position": "Gear shaft seal",
+    "pack_size": "2 pcs",
+    "material": "Confirmed on enquiry",
+    "images": [
+      "/images/products/jcb-3dx-parker-pump-gear-shaft-seal/packet/catalog-photo.webp",
+      "/images/products/jcb-3dx-parker-pump-gear-shaft-seal/packet/studio-front.webp",
+      "/images/products/jcb-3dx-parker-pump-gear-shaft-seal/packet/studio-left.webp",
+      "/images/products/jcb-3dx-parker-pump-gear-shaft-seal/packet/studio-right.webp",
+      "/images/products/jcb-3dx-parker-pump-gear-shaft-seal/packet/studio-upper-oblique.webp"
+    ],
+    "image_labels": [
+      "Catalog photo",
+      "Front illustration",
+      "Left oblique illustration",
+      "Right oblique illustration",
+      "Upper oblique illustration"
+    ],
+    "image_note": "The catalog identifies a Parker hydraulic pump gear shaft seal for JCB 3DX, supplied as 2 pcs. The printed part number is unclear in the source image; confirm it against the old seal. The four studio views are AI illustrations based on the original catalog photo. Use the original to identify the part.",
+    "description": "Gear shaft seal for the Parker hydraulic pump on JCB 3DX. The catalog lists a two-piece pack. Confirm the pump variant and printed part number before ordering.",
+    "price": "",
+    "in_stock": ""
+  },
+  {
+    "id": 45,
+    "slug": "jcb-xtra-gatter-gaiter",
+    "name": "JCB XTRA Gatter / Gaiter",
+    "category": "seal-kits",
+    "part_number": "",
+    "machine": "JCB",
+    "model": "XTRA",
+    "year_from": null,
+    "year_to": null,
+    "valve_block": "—",
+    "spool_position": "XTRA gatter / gaiter",
+    "pack_size": "Quantity confirmed on enquiry",
+    "material": "Confirmed on enquiry",
+    "images": [
+      "/images/products/jcb-xtra-gatter-gaiter/packet/catalog-photo.webp",
+      "/images/products/jcb-xtra-gatter-gaiter/packet/studio-front.webp",
+      "/images/products/jcb-xtra-gatter-gaiter/packet/studio-left.webp",
+      "/images/products/jcb-xtra-gatter-gaiter/packet/studio-right.webp",
+      "/images/products/jcb-xtra-gatter-gaiter/packet/studio-upper-oblique.webp"
+    ],
+    "image_labels": [
+      "Catalog photo",
+      "Front illustration",
+      "Left oblique illustration",
+      "Right oblique illustration",
+      "Upper oblique illustration"
+    ],
+    "image_note": "Catalog label reads “XXTRA GATTER”. Product name and exact fitment should be confirmed on enquiry. The four studio views are AI illustrations based on the original catalog photo. Use the original to identify the part.",
+    "description": "Item listed in the SSE catalog with the label “XXTRA GATTER”. Confirm the exact part name, machine and fitment against the old part before ordering.",
+    "price": "",
+    "in_stock": ""
+  },
+  {
+    "id": 46,
+    "slug": "lnt-terex-escorts-case-excavator-spool-walvoil",
+    "name": "L&T / Terex / Escorts / Case Excavator Spool — Walvoil",
+    "category": "spool-valves",
+    "part_number": "",
+    "machine": "L&T / Terex / Escorts / Case",
+    "model": "Excavator",
+    "year_from": null,
+    "year_to": null,
+    "valve_block": "Walvoil",
+    "spool_position": "Excavator",
+    "pack_size": "Quantity confirmed on enquiry",
+    "material": "Confirmed on enquiry",
+    "images": [
+      "/images/products/lnt-terex-escorts-case-excavator-spool-walvoil/catalog-photo.webp",
+      "/images/products/lnt-terex-escorts-case-excavator-spool-walvoil/studio-front.webp",
+      "/images/products/lnt-terex-escorts-case-excavator-spool-walvoil/studio-left.webp",
+      "/images/products/lnt-terex-escorts-case-excavator-spool-walvoil/studio-right.webp",
+      "/images/products/lnt-terex-escorts-case-excavator-spool-walvoil/studio-upper-oblique.webp"
+    ],
+    "description": "Excavator spool for L&T, Terex, Escorts and Case machines with a Walvoil valve block. Match the block identification and old spool to the catalog photo when enquiring.",
+    "price": "",
+    "in_stock": "",
+    "image_labels": [
+      "Original catalog photo",
+      "Front illustration",
+      "Left oblique illustration",
+      "Right oblique illustration",
+      "Upper oblique illustration"
+    ],
+    "image_note": "The four studio views are AI illustrations based on the original catalog photo. Use the original to identify the part."
   }
 ]

@@ -1,0 +1,221 @@
+{
+  "tool": "Built-in image_gen",
+  "images": [
+    {
+      "product": "JCB 49 HP Loader Unloader Spool — Hydra Control",
+      "reference": "public/images/products/jcb-49hp-unloader-spool-hydra-control/catalog-photo.webp",
+      "image": "public/images/products/jcb-49hp-unloader-spool-hydra-control/studio-front.webp",
+      "prompt": "Studio product catalog photograph of JCB 49 HP Loader Unloader Spool — Hydra Control. Use attached original catalog photograph as the sole reference. Full straight-on view with the long axis vertical. Pure white seamless background, soft even shadows, centered. Precisely match original slenderness, groove counts, spacing, radial holes, shoulder widths, machined metal and endpoints. Keep original visible face oriented toward viewer and eliminate background lettering. One product, one view, no extra objects, no captions."
+    },
+    {
+      "product": "JCB 49 HP Loader Unloader Spool — Hydra Control",
+      "reference": "public/images/products/jcb-49hp-unloader-spool-hydra-control/catalog-photo.webp",
+      "image": "public/images/products/jcb-49hp-unloader-spool-hydra-control/studio-left.webp",
+      "prompt": "Studio product catalog photograph of JCB 49 HP Loader Unloader Spool — Hydra Control. Use attached original catalog photograph as the sole reference. Full view angled 15 degrees from the left, original facing surface visible. Pure white seamless background, soft even shadows, centered. Precisely match original slenderness, groove counts, spacing, radial holes, shoulder widths, machined metal and endpoints. Keep original visible face oriented toward viewer and eliminate background lettering. One product, one view, no extra objects, no captions."
+    },
+    {
+      "product": "JCB 49 HP Loader Unloader Spool — Hydra Control",
+      "reference": "public/images/products/jcb-49hp-unloader-spool-hydra-control/catalog-photo.webp",
+      "image": "public/images/products/jcb-49hp-unloader-spool-hydra-control/studio-right.webp",
+      "prompt": "Studio product catalog photograph of JCB 49 HP Loader Unloader Spool — Hydra Control. Use attached original catalog photograph as the sole reference. Full view angled 15 degrees from the right, original facing surface visible. Pure white seamless background, soft even shadows, centered. Precisely match original slenderness, groove counts, spacing, radial holes, shoulder widths, machined metal and endpoints. Keep original visible face oriented toward viewer and eliminate background lettering. One product, one view, no extra objects, no captions."
+    },
+    {
+      "product": "JCB 49 HP Loader Unloader Spool — Hydra Control",
+      "reference": "public/images/products/jcb-49hp-unloader-spool-hydra-control/catalog-photo.webp",
+      "image": "public/images/products/jcb-49hp-unloader-spool-hydra-control/studio-upper-oblique.webp",
+      "prompt": "Studio product catalog photograph of JCB 49 HP Loader Unloader Spool — Hydra Control. Use attached original catalog photograph as the sole reference. Closer oblique view from above the top edge, with the front face and whole product in frame. Pure white seamless background, soft even shadows, centered. Precisely match original slenderness, groove counts, spacing, radial holes, shoulder widths, machined metal and endpoints. Keep original visible face oriented toward viewer and eliminate background lettering. One product, one view, no extra objects, no captions."
+    },
+    {
+      "product": "Crown Pinion Seal",
+      "reference": "public/images/products/crown-pinion-seal-904-50023/packet/catalog-photo.webp",
+      "image": "public/images/products/crown-pinion-seal-904-50023/packet/studio-front.webp",
+      "prompt": "Studio product catalog photograph of Crown Pinion Seal. Use attached original catalog photograph as the sole reference. Full straight-on view with the long axis vertical. Pure white seamless background, soft even shadows, centered. Photograph the exact same unopened SSE packet and contents. Preserve its existing label, part number, printing, ring graphics, real folds and visible contents exactly using the original front as a photographic texture. Do not show loose parts, invent lettering or expose a hidden side. One product, one view, no extra objects, no captions."
+    },
+    {
+      "product": "Crown Pinion Seal",
+      "reference": "public/images/products/crown-pinion-seal-904-50023/packet/catalog-photo.webp",
+      "image": "public/images/products/crown-pinion-seal-904-50023/packet/studio-left.webp",
+      "prompt": "Studio product catalog photograph of Crown Pinion Seal. Use attached original catalog photograph as the sole reference. Full view angled 15 degrees from the left, original facing surface visible. Pure white seamless background, soft even shadows, centered. Photograph the exact same unopened SSE packet and contents. Preserve its existing label, part number, printing, ring graphics, real folds and visible contents exactly using the original front as a photographic texture. Do not show loose parts, invent lettering or expose a hidden side. One product, one view, no extra objects, no captions."
+    },
+    {
+      "product": "Crown Pinion Seal",
+      "reference": "public/images/products/crown-pinion-seal-904-50023/packet/catalog-photo.webp",
+      "image": "public/images/products/crown-pinion-seal-904-50023/packet/studio-right.webp",
+      "prompt": "Studio product catalog photograph of Crown Pinion Seal. Use attached original catalog photograph as the sole reference. Full view angled 15 degrees from the right, original facing surface visible. Pure white seamless background, soft even shadows, centered. Photograph the exact same unopened SSE packet and contents. Preserve its existing label, part number, printing, ring graphics, real folds and visible contents exactly using the original front as a photographic texture. Do not show loose parts, invent lettering or expose a hidden side. One product, one view, no extra objects, no captions."
+    },
+    {
+      "product": "Crown Pinion Seal",
+      "reference": "public/images/products/crown-pinion-seal-904-50023/packet/catalog-photo.webp",
+      "image": "public/images/products/crown-pinion-seal-904-50023/packet/studio-upper-oblique.webp",
+      "prompt": "Studio product catalog photograph of Crown Pinion Seal. Use attached original catalog photograph as the sole reference. Closer oblique view from above the top edge, with the front face and whole product in frame. Pure white seamless background, soft even shadows, centered. Photograph the exact same unopened SSE packet and contents. Preserve its existing label, part number, printing, ring graphics, real folds and visible contents exactly using the original front as a photographic texture. Do not show loose parts, invent lettering or expose a hidden side. One product, one view, no extra objects, no captions."
+    },
+    {
+      "product": "JCB 3DX Charging Pump Seal",
+      "reference": "public/images/products/jcb-3dx-charging-pump-seal-904-20226/packet/catalog-photo.webp",
+      "image": "public/images/products/jcb-3dx-charging-pump-seal-904-20226/packet/studio-front.webp",
+      "prompt": "Studio product catalog photograph of JCB 3DX Charging Pump Seal. Use attached original catalog photograph as the sole reference. Full straight-on view with the long axis vertical. Pure white seamless background, soft even shadows, centered. Photograph the exact same unopened SSE packet and contents. Preserve its existing label, part number, printing, ring graphics, real folds and visible contents exactly using the original front as a photographic texture. Do not show loose parts, invent lettering or expose a hidden side. One product, one view, no extra objects, no captions."
+    },
+    {
+      "product": "JCB 3DX Charging Pump Seal",
+      "reference": "public/images/products/jcb-3dx-charging-pump-seal-904-20226/packet/catalog-photo.webp",
+      "image": "public/images/products/jcb-3dx-charging-pump-seal-904-20226/packet/studio-left.webp",
+      "prompt": "Studio product catalog photograph of JCB 3DX Charging Pump Seal. Use attached original catalog photograph as the sole reference. Full view angled 15 degrees from the left, original facing surface visible. Pure white seamless background, soft even shadows, centered. Photograph the exact same unopened SSE packet and contents. Preserve its existing label, part number, printing, ring graphics, real folds and visible contents exactly using the original front as a photographic texture. Do not show loose parts, invent lettering or expose a hidden side. One product, one view, no extra objects, no captions."
+    },
+    {
+      "product": "JCB 3DX Charging Pump Seal",
+      "reference": "public/images/products/jcb-3dx-charging-pump-seal-904-20226/packet/catalog-photo.webp",
+      "image": "public/images/products/jcb-3dx-charging-pump-seal-904-20226/packet/studio-right.webp",
+      "prompt": "Studio product catalog photograph of JCB 3DX Charging Pump Seal. Use attached original catalog photograph as the sole reference. Full view angled 15 degrees from the right, original facing surface visible. Pure white seamless background, soft even shadows, centered. Photograph the exact same unopened SSE packet and contents. Preserve its existing label, part number, printing, ring graphics, real folds and visible contents exactly using the original front as a photographic texture. Do not show loose parts, invent lettering or expose a hidden side. One product, one view, no extra objects, no captions."
+    },
+    {
+      "product": "JCB 3DX Charging Pump Seal",
+      "reference": "public/images/products/jcb-3dx-charging-pump-seal-904-20226/packet/catalog-photo.webp",
+      "image": "public/images/products/jcb-3dx-charging-pump-seal-904-20226/packet/studio-upper-oblique.webp",
+      "prompt": "Studio product catalog photograph of JCB 3DX Charging Pump Seal. Use attached original catalog photograph as the sole reference. Closer oblique view from above the top edge, with the front face and whole product in frame. Pure white seamless background, soft even shadows, centered. Photograph the exact same unopened SSE packet and contents. Preserve its existing label, part number, printing, ring graphics, real folds and visible contents exactly using the original front as a photographic texture. Do not show loose parts, invent lettering or expose a hidden side. One product, one view, no extra objects, no captions."
+    },
+    {
+      "product": "JCB 3DX Transmission Repair Kit",
+      "reference": "public/images/products/jcb-3dx-transmission-repair-kit-904-14311/packet/catalog-photo.webp",
+      "image": "public/images/products/jcb-3dx-transmission-repair-kit-904-14311/packet/studio-front.webp",
+      "prompt": "Studio product catalog photograph of JCB 3DX Transmission Repair Kit. Use attached original catalog photograph as the sole reference. Full straight-on view with the long axis vertical. Pure white seamless background, soft even shadows, centered. Photograph the exact same unopened SSE packet and contents. Preserve its existing label, part number, printing, ring graphics, real folds and visible contents exactly using the original front as a photographic texture. Do not show loose parts, invent lettering or expose a hidden side. One product, one view, no extra objects, no captions."
+    },
+    {
+      "product": "JCB 3DX Transmission Repair Kit",
+      "reference": "public/images/products/jcb-3dx-transmission-repair-kit-904-14311/packet/catalog-photo.webp",
+      "image": "public/images/products/jcb-3dx-transmission-repair-kit-904-14311/packet/studio-left.webp",
+      "prompt": "Studio product catalog photograph of JCB 3DX Transmission Repair Kit. Use attached original catalog photograph as the sole reference. Full view angled 15 degrees from the left, original facing surface visible. Pure white seamless background, soft even shadows, centered. Photograph the exact same unopened SSE packet and contents. Preserve its existing label, part number, printing, ring graphics, real folds and visible contents exactly using the original front as a photographic texture. Do not show loose parts, invent lettering or expose a hidden side. One product, one view, no extra objects, no captions."
+    },
+    {
+      "product": "JCB 3DX Transmission Repair Kit",
+      "reference": "public/images/products/jcb-3dx-transmission-repair-kit-904-14311/packet/catalog-photo.webp",
+      "image": "public/images/products/jcb-3dx-transmission-repair-kit-904-14311/packet/studio-right.webp",
+      "prompt": "Studio product catalog photograph of JCB 3DX Transmission Repair Kit. Use attached original catalog photograph as the sole reference. Full view angled 15 degrees from the right, original facing surface visible. Pure white seamless background, soft even shadows, centered. Photograph the exact same unopened SSE packet and contents. Preserve its existing label, part number, printing, ring graphics, real folds and visible contents exactly using the original front as a photographic texture. Do not show loose parts, invent lettering or expose a hidden side. One product, one view, no extra objects, no captions."
+    },
+    {
+      "product": "JCB 3DX Transmission Repair Kit",
+      "reference": "public/images/products/jcb-3dx-transmission-repair-kit-904-14311/packet/catalog-photo.webp",
+      "image": "public/images/products/jcb-3dx-transmission-repair-kit-904-14311/packet/studio-upper-oblique.webp",
+      "prompt": "Studio product catalog photograph of JCB 3DX Transmission Repair Kit. Use attached original catalog photograph as the sole reference. Closer oblique view from above the top edge, with the front face and whole product in frame. Pure white seamless background, soft even shadows, centered. Photograph the exact same unopened SSE packet and contents. Preserve its existing label, part number, printing, ring graphics, real folds and visible contents exactly using the original front as a photographic texture. Do not show loose parts, invent lettering or expose a hidden side. One product, one view, no extra objects, no captions."
+    },
+    {
+      "product": "Planetary Hub O-Ring",
+      "reference": "public/images/products/planetary-hub-o-ring-01-828-00196/packet/catalog-photo.webp",
+      "image": "public/images/products/planetary-hub-o-ring-01-828-00196/packet/studio-front.webp",
+      "prompt": "Studio product catalog photograph of Planetary Hub O-Ring. Use attached original catalog photograph as the sole reference. Full straight-on view with the long axis vertical. Pure white seamless background, soft even shadows, centered. Photograph the exact same unopened SSE packet and contents. Preserve its existing label, part number, printing, ring graphics, real folds and visible contents exactly using the original front as a photographic texture. Do not show loose parts, invent lettering or expose a hidden side. One product, one view, no extra objects, no captions."
+    },
+    {
+      "product": "Planetary Hub O-Ring",
+      "reference": "public/images/products/planetary-hub-o-ring-01-828-00196/packet/catalog-photo.webp",
+      "image": "public/images/products/planetary-hub-o-ring-01-828-00196/packet/studio-left.webp",
+      "prompt": "Studio product catalog photograph of Planetary Hub O-Ring. Use attached original catalog photograph as the sole reference. Full view angled 15 degrees from the left, original facing surface visible. Pure white seamless background, soft even shadows, centered. Photograph the exact same unopened SSE packet and contents. Preserve its existing label, part number, printing, ring graphics, real folds and visible contents exactly using the original front as a photographic texture. Do not show loose parts, invent lettering or expose a hidden side. One product, one view, no extra objects, no captions."
+    },
+    {
+      "product": "Planetary Hub O-Ring",
+      "reference": "public/images/products/planetary-hub-o-ring-01-828-00196/packet/catalog-photo.webp",
+      "image": "public/images/products/planetary-hub-o-ring-01-828-00196/packet/studio-right.webp",
+      "prompt": "Studio product catalog photograph of Planetary Hub O-Ring. Use attached original catalog photograph as the sole reference. Full view angled 15 degrees from the right, original facing surface visible. Pure white seamless background, soft even shadows, centered. Photograph the exact same unopened SSE packet and contents. Preserve its existing label, part number, printing, ring graphics, real folds and visible contents exactly using the original front as a photographic texture. Do not show loose parts, invent lettering or expose a hidden side. One product, one view, no extra objects, no captions."
+    },
+    {
+      "product": "Planetary Hub O-Ring",
+      "reference": "public/images/products/planetary-hub-o-ring-01-828-00196/packet/catalog-photo.webp",
+      "image": "public/images/products/planetary-hub-o-ring-01-828-00196/packet/studio-upper-oblique.webp",
+      "prompt": "Studio product catalog photograph of Planetary Hub O-Ring. Use attached original catalog photograph as the sole reference. Closer oblique view from above the top edge, with the front face and whole product in frame. Pure white seamless background, soft even shadows, centered. Photograph the exact same unopened SSE packet and contents. Preserve its existing label, part number, printing, ring graphics, real folds and visible contents exactly using the original front as a photographic texture. Do not show loose parts, invent lettering or expose a hidden side. One product, one view, no extra objects, no captions."
+    },
+    {
+      "product": "Brake Piston Seals",
+      "reference": "public/images/products/brake-piston-seals-813-50012-26/packet/catalog-photo.webp",
+      "image": "public/images/products/brake-piston-seals-813-50012-26/packet/studio-front.webp",
+      "prompt": "Studio product catalog photograph of Brake Piston Seals. Use attached original catalog photograph as the sole reference. Full straight-on view with the long axis vertical. Pure white seamless background, soft even shadows, centered. Photograph the exact same unopened SSE packet and contents. Preserve its existing label, part number, printing, ring graphics, real folds and visible contents exactly using the original front as a photographic texture. Do not show loose parts, invent lettering or expose a hidden side. One product, one view, no extra objects, no captions."
+    },
+    {
+      "product": "Brake Piston Seals",
+      "reference": "public/images/products/brake-piston-seals-813-50012-26/packet/catalog-photo.webp",
+      "image": "public/images/products/brake-piston-seals-813-50012-26/packet/studio-left.webp",
+      "prompt": "Studio product catalog photograph of Brake Piston Seals. Use attached original catalog photograph as the sole reference. Full view angled 15 degrees from the left, original facing surface visible. Pure white seamless background, soft even shadows, centered. Photograph the exact same unopened SSE packet and contents. Preserve its existing label, part number, printing, ring graphics, real folds and visible contents exactly using the original front as a photographic texture. Do not show loose parts, invent lettering or expose a hidden side. One product, one view, no extra objects, no captions."
+    },
+    {
+      "product": "Brake Piston Seals",
+      "reference": "public/images/products/brake-piston-seals-813-50012-26/packet/catalog-photo.webp",
+      "image": "public/images/products/brake-piston-seals-813-50012-26/packet/studio-right.webp",
+      "prompt": "Studio product catalog photograph of Brake Piston Seals. Use attached original catalog photograph as the sole reference. Full view angled 15 degrees from the right, original facing surface visible. Pure white seamless background, soft even shadows, centered. Photograph the exact same unopened SSE packet and contents. Preserve its existing label, part number, printing, ring graphics, real folds and visible contents exactly using the original front as a photographic texture. Do not show loose parts, invent lettering or expose a hidden side. One product, one view, no extra objects, no captions."
+    },
+    {
+      "product": "Brake Piston Seals",
+      "reference": "public/images/products/brake-piston-seals-813-50012-26/packet/catalog-photo.webp",
+      "image": "public/images/products/brake-piston-seals-813-50012-26/packet/studio-upper-oblique.webp",
+      "prompt": "Studio product catalog photograph of Brake Piston Seals. Use attached original catalog photograph as the sole reference. Closer oblique view from above the top edge, with the front face and whole product in frame. Pure white seamless background, soft even shadows, centered. Photograph the exact same unopened SSE packet and contents. Preserve its existing label, part number, printing, ring graphics, real folds and visible contents exactly using the original front as a photographic texture. Do not show loose parts, invent lettering or expose a hidden side. One product, one view, no extra objects, no captions."
+    },
+    {
+      "product": "JCB 3DX Parker Pump Gear Shaft Seal",
+      "reference": "public/images/products/jcb-3dx-parker-pump-gear-shaft-seal/packet/catalog-photo.webp",
+      "image": "public/images/products/jcb-3dx-parker-pump-gear-shaft-seal/packet/studio-front.webp",
+      "prompt": "Studio product catalog photograph of JCB 3DX Parker Pump Gear Shaft Seal. Use attached original catalog photograph as the sole reference. Full straight-on view with the long axis vertical. Pure white seamless background, soft even shadows, centered. Photograph the exact same unopened SSE packet and contents. Preserve its existing label, part number, printing, ring graphics, real folds and visible contents exactly using the original front as a photographic texture. Do not show loose parts, invent lettering or expose a hidden side. One product, one view, no extra objects, no captions."
+    },
+    {
+      "product": "JCB 3DX Parker Pump Gear Shaft Seal",
+      "reference": "public/images/products/jcb-3dx-parker-pump-gear-shaft-seal/packet/catalog-photo.webp",
+      "image": "public/images/products/jcb-3dx-parker-pump-gear-shaft-seal/packet/studio-left.webp",
+      "prompt": "Studio product catalog photograph of JCB 3DX Parker Pump Gear Shaft Seal. Use attached original catalog photograph as the sole reference. Full view angled 15 degrees from the left, original facing surface visible. Pure white seamless background, soft even shadows, centered. Photograph the exact same unopened SSE packet and contents. Preserve its existing label, part number, printing, ring graphics, real folds and visible contents exactly using the original front as a photographic texture. Do not show loose parts, invent lettering or expose a hidden side. One product, one view, no extra objects, no captions."
+    },
+    {
+      "product": "JCB 3DX Parker Pump Gear Shaft Seal",
+      "reference": "public/images/products/jcb-3dx-parker-pump-gear-shaft-seal/packet/catalog-photo.webp",
+      "image": "public/images/products/jcb-3dx-parker-pump-gear-shaft-seal/packet/studio-right.webp",
+      "prompt": "Studio product catalog photograph of JCB 3DX Parker Pump Gear Shaft Seal. Use attached original catalog photograph as the sole reference. Full view angled 15 degrees from the right, original facing surface visible. Pure white seamless background, soft even shadows, centered. Photograph the exact same unopened SSE packet and contents. Preserve its existing label, part number, printing, ring graphics, real folds and visible contents exactly using the original front as a photographic texture. Do not show loose parts, invent lettering or expose a hidden side. One product, one view, no extra objects, no captions."
+    },
+    {
+      "product": "JCB 3DX Parker Pump Gear Shaft Seal",
+      "reference": "public/images/products/jcb-3dx-parker-pump-gear-shaft-seal/packet/catalog-photo.webp",
+      "image": "public/images/products/jcb-3dx-parker-pump-gear-shaft-seal/packet/studio-upper-oblique.webp",
+      "prompt": "Studio product catalog photograph of JCB 3DX Parker Pump Gear Shaft Seal. Use attached original catalog photograph as the sole reference. Closer oblique view from above the top edge, with the front face and whole product in frame. Pure white seamless background, soft even shadows, centered. Photograph the exact same unopened SSE packet and contents. Preserve its existing label, part number, printing, ring graphics, real folds and visible contents exactly using the original front as a photographic texture. Do not show loose parts, invent lettering or expose a hidden side. One product, one view, no extra objects, no captions."
+    },
+    {
+      "product": "JCB XTRA Gatter / Gaiter",
+      "reference": "public/images/products/jcb-xtra-gatter-gaiter/packet/catalog-photo.webp",
+      "image": "public/images/products/jcb-xtra-gatter-gaiter/packet/studio-front.webp",
+      "prompt": "Studio product catalog photograph of JCB XTRA Gatter / Gaiter. Use attached original catalog photograph as the sole reference. Full straight-on view with the long axis vertical. Pure white seamless background, soft even shadows, centered. Photograph the exact same unopened SSE packet and contents. Preserve its existing label, part number, printing, ring graphics, real folds and visible contents exactly using the original front as a photographic texture. Do not show loose parts, invent lettering or expose a hidden side. One product, one view, no extra objects, no captions."
+    },
+    {
+      "product": "JCB XTRA Gatter / Gaiter",
+      "reference": "public/images/products/jcb-xtra-gatter-gaiter/packet/catalog-photo.webp",
+      "image": "public/images/products/jcb-xtra-gatter-gaiter/packet/studio-left.webp",
+      "prompt": "Studio product catalog photograph of JCB XTRA Gatter / Gaiter. Use attached original catalog photograph as the sole reference. Full view angled 15 degrees from the left, original facing surface visible. Pure white seamless background, soft even shadows, centered. Photograph the exact same unopened SSE packet and contents. Preserve its existing label, part number, printing, ring graphics, real folds and visible contents exactly using the original front as a photographic texture. Do not show loose parts, invent lettering or expose a hidden side. One product, one view, no extra objects, no captions."
+    },
+    {
+      "product": "JCB XTRA Gatter / Gaiter",
+      "reference": "public/images/products/jcb-xtra-gatter-gaiter/packet/catalog-photo.webp",
+      "image": "public/images/products/jcb-xtra-gatter-gaiter/packet/studio-right.webp",
+      "prompt": "Studio product catalog photograph of JCB XTRA Gatter / Gaiter. Use attached original catalog photograph as the sole reference. Full view angled 15 degrees from the right, original facing surface visible. Pure white seamless background, soft even shadows, centered. Photograph the exact same unopened SSE packet and contents. Preserve its existing label, part number, printing, ring graphics, real folds and visible contents exactly using the original front as a photographic texture. Do not show loose parts, invent lettering or expose a hidden side. One product, one view, no extra objects, no captions."
+    },
+    {
+      "product": "JCB XTRA Gatter / Gaiter",
+      "reference": "public/images/products/jcb-xtra-gatter-gaiter/packet/catalog-photo.webp",
+      "image": "public/images/products/jcb-xtra-gatter-gaiter/packet/studio-upper-oblique.webp",
+      "prompt": "Studio product catalog photograph of JCB XTRA Gatter / Gaiter. Use attached original catalog photograph as the sole reference. Closer oblique view from above the top edge, with the front face and whole product in frame. Pure white seamless background, soft even shadows, centered. Photograph the exact same unopened SSE packet and contents. Preserve its existing label, part number, printing, ring graphics, real folds and visible contents exactly using the original front as a photographic texture. Do not show loose parts, invent lettering or expose a hidden side. One product, one view, no extra objects, no captions."
+    },
+    {
+      "product": "L&T / Terex / Escorts / Case Excavator Spool — Walvoil",
+      "reference": "public/images/products/lnt-terex-escorts-case-excavator-spool-walvoil/catalog-photo.webp",
+      "image": "public/images/products/lnt-terex-escorts-case-excavator-spool-walvoil/studio-front.webp",
+      "prompt": "Studio product catalog photograph of L&T / Terex / Escorts / Case Excavator Spool — Walvoil. Use attached original catalog photograph as the sole reference. Full straight-on view with the long axis vertical. Pure white seamless background, soft even shadows, centered. Precisely match original slenderness, groove counts, spacing, radial holes, shoulder widths, machined metal and endpoints. Keep original visible face oriented toward viewer and eliminate background lettering. One product, one view, no extra objects, no captions."
+    },
+    {
+      "product": "L&T / Terex / Escorts / Case Excavator Spool — Walvoil",
+      "reference": "public/images/products/lnt-terex-escorts-case-excavator-spool-walvoil/catalog-photo.webp",
+      "image": "public/images/products/lnt-terex-escorts-case-excavator-spool-walvoil/studio-left.webp",
+      "prompt": "Studio product catalog photograph of L&T / Terex / Escorts / Case Excavator Spool — Walvoil. Use attached original catalog photograph as the sole reference. Full view angled 15 degrees from the left, original facing surface visible. Pure white seamless background, soft even shadows, centered. Precisely match original slenderness, groove counts, spacing, radial holes, shoulder widths, machined metal and endpoints. Keep original visible face oriented toward viewer and eliminate background lettering. One product, one view, no extra objects, no captions."
+    },
+    {
+      "product": "L&T / Terex / Escorts / Case Excavator Spool — Walvoil",
+      "reference": "public/images/products/lnt-terex-escorts-case-excavator-spool-walvoil/catalog-photo.webp",
+      "image": "public/images/products/lnt-terex-escorts-case-excavator-spool-walvoil/studio-right.webp",
+      "prompt": "Studio product catalog photograph of L&T / Terex / Escorts / Case Excavator Spool — Walvoil. Use attached original catalog photograph as the sole reference. Full view angled 15 degrees from the right, original facing surface visible. Pure white seamless background, soft even shadows, centered. Precisely match original slenderness, groove counts, spacing, radial holes, shoulder widths, machined metal and endpoints. Keep original visible face oriented toward viewer and eliminate background lettering. One product, one view, no extra objects, no captions."
+    },
+    {
+      "product": "L&T / Terex / Escorts / Case Excavator Spool — Walvoil",
+      "reference": "public/images/products/lnt-terex-escorts-case-excavator-spool-walvoil/catalog-photo.webp",
+      "image": "public/images/products/lnt-terex-escorts-case-excavator-spool-walvoil/studio-upper-oblique.webp",
+      "prompt": "Studio product catalog photograph of L&T / Terex / Escorts / Case Excavator Spool — Walvoil. Use attached original catalog photograph as the sole reference. Closer oblique view from above the top edge, with the front face and whole product in frame. Pure white seamless background, soft even shadows, centered. Precisely match original slenderness, groove counts, spacing, radial holes, shoulder widths, machined metal and endpoints. Keep original visible face oriented toward viewer and eliminate background lettering. One product, one view, no extra objects, no captions."
+    }
+  ]
+}
