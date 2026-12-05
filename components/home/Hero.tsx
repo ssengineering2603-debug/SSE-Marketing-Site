@@ -73,12 +73,12 @@ export function Hero() {
           Manufacturer &amp; supplier · {site.address.locality}
         </p>
         <p className="text-shadow-hero mx-auto mt-5 max-w-[44ch] text-[clamp(15px,1.05vw,17px)] leading-[1.65] text-white/[0.82]">
-          Precision aftermarket hydraulic spools, seal kits &amp; wiper seals
-          for backhoe loaders. Built to high quality standards.
+          Precision aftermarket hydraulic spools, seal kits, wiper seals and
+          other seals for backhoe loaders and cranes. Built to high quality standards.
         </p>
         <div className="mt-9 flex flex-wrap justify-center gap-3">
-          <ButtonLink href="/products?category=spool-valves" variant="light">
-            Find your spool
+          <ButtonLink href="/products" variant="light">
+            Find your product
           </ButtonLink>
           <ButtonLink href="/quote" variant="ghost">
             Get a quote
