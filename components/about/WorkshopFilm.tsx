@@ -19,7 +19,7 @@ export function WorkshopFilm() {
 
   return (
     <>
-      <div className="on-dark relative isolate flex min-w-0 flex-col overflow-hidden rounded-panel bg-ink text-white sm:min-h-[390px] sm:justify-center">
+      <div className="on-dark relative isolate flex min-w-0 flex-col overflow-hidden rounded-panel bg-ink text-white sm:min-h-[390px] sm:justify-center lg:min-h-[424px] xl:min-h-[460px]">
         <div className="relative h-52 sm:absolute sm:inset-y-0 sm:right-0 sm:h-auto sm:w-[55%]">
           <Image
             src={poster}

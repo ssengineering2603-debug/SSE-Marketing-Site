@@ -29,9 +29,11 @@ export default function HomePage() {
     <>
       <Hero />
       <About />
-      <section id="workshop" aria-labelledby="workshop-title" className="scroll-mt-24 bg-gradient-to-b from-accent from-50% to-cream to-50%">
+      <section id="workshop" aria-labelledby="workshop-title" className="scroll-mt-24 bg-white py-8 md:py-12">
         <Container>
-          <WorkshopFilm />
+          <div className="mx-auto lg:w-[calc((100%_-_1.25rem)*2/3)]">
+            <WorkshopFilm />
+          </div>
         </Container>
       </section>
       <ProductRange />
