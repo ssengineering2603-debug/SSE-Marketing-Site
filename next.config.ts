@@ -1,4 +1,5 @@
 import type { NextConfig } from "next";
+import products from "./data/products.json";
 
 const isDev = process.env.NODE_ENV !== "production";
 
@@ -32,6 +33,16 @@ const nextConfig: NextConfig = {
     minimumCacheTTL: 2678400,
     deviceSizes: [360, 414, 640, 768, 1024, 1280, 1440, 1920, 2400],
     imageSizes: [96, 128, 256, 384],
+  },
+  async redirects() {
+    // Keep previously shared packet photos pointing at the current catalog images.
+    return products.flatMap(({ images }) =>
+      images.filter((image) => image.includes("/packet/")).map((destination) => ({
+        source: destination.replace("/packet/", "/"),
+        destination,
+        permanent: true,
+      })),
+    );
   },
   async headers() {
     return [

@@ -24,7 +24,7 @@ export const categories: Category[] = [
     index: "02",
     description:
       "Seal kits for hydraulic rams, spools, pumps and loader or excavator valve blocks.",
-    image: "/images/products/jcb-hydraulic-pump-seal-kit-parker/ai-front-v2.webp",
+    image: "/images/products/jcb-hydraulic-pump-seal-kit-parker/packet/ai-front-v2.webp",
   },
   {
     slug: "gear-lever-sets",
