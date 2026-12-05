@@ -24,7 +24,7 @@ export const categories: Category[] = [
     index: "02",
     description:
       "Seal kits for hydraulic rams, spools, pumps and loader or excavator valve blocks.",
-    image: "/images/categories/seal-kits.jpg",
+    image: "/images/products/jcb-hydraulic-pump-seal-kit-parker/ai-front-v2.webp",
   },
   {
     slug: "gear-lever-sets",
@@ -33,7 +33,7 @@ export const categories: Category[] = [
     index: "03",
     description:
       "Machined gear lever sets for JCB 3DX and other earthmoving applications.",
-    image: "/images/categories/gear-lever-sets.jpg",
+    image: "/images/products/gear-lever-set-jcb-3dx/ai-front-v2.webp",
   },
   {
     slug: "hydro-clamp-seals",
@@ -51,7 +51,7 @@ export const categories: Category[] = [
     index: "05",
     description:
       "Replacement slew plunger bolts for excavator slew and brake assemblies.",
-    image: "/images/categories/slew-plunger-bolts.jpg",
+    image: "/images/products/slew-plunger-bolt/ai-front-v1.webp",
   },
   {
     slug: "stub-axles",
@@ -60,7 +60,7 @@ export const categories: Category[] = [
     index: "06",
     description:
       "Machined stub axles for JCB 3DX and other loader front axle assemblies.",
-    image: "/images/categories/stub-axles.jpg",
+    image: "/images/products/stub-axle-jcb-3dx/ai-front-v1.webp",
   },
   {
     slug: "hub-seals",
@@ -69,7 +69,7 @@ export const categories: Category[] = [
     index: "07",
     description:
       "Stub axle assemblies supplied with the matching front hub seal.",
-    image: "/images/categories/hub-seals.jpg",
+    image: "/images/products/stub-axle-with-front-hub-seal/ai-front-v1.webp",
   },
   {
     slug: "hydraulic-cylinders",
