@@ -11,6 +11,34 @@ import { buildProductsHref, filterProducts, type ProductFilters } from "@/lib/fi
 import { valveBlocks, type Product } from "@/lib/products";
 import { site } from "@/lib/site";
 
+const PAGE_SIZE = 16;
+
+function CataloguePages({ page, count, filters, label }: {
+  page: number;
+  count: number;
+  filters: ProductFilters;
+  label: string;
+}) {
+  if (count <= PAGE_SIZE) return null;
+  const remaining = count - page * PAGE_SIZE;
+  const linkClass = "inline-flex min-h-11 items-center rounded-full border border-control bg-white px-4 text-sm font-semibold text-navy hover:border-navy";
+
+  return (
+    <nav aria-label={label} className="flex flex-wrap items-center gap-2">
+      {page > 1 && (
+        <a rel="prev" className={linkClass} href={buildProductsHref(filters, {}, page - 1) + "#grid"}>
+          ← Previous {PAGE_SIZE}
+        </a>
+      )}
+      {remaining > 0 && (
+        <a rel="next" className={linkClass} href={buildProductsHref(filters, {}, page + 1) + "#grid"}>
+          Next {Math.min(PAGE_SIZE, remaining)} →
+        </a>
+      )}
+    </nav>
+  );
+}
+
 function PillSelect({
   id,
   label,
@@ -58,23 +86,37 @@ function PillSelect({
 export function Catalogue({
   products,
   initialFilters,
+  initialPage,
 }: {
   products: Product[];
   initialFilters: ProductFilters;
+  initialPage: number;
 }) {
   const [filters, setFilters] = useState<ProductFilters>(initialFilters);
 
+  const [requestedPage, setRequestedPage] = useState(initialPage);
   const results = useMemo(() => filterProducts(filters, products), [filters, products]);
 
+  const page = Math.min(requestedPage, Math.max(1, Math.ceil(results.length / PAGE_SIZE)));
+  const start = (page - 1) * PAGE_SIZE;
+  const visible = results.slice(start, start + PAGE_SIZE);
+
   useEffect(() => {
-    const href = buildProductsHref(filters);
+    const href = buildProductsHref(filters, {}, page);
     if (`${window.location.pathname}${window.location.search}` !== href) {
       window.history.replaceState(window.history.state, "", href);
     }
-  }, [filters]);
+  }, [filters, page]);
 
-  const update = (patch: Partial<ProductFilters>) =>
-    setFilters((value) => ({ ...value, ...patch }));
+  const update = (patch: Partial<ProductFilters>) => {
+    setRequestedPage(1);
+    setFilters(value => ({ ...value, ...patch }));
+  };
+
+  const clearFilters = () => {
+    setRequestedPage(1);
+    setFilters({});
+  };
 
   const tabs = [
     { slug: undefined, label: "All parts", count: products.length },
@@ -144,7 +186,7 @@ export function Catalogue({
               onChange={(valve) => update({ valve })}
             />
             {Object.values(filters).some(Boolean) ? (
-              <Button type="button" variant="line" size="sm" className="justify-self-start" onClick={() => setFilters({})}>
+              <Button type="button" variant="line" size="sm" className="justify-self-start" onClick={clearFilters}>
                 Clear filters
               </Button>
             ) : null}
@@ -171,14 +213,15 @@ export function Catalogue({
                 </button>
               ) : null}
               <span aria-live="polite" className="text-base font-semibold">
-                Showing <strong className="text-navy">{results.length}</strong> of {products.length} parts
+                Showing <strong className="text-navy">{visible.length ? `${start + 1}–${start + visible.length}` : "0"}</strong> of {results.length} parts
               </span>
+              <CataloguePages page={page} count={results.length} filters={filters} label="Pages above results" />
             </div>
           </div>
 
           {results.length > 0 ? (
             <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 lg:gap-6 min-[1440px]:grid-cols-4">
-              {results.map((product) => (
+              {visible.map((product) => (
                 <ProductCard key={product.id} product={product} />
               ))}
             </div>
@@ -189,9 +232,14 @@ export function Catalogue({
                 Try another machine or valve block — or send us a photo of the
                 part and we will find it.
               </p>
-              <Button type="button" variant="dark" size="sm" onClick={() => setFilters({})}>
+              <Button type="button" variant="dark" size="sm" onClick={clearFilters}>
                 Clear filters
               </Button>
+            </div>
+          )}
+          {results.length > PAGE_SIZE && (
+            <div className="mt-8 flex justify-center">
+              <CataloguePages page={page} count={results.length} filters={filters} label="Pages below results" />
             </div>
           )}
         </Container>

@@ -16,7 +16,10 @@ export default async function ProductsPage({
 }: {
   searchParams: Promise<SearchParams>;
 }) {
-  const filters = parseProductFilters(await searchParams);
+  const params = await searchParams;
+  const filters = parseProductFilters(params);
+  const requestedPage = Number(Array.isArray(params.page) ? params.page[0] : params.page);
+  const initialPage = Number.isSafeInteger(requestedPage) && requestedPage > 0 ? requestedPage : 1;
 
-  return <Catalogue products={products} initialFilters={filters} />;
+  return <Catalogue products={products} initialFilters={filters} initialPage={initialPage} />;
 }

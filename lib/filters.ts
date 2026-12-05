@@ -113,6 +113,7 @@ export function hasActiveFilters(filters: ProductFilters): boolean {
 export function buildProductsHref(
   filters: ProductFilters,
   overrides: Partial<ProductFilters> = {},
+  page = 1,
 ): string {
   const next = { ...filters, ...overrides };
   const params = new URLSearchParams();
@@ -122,6 +123,8 @@ export function buildProductsHref(
   if (next.valve) params.set("valve", next.valve);
   if (next.year) params.set("year", String(next.year));
   if (next.q) params.set("q", next.q);
+
+  if (page > 1) params.set("page", String(page));
 
   const query = params.toString();
   return query ? `/products?${query}` : "/products";
