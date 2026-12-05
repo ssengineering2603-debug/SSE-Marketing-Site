@@ -655,7 +655,6 @@
     "year_to": null,
     "valve_block": "—",
     "spool_position": "Pump",
-    "pack_size": "1 kit",
     "material": "NBR seals and O-rings",
     "images": [
       "/images/products/jcb-hydraulic-pump-seal-kit-parker/packet/ai-front-v2.webp",
@@ -687,7 +686,6 @@
     "year_to": null,
     "valve_block": "Husco",
     "spool_position": "Valve block",
-    "pack_size": "1 kit (4 sets)",
     "material": "NBR seals with PU wipers",
     "images": [
       "/images/products/jcb-loader-valve-block-wiper-seal-kit/packet/ai-front-v1.webp",
@@ -696,7 +694,7 @@
       "/images/products/jcb-loader-valve-block-wiper-seal-kit/packet/ai-end-oblique-v1.webp",
       "/images/products/jcb-loader-valve-block-wiper-seal-kit/packet/original-catalog.png"
     ],
-    "description": "Wiper seal kit for the JCB loader valve block with Husco valve gear. One kit contains four sets.",
+    "description": "Wiper seal kit for the JCB loader valve block with Husco valve gear.",
     "price": "",
     "in_stock": "",
     "image_labels": [
@@ -719,7 +717,6 @@
     "year_to": null,
     "valve_block": "—",
     "spool_position": "Valve block",
-    "pack_size": "1 kit (12 sets)",
     "material": "NBR seals with PU wipers",
     "images": [
       "/images/products/jcb-xtra-excavator-valve-block-wiper-seal-kit/packet/ai-front-v1.webp",
@@ -728,7 +725,7 @@
       "/images/products/jcb-xtra-excavator-valve-block-wiper-seal-kit/packet/ai-end-oblique-v1.webp",
       "/images/products/jcb-xtra-excavator-valve-block-wiper-seal-kit/packet/original-catalog.png"
     ],
-    "description": "Wiper seal kit for the JCB 3DX XTRA excavator valve block. One kit contains twelve sets.",
+    "description": "Wiper seal kit for the JCB 3DX XTRA excavator valve block.",
     "price": "",
     "in_stock": "",
     "image_labels": [
@@ -751,7 +748,6 @@
     "year_to": null,
     "valve_block": "—",
     "spool_position": "Valve block",
-    "pack_size": "Loader: 1 kit (2 sets); excavator: 1 kit (6 sets)",
     "material": "NBR seals with PU wipers",
     "images": [
       "/images/products/jcb-2d-wiper-seal-kit/packet/ai-front-v1.webp",
@@ -761,7 +757,7 @@
       "/images/products/jcb-2d-wiper-seal-kit/packet/original-catalog.png",
       "/images/products/jcb-2d-wiper-seal-kit/packet/original-catalog-excavator.png"
     ],
-    "description": "Wiper seal kits for JCB 2D loader and excavator valve blocks. The catalog lists the loader kit as 2 sets and the excavator kit as 6 sets; confirm the required valve block when enquiring.",
+    "description": "Wiper seal kits for JCB 2D loader and excavator valve blocks. Confirm the required valve block when enquiring.",
     "price": "",
     "in_stock": "",
     "image_labels": [
@@ -769,10 +765,10 @@
       "Loader kit · Left three-quarter",
       "Loader kit · Right three-quarter",
       "Loader kit · End oblique",
-      "Catalog photo · Loader (2 sets)",
-      "Catalog photo · Excavator (6 sets)"
+      "Catalog photo · Loader",
+      "Catalog photo · Excavator"
     ],
-    "image_note": "Generated views show the loader kit (2 sets). The excavator kit catalog photo (6 sets) is also included. Confirm your valve block and kit contents when enquiring."
+    "image_note": "Generated views show the loader kit. The excavator kit catalog photo is also included. Confirm your valve block and kit contents when enquiring."
   },
   {
     "id": 25,
@@ -786,7 +782,6 @@
     "year_to": null,
     "valve_block": "—",
     "spool_position": "Valve block",
-    "pack_size": "Loader: 1 kit (2 sets); excavator: 1 kit (6 sets)",
     "material": "NBR seals with PU wipers",
     "images": [
       "/images/products/lnt-escorts-terex-wiper-seal-kit/packet/ai-front-v1.webp",
@@ -796,7 +791,7 @@
       "/images/products/lnt-escorts-terex-wiper-seal-kit/packet/original-catalog.png",
       "/images/products/lnt-escorts-terex-wiper-seal-kit/packet/original-catalog-excavator.png"
     ],
-    "description": "Wiper seal kits for L&T, Escorts and Terex loader and excavator valve blocks. The catalog lists the loader kit as 2 sets and the excavator kit as 6 sets; confirm the required valve block when enquiring.",
+    "description": "Wiper seal kits for L&T, Escorts and Terex loader and excavator valve blocks. Confirm the required valve block when enquiring.",
     "price": "",
     "in_stock": "",
     "image_labels": [
@@ -804,10 +799,10 @@
       "Loader kit · Left three-quarter",
       "Loader kit · Right three-quarter",
       "Loader kit · End oblique",
-      "Catalog photo · Loader (2 sets)",
-      "Catalog photo · Excavator (6 sets)"
+      "Catalog photo · Loader",
+      "Catalog photo · Excavator"
     ],
-    "image_note": "Generated views show the loader kit (2 sets). The excavator kit catalog photo (6 sets) is also included. Confirm your valve block and kit contents when enquiring."
+    "image_note": "Generated views show the loader kit. The excavator kit catalog photo is also included. Confirm your valve block and kit contents when enquiring."
   },
   {
     "id": 26,
@@ -821,7 +816,6 @@
     "year_to": null,
     "valve_block": "—",
     "spool_position": "Hydra clamp",
-    "pack_size": "1 set",
     "material": "NBR / PU",
     "images": [
       "/images/products/hydro-clamp-seal-kit/front-view.webp",
@@ -854,7 +848,6 @@
     "year_to": null,
     "valve_block": "—",
     "spool_position": "Front axle",
-    "pack_size": "1 set",
     "material": "Forged steel, machined",
     "images": [
       "/images/products/stub-axle-with-front-hub-seal/ai-front-v1.webp",
@@ -887,7 +880,6 @@
     "year_to": null,
     "valve_block": "—",
     "spool_position": "Transmission",
-    "pack_size": "1 set",
     "material": "Hardened steel, machined",
     "images": [
       "/images/products/gear-lever-set-jcb-3dx/ai-front-v2.webp",
@@ -919,7 +911,6 @@
     "year_to": null,
     "valve_block": "—",
     "spool_position": "Slew",
-    "pack_size": "1 pc",
     "material": "Hardened steel, zinc plated",
     "images": [
       "/images/products/slew-plunger-bolt/ai-front-v1.webp",
@@ -951,7 +942,6 @@
     "year_to": null,
     "valve_block": "—",
     "spool_position": "Front axle",
-    "pack_size": "1 pc",
     "material": "Forged steel, machined",
     "images": [
       "/images/products/stub-axle-jcb-3dx/ai-front-v1.webp",
@@ -970,7 +960,7 @@
       "End oblique",
       "Original catalog"
     ],
-    "image_note": "Two variants shown, matching the catalog reference. Supplied as 1 pc; confirm the required variant when enquiring."
+    "image_note": "Two variants shown, matching the catalog reference. Confirm the required variant when enquiring."
   },
   {
     "id": 31,
@@ -984,7 +974,6 @@
     "year_to": null,
     "valve_block": "Husco",
     "spool_position": "Valve block",
-    "pack_size": "1 kit",
     "material": "NBR seals with PU wipers",
     "images": [
       "/images/products/mahindra-loader-valve-block-seal-kit/ai-front-v1.webp",
@@ -1017,7 +1006,6 @@
     "year_to": null,
     "valve_block": "—",
     "spool_position": "Excavator valve block",
-    "pack_size": "1 kit (12 sets)",
     "material": "NBR seals with PU wipers",
     "images": [
       "/images/products/cat-424-excavator-seal-kit/studio-overhead.webp",
@@ -1025,7 +1013,7 @@
       "/images/products/cat-424-excavator-seal-kit/studio-left.webp",
       "/images/products/cat-424-excavator-seal-kit/studio-rear.webp"
     ],
-    "description": "Wiper seals for the CAT 424 excavator valve block. Supplied as one kit of 12 sets.",
+    "description": "Wiper seals for the CAT 424 excavator valve block.",
     "price": "",
     "in_stock": "",
     "image_labels": [
@@ -1051,7 +1039,6 @@
     "year_from": null,
     "year_to": null,
     "valve_block": "—",
-    "pack_size": "Quantity confirmed on enquiry",
     "material": "Confirmed on enquiry",
     "price": "",
     "in_stock": "",
@@ -1076,13 +1063,12 @@
     "machine": "Hydraulic ram",
     "model": "Application confirmed on enquiry",
     "spool_position": "Ram cylinder",
-    "description": "Replacement seals for hydraulic ram cylinders. Send photos of the old seals, cylinder identification and seal dimensions so SSE can confirm the required profiles, materials, quantity and price.",
+    "description": "Replacement seals for hydraulic ram cylinders. Send photos of the old seals, cylinder identification and seal dimensions so SSE can confirm the required profiles, materials and price.",
     "image_note": "The supplied photograph shows a reference seal assortment; exact sizes and supplied contents are confirmed on enquiry. Additional angles are AI-generated illustrations and must not be used to determine dimensions or compatibility.",
     "part_number": "",
     "year_from": null,
     "year_to": null,
     "valve_block": "—",
-    "pack_size": "Quantity confirmed on enquiry",
     "material": "Confirmed on enquiry",
     "price": "",
     "in_stock": "",
@@ -1111,7 +1097,6 @@
     "year_to": null,
     "valve_block": "—",
     "spool_position": "Excavator valve block",
-    "pack_size": "1 kit",
     "material": "Confirmed on enquiry",
     "images": [
       "/images/products/excavator-valve-block-wiper-seal-kit/studio-overhead.webp",
@@ -1126,7 +1111,7 @@
       "Rear right · reference illustration"
     ],
     "image_note": "Illustrated views of the seals. Confirm sizes and kit contents when ordering.",
-    "description": "One wiper seal kit for an excavator valve block. Send the machine model and valve block identification to confirm fitment.",
+    "description": "Wiper seal kit for an excavator valve block. Send the machine model and valve block identification to confirm fitment.",
     "price": "",
     "in_stock": "",
     "image_background": "white"
@@ -1134,7 +1119,7 @@
   {
     "id": 36,
     "slug": "jcb-2d-excavator-wiper-seal-kit-12-sets",
-    "name": "JCB 2D Excavator Wiper Seal Kit (12 Sets)",
+    "name": "JCB 2D Excavator Wiper Seal Kit",
     "category": "seal-kits",
     "part_number": "",
     "machine": "JCB",
@@ -1143,7 +1128,6 @@
     "year_to": null,
     "valve_block": "—",
     "spool_position": "Excavator valve block",
-    "pack_size": "1 kit (12 sets)",
     "material": "Confirmed on enquiry",
     "images": [
       "/images/products/jcb-2d-excavator-wiper-seal-kit-12-sets/studio-overhead.webp",
@@ -1158,7 +1142,7 @@
       "Rear right · reference illustration"
     ],
     "image_note": "Illustrated views of the seals. Confirm sizes and kit contents when ordering.",
-    "description": "Wiper seals for the JCB 2D excavator valve block. Supplied as one kit of 12 sets.",
+    "description": "Wiper seals for the JCB 2D excavator valve block.",
     "price": "",
     "in_stock": "",
     "image_background": "white"
@@ -1175,7 +1159,6 @@
     "year_to": null,
     "valve_block": "—",
     "spool_position": "—",
-    "pack_size": "1 kit (contents confirmed on enquiry)",
     "material": "Confirmed on enquiry",
     "images": [
       "/images/products/lnt-seal-kit/studio-overhead.webp",
@@ -1240,7 +1223,6 @@
     "year_to": null,
     "valve_block": "—",
     "spool_position": "Crown pinion seal",
-    "pack_size": "1 pc",
     "material": "Confirmed on enquiry",
     "images": [
       "/images/products/crown-pinion-seal-904-50023/packet/studio-front.webp",
@@ -1256,7 +1238,7 @@
       "Upper oblique illustration",
       "Catalog photo"
     ],
-    "image_note": "Catalog label: 904-50023 Crown Pinion Seal; package marked 1 pc. Confirm exact machine fitment before ordering. The four studio views are AI illustrations based on the original catalog photo. Use the original to identify the part.",
+    "image_note": "Catalog label: 904-50023 Crown Pinion Seal. Confirm exact machine fitment before ordering. The four studio views are AI illustrations based on the original catalog photo. Use the original to identify the part.",
     "description": "Crown pinion seal identified in the SSE catalog as part 904-50023. Confirm the machine application before ordering.",
     "price": "",
     "in_stock": ""
@@ -1273,7 +1255,6 @@
     "year_to": null,
     "valve_block": "—",
     "spool_position": "Charging pump seal",
-    "pack_size": "1 pc",
     "material": "Confirmed on enquiry",
     "images": [
       "/images/products/jcb-3dx-charging-pump-seal-904-20226/packet/studio-front.webp",
@@ -1289,7 +1270,7 @@
       "Upper oblique illustration",
       "Catalog photo"
     ],
-    "image_note": "Catalog label: 904-20226 Seal Charging Pump, Model 3DX; package marked 1 pc. The four studio views are AI illustrations based on the original catalog photo. Use the original to identify the part.",
+    "image_note": "Catalog label: 904-20226 Seal Charging Pump, Model 3DX. The four studio views are AI illustrations based on the original catalog photo. Use the original to identify the part.",
     "description": "Charging pump seal for JCB 3DX, catalog part 904-20226. Confirm pump identification and fitment before ordering.",
     "price": "",
     "in_stock": ""
@@ -1306,7 +1287,6 @@
     "year_to": null,
     "valve_block": "—",
     "spool_position": "Transmission repair kit",
-    "pack_size": "1 kit",
     "material": "Confirmed on enquiry",
     "images": [
       "/images/products/jcb-3dx-transmission-repair-kit-904-14311/packet/studio-front.webp",
@@ -1322,7 +1302,7 @@
       "Upper oblique illustration",
       "Catalog photo"
     ],
-    "image_note": "Catalog label: 904-14311 Repairing Kit Transmission 3DX; package marked 1 kit. The four studio views are AI illustrations based on the original catalog photo. Use the original to identify the part.",
+    "image_note": "Catalog label: 904-14311 Repairing Kit Transmission 3DX. The four studio views are AI illustrations based on the original catalog photo. Use the original to identify the part.",
     "description": "Transmission repair kit for JCB 3DX, catalog part 904-14311. Confirm the transmission variant and kit contents before ordering.",
     "price": "",
     "in_stock": ""
@@ -1339,7 +1319,6 @@
     "year_to": null,
     "valve_block": "—",
     "spool_position": "Planetary hub O-ring",
-    "pack_size": "Quantity confirmed on enquiry",
     "material": "Confirmed on enquiry",
     "images": [
       "/images/products/planetary-hub-o-ring-01-828-00196/packet/studio-front.webp",
@@ -1355,8 +1334,8 @@
       "Upper oblique illustration",
       "Catalog photo"
     ],
-    "image_note": "Catalog label: 01-828-00196 Planetary Hub O-Ring. Confirm exact application and quantity on enquiry. The four studio views are AI illustrations based on the original catalog photo. Use the original to identify the part.",
-    "description": "Planetary hub O-ring identified in the SSE catalog as part 01-828-00196. Confirm the machine application and quantity before ordering.",
+    "image_note": "Catalog label: 01-828-00196 Planetary Hub O-Ring. Confirm exact application on enquiry. The four studio views are AI illustrations based on the original catalog photo. Use the original to identify the part.",
+    "description": "Planetary hub O-ring identified in the SSE catalog as part 01-828-00196. Confirm the machine application before ordering.",
     "price": "",
     "in_stock": ""
   },
@@ -1372,7 +1351,6 @@
     "year_to": null,
     "valve_block": "—",
     "spool_position": "Brake piston seals",
-    "pack_size": "1 set",
     "material": "Confirmed on enquiry",
     "images": [
       "/images/products/brake-piston-seals-813-50012-26/packet/studio-front.webp",
@@ -1388,7 +1366,7 @@
       "Upper oblique illustration",
       "Catalog photo"
     ],
-    "image_note": "Catalog label: 813-50012-26 Brake Piston Seals; package marked 1 set. Confirm exact application before ordering. The four studio views are AI illustrations based on the original catalog photo. Use the original to identify the part.",
+    "image_note": "Catalog label: 813-50012-26 Brake Piston Seals. Confirm exact application before ordering. The four studio views are AI illustrations based on the original catalog photo. Use the original to identify the part.",
     "description": "Brake piston seal set identified in the SSE catalog as part 813-50012-26. Confirm brake assembly fitment before ordering.",
     "price": "",
     "in_stock": ""
@@ -1405,7 +1383,6 @@
     "year_to": null,
     "valve_block": "—",
     "spool_position": "Gear shaft seal",
-    "pack_size": "2 pcs",
     "material": "Confirmed on enquiry",
     "images": [
       "/images/products/jcb-3dx-parker-pump-gear-shaft-seal/packet/studio-front.webp",
@@ -1421,8 +1398,8 @@
       "Upper oblique illustration",
       "Catalog photo"
     ],
-    "image_note": "The catalog identifies a Parker hydraulic pump gear shaft seal for JCB 3DX, supplied as 2 pcs. The printed part number is unclear in the source image; confirm it against the old seal. The four studio views are AI illustrations based on the original catalog photo. Use the original to identify the part.",
-    "description": "Gear shaft seal for the Parker hydraulic pump on JCB 3DX. The catalog lists a two-piece pack. Confirm the pump variant and printed part number before ordering.",
+    "image_note": "The catalog identifies a Parker hydraulic pump gear shaft seal for JCB 3DX. The printed part number is unclear in the source image; confirm it against the old seal. The four studio views are AI illustrations based on the original catalog photo. Use the original to identify the part.",
+    "description": "Gear shaft seal for the Parker hydraulic pump on JCB 3DX. Confirm the pump variant and printed part number before ordering.",
     "price": "",
     "in_stock": ""
   },
@@ -1438,7 +1415,6 @@
     "year_to": null,
     "valve_block": "—",
     "spool_position": "XTRA gatter / gaiter",
-    "pack_size": "Quantity confirmed on enquiry",
     "material": "Confirmed on enquiry",
     "images": [
       "/images/products/jcb-xtra-gatter-gaiter/packet/studio-front.webp",

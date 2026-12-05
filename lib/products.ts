@@ -14,7 +14,7 @@ export type Product = {
   year_to: number | null;
   valve_block: string;
   spool_position: string;
-  pack_size: string;
+  pack_size?: string;
   material: string;
   images: string[];
   image_background?: "white";

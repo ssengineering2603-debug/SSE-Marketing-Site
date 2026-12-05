@@ -92,15 +92,19 @@ assert.ok(filterProducts({ machine: "Caterpillar" }).some(p => p.slug === "cat-4
 assert.equal(productSchema(existing).sku, existing.part_number);
 assert.ok(new URL(productWhatsappHref(existing.part_number, existing.name)).searchParams.get("text").includes(existing.part_number));
 
-for (const [slug, pack] of [
-  ["cat-424-excavator-seal-kit", "1 kit (12 sets)"],
-  ["excavator-valve-block-wiper-seal-kit", "1 kit"],
-  ["jcb-2d-excavator-wiper-seal-kit-12-sets", "1 kit (12 sets)"],
-  ["lnt-seal-kit", "1 kit (contents confirmed on enquiry)"],
+for (const product of products) {
+  const spool = product.category === "spool-valves";
+  assert.equal(Boolean(product.pack_size), spool);
+  assert.equal(getSpecRows(product).some(row => row.label === "Supplied as"), spool);
+  assert.equal(productSchema(product).additionalProperty.some(row => row.name === "Pack size"), spool);
+}
+
+for (const slug of [
+  "cat-424-excavator-seal-kit", "excavator-valve-block-wiper-seal-kit",
+  "jcb-2d-excavator-wiper-seal-kit-12-sets", "lnt-seal-kit",
 ]) {
   const kit = getProductBySlug(slug);
   assert.equal(kit.category, "seal-kits");
-  assert.equal(kit.pack_size, pack);
   assert.equal(kit.image_background, "white");
   assert.deepEqual(Array.from(kit.images), ["overhead", "front", "left", "rear"].map(view =>
     `/images/products/${slug}/studio-${view}.webp`

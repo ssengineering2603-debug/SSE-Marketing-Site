@@ -76,7 +76,7 @@ export function productSchema(product: Product) {
       },
       { name: "Valve block", value: product.valve_block },
       { name: "Spool position", value: product.spool_position },
-      { name: "Pack size", value: product.pack_size },
+      ...(product.pack_size ? [{ name: "Pack size", value: product.pack_size }] : []),
       { name: "Material", value: product.material },
     ].map((entry) => ({
       "@type": "PropertyValue",

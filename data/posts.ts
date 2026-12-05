@@ -108,7 +108,7 @@ export const posts: Post[] = [
       },
       {
         type: "p",
-        text: "Send these on WhatsApp and we will confirm the spool, the seal kit and the pack size. If the block is unclear, we will tell you what else to check before you order.",
+        text: "Send these on WhatsApp and we will confirm the spool and seal kit. If the block is unclear, we will tell you what else to check before you order.",
       },
     ],
   },
@@ -141,19 +141,6 @@ export const posts: Post[] = [
       {
         type: "p",
         text: "Our wiper seal kits are supplied as complete sets for the valve block. Fit the wiper, the seals and the O-rings together, clean the bore, and check the spool for scoring before reassembly. If the spool is scored, a new seal kit will not fix the leak.",
-      },
-      {
-        type: "h2",
-        text: "Pack sizes",
-      },
-      {
-        type: "ul",
-        items: [
-          "JCB loader valve block (Husco): one kit contains four sets.",
-          "JCB 3DX XTRA excavator valve block: one kit contains twelve sets.",
-          "JCB 2D valve block: one kit contains four sets.",
-          "L&T, Escorts and Terex valve blocks: supplied as a single kit.",
-        ],
       },
       {
         type: "p",

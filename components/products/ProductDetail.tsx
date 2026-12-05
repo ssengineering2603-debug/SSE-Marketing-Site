@@ -51,7 +51,7 @@ export function ProductDetail({ product, priority = false }: { product: Product;
         <ul className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-[13px] text-muted">
           {[
             "Fitment confirmed before dispatch",
-            `Supplied as ${product.pack_size}`,
+            ...(product.pack_size ? [`Supplied as ${product.pack_size}`] : []),
             "Dealer & bulk rates",
           ].map((point) => (
             <li key={point} className="flex items-center gap-1.5">

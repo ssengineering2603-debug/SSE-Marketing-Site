@@ -49,7 +49,7 @@ export function getSpecRows(product: Product): SpecRow[] {
   if (hasValue(product.valve_block)) rows.push({ label: "Valve block", value: product.valve_block });
   rows.push(
     { label: "Model year", value: years || "Confirmed on enquiry" },
-    { label: "Supplied as", value: product.pack_size },
+    ...(product.pack_size ? [{ label: "Supplied as", value: product.pack_size }] : []),
     { label: "Brand", value: `${site.shortName} (aftermarket)` },
     { label: "Part no.", value: product.part_number || "Confirmed on enquiry" },
   );
@@ -189,10 +189,10 @@ export function getDescriptionSections(product: Product): DescriptionSection[] {
       heading: "What you get",
       paragraphs: [
         cylinderPart
-          ? "The cylinder assembly or seal selection agreed in your quotation. Confirm part number, dimensions, material, quantity and supplied contents with SSE before ordering. The reference images do not specify a complete kit or guarantee compatibility."
+          ? "The cylinder assembly or seal selection agreed in your quotation. Confirm part number, dimensions, material and supplied contents with SSE before ordering. The reference images do not specify a complete kit or guarantee compatibility."
           : !product.part_number
-            ? `${product.pack_size}. SSE will confirm the part number and material on enquiry.`
-            : `${product.pack_size}, SSE part number ${product.part_number}. Material: ${product.material.toLowerCase()}. Spools are sleeved in protective tubes; seal kits come in sealed, labelled packs.`,
+            ? [product.pack_size, "SSE will confirm the part number and material on enquiry."].filter(Boolean).join(". ")
+            : [`SSE part number ${product.part_number}. Material: ${product.material.toLowerCase()}.`, product.pack_size ? `Supplied as ${product.pack_size}. Spools are sleeved in protective tubes.` : ""].filter(Boolean).join(" "),
       ],
     },
     {
