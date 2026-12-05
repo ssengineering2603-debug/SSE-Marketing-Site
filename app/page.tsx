@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { WorkshopFilm } from "@/components/about/WorkshopFilm";
 import { About } from "@/components/home/About";
 import { BrandMarquee } from "@/components/home/BrandMarquee";
 import { Coverage } from "@/components/home/Coverage";
@@ -6,6 +7,7 @@ import { FeaturedProducts } from "@/components/home/FeaturedProducts";
 import { Hero } from "@/components/home/Hero";
 import { ProductRange } from "@/components/home/ProductRange";
 import { Quality } from "@/components/home/Quality";
+import { Container } from "@/components/ui/Container";
 import { pageMetadata } from "@/lib/seo";
 import { products } from "@/lib/products";
 import { site } from "@/lib/site";
@@ -27,6 +29,11 @@ export default function HomePage() {
     <>
       <Hero />
       <About />
+      <section id="workshop" aria-labelledby="workshop-title" className="scroll-mt-24 bg-gradient-to-b from-accent from-50% to-cream to-50%">
+        <Container>
+          <WorkshopFilm />
+        </Container>
+      </section>
       <ProductRange />
       <FeaturedProducts products={products} />
       <BrandMarquee />
