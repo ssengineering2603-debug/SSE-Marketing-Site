@@ -1,10 +1,8 @@
 import { getImageProps, type StaticImageData } from "next/image";
-import caseDesktop from "@/assets/images/hero/case-desktop.jpg";
-import caseMobile from "@/assets/images/hero/case-mobile.jpg";
-import jcbDesktop from "@/assets/images/hero/jcb-xcmg-desktop.jpg";
-import jcbMobile from "@/assets/images/hero/jcb-xcmg-mobile.jpg";
-import weldingDesktop from "@/assets/images/hero/welding-desktop.jpg";
-import weldingMobile from "@/assets/images/hero/welding-mobile.jpg";
+import backhoeDesktop from "@/assets/images/hero/jcb-backhoe-desktop.jpg";
+import backhoeMobile from "@/assets/images/hero/jcb-backhoe-mobile.jpg";
+import jcb3dxDesktop from "@/assets/images/hero/jcb-3dx-super-desktop.jpg";
+import jcb3dxMobile from "@/assets/images/hero/jcb-3dx-super-mobile.jpg";
 import { HeroStage, type HeroSlide } from "@/components/home/HeroSlideshow";
 import { ButtonLink } from "@/components/ui/Button";
 import { ChevronDownIcon } from "@/components/ui/Icons";
@@ -33,9 +31,8 @@ function slide(
 
 export function Hero() {
   const slides = [
-    slide(caseDesktop, caseMobile, "CASE CX210B excavator on a construction site", "Excavators · Caterpillar, L&T, Mahindra"),
-    slide(weldingDesktop, weldingMobile, "Welder in a protective mask working in an engineering workshop", "Workshop · precision engineering"),
-    slide(jcbDesktop, jcbMobile, "JCB and XCMG crawler excavators side by side", "Crawler excavators · on-site spares"),
+    slide(backhoeDesktop, backhoeMobile, "JCB backhoe loader lifting soil with its rear bucket", "Backhoe loader at work"),
+    slide(jcb3dxDesktop, jcb3dxMobile, "JCB 3DX backhoe loader on a gravel site", "JCB 3DX backhoe loader"),
   ];
   const first = slides[0];
 
@@ -74,7 +71,7 @@ export function Hero() {
         </p>
         <p className="text-shadow-hero mx-auto mt-5 max-w-[44ch] text-[clamp(15px,1.05vw,17px)] leading-[1.65] text-white/[0.82]">
           Precision aftermarket hydraulic spools, seal kits &amp; wiper seals
-          for backhoe loaders &amp; excavators. Built to high quality standards.
+          for backhoe loaders. Built to high quality standards.
         </p>
         <div className="mt-9 flex flex-wrap justify-center gap-3">
           <ButtonLink href="/products?category=spool-valves" variant="light">
