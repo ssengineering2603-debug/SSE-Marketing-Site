@@ -824,22 +824,22 @@
     "pack_size": "1 set",
     "material": "NBR / PU",
     "images": [
-      "/images/products/hydro-clamp-seal-kit/original-photo.jpg",
       "/images/products/hydro-clamp-seal-kit/front-view.webp",
       "/images/products/hydro-clamp-seal-kit/side-view.webp",
       "/images/products/hydro-clamp-seal-kit/top-view.webp",
-      "/images/products/hydro-clamp-seal-kit/rear-view.webp"
+      "/images/products/hydro-clamp-seal-kit/rear-view.webp",
+      "/images/products/hydro-clamp-seal-kit/original-photo.jpg"
     ],
     "description": "Hydra clamp seal set for loader and excavator hydraulic clamp circuits.",
     "price": "",
     "in_stock": "",
     "image_note": "The four illustrated views are based on the supplied photo. Confirm seal sizes and set contents when enquiring.",
     "image_labels": [
-      "Original supplied photo",
       "Front view · reference illustration",
       "Side view · reference illustration",
       "Top view · reference illustration",
-      "Rear view · reference illustration"
+      "Rear view · reference illustration",
+      "Original supplied photo"
     ]
   },
   {
@@ -1056,16 +1056,16 @@
     "price": "",
     "in_stock": "",
     "images": [
-      "/images/products/slew-and-hydraulic-cylinders/original-photo.jpg",
       "/images/products/slew-and-hydraulic-cylinders/ai-side-v1.webp",
       "/images/products/slew-and-hydraulic-cylinders/ai-overhead-v1.webp",
-      "/images/products/slew-and-hydraulic-cylinders/ai-eye-v1.webp"
+      "/images/products/slew-and-hydraulic-cylinders/ai-eye-v1.webp",
+      "/images/products/slew-and-hydraulic-cylinders/original-photo.jpg"
     ],
     "image_labels": [
-      "Original supplied photo",
       "Side profile",
       "Elevated three-quarter",
-      "Eye-end three-quarter"
+      "Eye-end three-quarter",
+      "Original supplied photo"
     ]
   },
   {
@@ -1087,16 +1087,16 @@
     "price": "",
     "in_stock": "",
     "images": [
-      "/images/products/ram-cylinder-seals/original-photo.jpg",
       "/images/products/ram-cylinder-seals/ai-left-v1.webp",
       "/images/products/ram-cylinder-seals/ai-right-v1.webp",
-      "/images/products/ram-cylinder-seals/ai-overhead-v1.webp"
+      "/images/products/ram-cylinder-seals/ai-overhead-v1.webp",
+      "/images/products/ram-cylinder-seals/original-photo.jpg"
     ],
     "image_labels": [
-      "Original supplied photo",
       "Left three-quarter",
       "Right three-quarter",
-      "Overhead"
+      "Overhead",
+      "Original supplied photo"
     ]
   },
   {
@@ -1210,18 +1210,18 @@
     "pack_size": "1 pc (confirm on enquiry)",
     "material": "Confirmed on enquiry",
     "images": [
-      "/images/products/jcb-49hp-unloader-spool-hydra-control/catalog-photo.webp",
       "/images/products/jcb-49hp-unloader-spool-hydra-control/studio-front.webp",
       "/images/products/jcb-49hp-unloader-spool-hydra-control/studio-left.webp",
       "/images/products/jcb-49hp-unloader-spool-hydra-control/studio-right.webp",
-      "/images/products/jcb-49hp-unloader-spool-hydra-control/studio-upper-oblique.webp"
+      "/images/products/jcb-49hp-unloader-spool-hydra-control/studio-upper-oblique.webp",
+      "/images/products/jcb-49hp-unloader-spool-hydra-control/catalog-photo.webp"
     ],
     "image_labels": [
-      "Original catalog photo",
       "Front illustration",
       "Left oblique illustration",
       "Right oblique illustration",
-      "Upper oblique illustration"
+      "Upper oblique illustration",
+      "Original catalog photo"
     ],
     "image_note": "The catalog lists a 49 HP loader-valve-block unloader spool for a Hydra Control valve block. Confirm the exact machine and supplied quantity on enquiry. The four studio views are AI illustrations based on the original catalog photo. Use the original to identify the part.",
     "description": "Unloader spool for a 49 HP loader valve block with Hydra Control. Confirm the machine identification and fitment before ordering.",
@@ -1243,18 +1243,18 @@
     "pack_size": "1 pc",
     "material": "Confirmed on enquiry",
     "images": [
-      "/images/products/crown-pinion-seal-904-50023/packet/catalog-photo.webp",
       "/images/products/crown-pinion-seal-904-50023/packet/studio-front.webp",
       "/images/products/crown-pinion-seal-904-50023/packet/studio-left.webp",
       "/images/products/crown-pinion-seal-904-50023/packet/studio-right.webp",
-      "/images/products/crown-pinion-seal-904-50023/packet/studio-upper-oblique.webp"
+      "/images/products/crown-pinion-seal-904-50023/packet/studio-upper-oblique.webp",
+      "/images/products/crown-pinion-seal-904-50023/packet/catalog-photo.webp"
     ],
     "image_labels": [
-      "Catalog photo",
       "Front illustration",
       "Left oblique illustration",
       "Right oblique illustration",
-      "Upper oblique illustration"
+      "Upper oblique illustration",
+      "Catalog photo"
     ],
     "image_note": "Catalog label: 904-50023 Crown Pinion Seal; package marked 1 pc. Confirm exact machine fitment before ordering. The four studio views are AI illustrations based on the original catalog photo. Use the original to identify the part.",
     "description": "Crown pinion seal identified in the SSE catalog as part 904-50023. Confirm the machine application before ordering.",
@@ -1276,18 +1276,18 @@
     "pack_size": "1 pc",
     "material": "Confirmed on enquiry",
     "images": [
-      "/images/products/jcb-3dx-charging-pump-seal-904-20226/packet/catalog-photo.webp",
       "/images/products/jcb-3dx-charging-pump-seal-904-20226/packet/studio-front.webp",
       "/images/products/jcb-3dx-charging-pump-seal-904-20226/packet/studio-left.webp",
       "/images/products/jcb-3dx-charging-pump-seal-904-20226/packet/studio-right.webp",
-      "/images/products/jcb-3dx-charging-pump-seal-904-20226/packet/studio-upper-oblique.webp"
+      "/images/products/jcb-3dx-charging-pump-seal-904-20226/packet/studio-upper-oblique.webp",
+      "/images/products/jcb-3dx-charging-pump-seal-904-20226/packet/catalog-photo.webp"
     ],
     "image_labels": [
-      "Catalog photo",
       "Front illustration",
       "Left oblique illustration",
       "Right oblique illustration",
-      "Upper oblique illustration"
+      "Upper oblique illustration",
+      "Catalog photo"
     ],
     "image_note": "Catalog label: 904-20226 Seal Charging Pump, Model 3DX; package marked 1 pc. The four studio views are AI illustrations based on the original catalog photo. Use the original to identify the part.",
     "description": "Charging pump seal for JCB 3DX, catalog part 904-20226. Confirm pump identification and fitment before ordering.",
@@ -1309,18 +1309,18 @@
     "pack_size": "1 kit",
     "material": "Confirmed on enquiry",
     "images": [
-      "/images/products/jcb-3dx-transmission-repair-kit-904-14311/packet/catalog-photo.webp",
       "/images/products/jcb-3dx-transmission-repair-kit-904-14311/packet/studio-front.webp",
       "/images/products/jcb-3dx-transmission-repair-kit-904-14311/packet/studio-left.webp",
       "/images/products/jcb-3dx-transmission-repair-kit-904-14311/packet/studio-right.webp",
-      "/images/products/jcb-3dx-transmission-repair-kit-904-14311/packet/studio-upper-oblique.webp"
+      "/images/products/jcb-3dx-transmission-repair-kit-904-14311/packet/studio-upper-oblique.webp",
+      "/images/products/jcb-3dx-transmission-repair-kit-904-14311/packet/catalog-photo.webp"
     ],
     "image_labels": [
-      "Catalog photo",
       "Front illustration",
       "Left oblique illustration",
       "Right oblique illustration",
-      "Upper oblique illustration"
+      "Upper oblique illustration",
+      "Catalog photo"
     ],
     "image_note": "Catalog label: 904-14311 Repairing Kit Transmission 3DX; package marked 1 kit. The four studio views are AI illustrations based on the original catalog photo. Use the original to identify the part.",
     "description": "Transmission repair kit for JCB 3DX, catalog part 904-14311. Confirm the transmission variant and kit contents before ordering.",
@@ -1342,18 +1342,18 @@
     "pack_size": "Quantity confirmed on enquiry",
     "material": "Confirmed on enquiry",
     "images": [
-      "/images/products/planetary-hub-o-ring-01-828-00196/packet/catalog-photo.webp",
       "/images/products/planetary-hub-o-ring-01-828-00196/packet/studio-front.webp",
       "/images/products/planetary-hub-o-ring-01-828-00196/packet/studio-left.webp",
       "/images/products/planetary-hub-o-ring-01-828-00196/packet/studio-right.webp",
-      "/images/products/planetary-hub-o-ring-01-828-00196/packet/studio-upper-oblique.webp"
+      "/images/products/planetary-hub-o-ring-01-828-00196/packet/studio-upper-oblique.webp",
+      "/images/products/planetary-hub-o-ring-01-828-00196/packet/catalog-photo.webp"
     ],
     "image_labels": [
-      "Catalog photo",
       "Front illustration",
       "Left oblique illustration",
       "Right oblique illustration",
-      "Upper oblique illustration"
+      "Upper oblique illustration",
+      "Catalog photo"
     ],
     "image_note": "Catalog label: 01-828-00196 Planetary Hub O-Ring. Confirm exact application and quantity on enquiry. The four studio views are AI illustrations based on the original catalog photo. Use the original to identify the part.",
     "description": "Planetary hub O-ring identified in the SSE catalog as part 01-828-00196. Confirm the machine application and quantity before ordering.",
@@ -1375,18 +1375,18 @@
     "pack_size": "1 set",
     "material": "Confirmed on enquiry",
     "images": [
-      "/images/products/brake-piston-seals-813-50012-26/packet/catalog-photo.webp",
       "/images/products/brake-piston-seals-813-50012-26/packet/studio-front.webp",
       "/images/products/brake-piston-seals-813-50012-26/packet/studio-left.webp",
       "/images/products/brake-piston-seals-813-50012-26/packet/studio-right.webp",
-      "/images/products/brake-piston-seals-813-50012-26/packet/studio-upper-oblique.webp"
+      "/images/products/brake-piston-seals-813-50012-26/packet/studio-upper-oblique.webp",
+      "/images/products/brake-piston-seals-813-50012-26/packet/catalog-photo.webp"
     ],
     "image_labels": [
-      "Catalog photo",
       "Front illustration",
       "Left oblique illustration",
       "Right oblique illustration",
-      "Upper oblique illustration"
+      "Upper oblique illustration",
+      "Catalog photo"
     ],
     "image_note": "Catalog label: 813-50012-26 Brake Piston Seals; package marked 1 set. Confirm exact application before ordering. The four studio views are AI illustrations based on the original catalog photo. Use the original to identify the part.",
     "description": "Brake piston seal set identified in the SSE catalog as part 813-50012-26. Confirm brake assembly fitment before ordering.",
@@ -1408,18 +1408,18 @@
     "pack_size": "2 pcs",
     "material": "Confirmed on enquiry",
     "images": [
-      "/images/products/jcb-3dx-parker-pump-gear-shaft-seal/packet/catalog-photo.webp",
       "/images/products/jcb-3dx-parker-pump-gear-shaft-seal/packet/studio-front.webp",
       "/images/products/jcb-3dx-parker-pump-gear-shaft-seal/packet/studio-left.webp",
       "/images/products/jcb-3dx-parker-pump-gear-shaft-seal/packet/studio-right.webp",
-      "/images/products/jcb-3dx-parker-pump-gear-shaft-seal/packet/studio-upper-oblique.webp"
+      "/images/products/jcb-3dx-parker-pump-gear-shaft-seal/packet/studio-upper-oblique.webp",
+      "/images/products/jcb-3dx-parker-pump-gear-shaft-seal/packet/catalog-photo.webp"
     ],
     "image_labels": [
-      "Catalog photo",
       "Front illustration",
       "Left oblique illustration",
       "Right oblique illustration",
-      "Upper oblique illustration"
+      "Upper oblique illustration",
+      "Catalog photo"
     ],
     "image_note": "The catalog identifies a Parker hydraulic pump gear shaft seal for JCB 3DX, supplied as 2 pcs. The printed part number is unclear in the source image; confirm it against the old seal. The four studio views are AI illustrations based on the original catalog photo. Use the original to identify the part.",
     "description": "Gear shaft seal for the Parker hydraulic pump on JCB 3DX. The catalog lists a two-piece pack. Confirm the pump variant and printed part number before ordering.",
@@ -1441,18 +1441,18 @@
     "pack_size": "Quantity confirmed on enquiry",
     "material": "Confirmed on enquiry",
     "images": [
-      "/images/products/jcb-xtra-gatter-gaiter/packet/catalog-photo.webp",
       "/images/products/jcb-xtra-gatter-gaiter/packet/studio-front.webp",
       "/images/products/jcb-xtra-gatter-gaiter/packet/studio-left.webp",
       "/images/products/jcb-xtra-gatter-gaiter/packet/studio-right.webp",
-      "/images/products/jcb-xtra-gatter-gaiter/packet/studio-upper-oblique.webp"
+      "/images/products/jcb-xtra-gatter-gaiter/packet/studio-upper-oblique.webp",
+      "/images/products/jcb-xtra-gatter-gaiter/packet/catalog-photo.webp"
     ],
     "image_labels": [
-      "Catalog photo",
       "Front illustration",
       "Left oblique illustration",
       "Right oblique illustration",
-      "Upper oblique illustration"
+      "Upper oblique illustration",
+      "Catalog photo"
     ],
     "image_note": "Catalog label reads “XXTRA GATTER”. Product name and exact fitment should be confirmed on enquiry. The four studio views are AI illustrations based on the original catalog photo. Use the original to identify the part.",
     "description": "Item listed in the SSE catalog with the label “XXTRA GATTER”. Confirm the exact part name, machine and fitment against the old part before ordering.",
@@ -1474,21 +1474,21 @@
     "pack_size": "Quantity confirmed on enquiry",
     "material": "Confirmed on enquiry",
     "images": [
-      "/images/products/lnt-terex-escorts-case-excavator-spool-walvoil/catalog-photo.webp",
       "/images/products/lnt-terex-escorts-case-excavator-spool-walvoil/studio-front.webp",
       "/images/products/lnt-terex-escorts-case-excavator-spool-walvoil/studio-left.webp",
       "/images/products/lnt-terex-escorts-case-excavator-spool-walvoil/studio-right.webp",
-      "/images/products/lnt-terex-escorts-case-excavator-spool-walvoil/studio-upper-oblique.webp"
+      "/images/products/lnt-terex-escorts-case-excavator-spool-walvoil/studio-upper-oblique.webp",
+      "/images/products/lnt-terex-escorts-case-excavator-spool-walvoil/catalog-photo.webp"
     ],
     "description": "Excavator spool for L&T, Terex, Escorts and Case machines with a Walvoil valve block. Match the block identification and old spool to the catalog photo when enquiring.",
     "price": "",
     "in_stock": "",
     "image_labels": [
-      "Original catalog photo",
       "Front illustration",
       "Left oblique illustration",
       "Right oblique illustration",
-      "Upper oblique illustration"
+      "Upper oblique illustration",
+      "Original catalog photo"
     ],
     "image_note": "The four studio views are AI illustrations based on the original catalog photo. Use the original to identify the part."
   }

@@ -35,6 +35,9 @@ assert.equal(new Set(products.map(p => p.slug)).size, products.length);
 for (const product of products) {
   assert.ok(categories.some(c => c.slug === product.category), product.slug);
   for (const image of product.images) assert.ok(fs.existsSync(path.join(root, "public", image)), image);
+  const isPhoto = image => /\/(?:original-|catalog-photo\.|supplied-packet\.)/.test(image);
+  const firstPhoto = product.images.findIndex(isPhoto);
+  if (firstPhoto >= 0) assert.ok(product.images.slice(firstPhoto).every(isPhoto), product.slug);
   if (product.image_labels) {
     assert.equal(product.image_labels.length, product.images.length, product.slug);
     assert.ok(product.image_labels.every(label => label.trim() && !label.includes("AI-generated")), product.slug);
@@ -53,7 +56,7 @@ for (const [slug, query, type] of [
   assert.equal(getPartType(product), type);
   assert.equal(product.part_number, "");
   assert.equal(product.images.length, 4);
-  assert.equal(product.image_labels[0], "Original supplied photo");
+  assert.equal(product.image_labels.at(-1), "Original supplied photo");
   assert.ok(!("sku" in productSchema(product)));
   assert.equal(getSpecRows(product).find(row => row.label === "Part no.").value, "Confirmed on enquiry");
   const description = JSON.stringify(getDescriptionSections(product));
