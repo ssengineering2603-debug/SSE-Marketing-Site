@@ -1,6 +1,4 @@
 import { NextResponse } from "next/server";
-import { Resend } from "resend";
-import { buildQuoteEmail } from "@/lib/quote-email";
 import { clientIp, rateLimit } from "@/lib/rate-limit";
 import { site } from "@/lib/site";
 import { validateQuote } from "@/lib/validation";
@@ -73,49 +71,52 @@ export async function POST(request: Request) {
     );
   }
 
-  const data = result.data;
+  const { website, ...fields } = result.data;
 
-  if (data.website) {
+  if (website) {
     return NextResponse.json({ ok: true });
   }
 
-  const apiKey = process.env.RESEND_API_KEY;
-
-  if (!apiKey) {
-    console.error("RESEND_API_KEY is not configured.");
+  const recipient = process.env.QUOTE_TO_EMAIL?.trim();
+  if (!recipient) {
     return NextResponse.json(
-      {
-        error:
-          "Email is not configured. Please call or WhatsApp us to send the request.",
-      },
+      { error: "Email is not configured. Please call or WhatsApp us to send the request." },
       { status: 503 },
     );
   }
 
-  const resend = new Resend(apiKey);
-  const { subject, text, html } = buildQuoteEmail(data);
-
-  const { error } = await resend.emails.send({
-    from:
-      process.env.QUOTE_FROM_EMAIL ??
-      "SSE Website <onboarding@resend.dev>",
-    to: process.env.QUOTE_TO_EMAIL ?? site.emails[0],
-    subject,
-    text,
-    html,
-    ...(data.email ? { replyTo: data.email } : {}),
-  });
-
-  if (error) {
-    console.error("Quote email failed:", error.message);
-    return NextResponse.json(
-      {
-        error:
-          "Could not send the request. Please call or WhatsApp us and we will respond directly.",
+  const quotePage = `${site.url}/quote`;
+  const subject = fields.partNumber || fields.product || fields.machine || "General enquiry";
+  try {
+    const response = await fetch(`https://formsubmit.co/ajax/${encodeURIComponent(recipient)}`, {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        Accept: "application/json",
+        Referer: quotePage,
       },
-      { status: 502 },
-    );
+      body: JSON.stringify({
+        ...fields,
+        _subject: `Quote request — ${subject.replace(/[\r\n]+/g, " ")}`,
+        _template: "table",
+        _url: quotePage,
+      }),
+      signal: AbortSignal.timeout(15000),
+    });
+    const receipt = await response.json();
+    if (response.ok && (receipt?.success === true || receipt?.success === "true")) {
+      return NextResponse.json({ ok: true });
+    }
+    console.error("FormSubmit rejected the quote request", response.status);
+  } catch {
+    console.error("Could not obtain a FormSubmit receipt.");
   }
 
-  return NextResponse.json({ ok: true });
+  return NextResponse.json(
+    {
+      error:
+        "Could not send the request. Please call or WhatsApp us and we will respond directly.",
+    },
+    { status: 502 },
+  );
 }

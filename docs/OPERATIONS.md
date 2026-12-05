@@ -1,6 +1,6 @@
 # SSE operations and handover
 
-Status date: **5 December 2026**. The production site is on Vercel; the catalogue and contact links are available. Quotation email delivery remains the principal unfinished integration. Read the [developer guide](DEVELOPER_GUIDE.md) for code-level behavior.
+Status date: **5 December 2026**. The production site is on Vercel; the catalogue and contact links are available. Quote delivery uses FormSubmit and requires recipient activation. Read the [developer guide](DEVELOPER_GUIDE.md) for code-level behavior.
 
 ## Accounts and access
 
@@ -9,11 +9,11 @@ Status date: **5 December 2026**. The production site is on Vercel; the catalogu
 | Source | [github.com/Anu062004/sse](https://github.com/Anu062004/sse), `main` |
 | Hosting | Vercel project `sse`, team slug `anubhavs-projects-cfe85683` |
 | Public site | [sse-rosy.vercel.app](https://sse-rosy.vercel.app) |
-| Business email in code | `ssengineering2603@gmail.com` and `mavi_65@yahoo.in`; quote delivery still needs provider setup |
-| Email service | Resend integration exists in source; credentials and sender remain to be configured |
+| Business email in code | `ssengineering2603@gmail.com` and `mavi_65@yahoo.in` |
+| Email service | FormSubmit, with the recipient set by the server environment |
 | Domain registrar | Not established in this handover; the owner has discussed purchasing a domain separately |
 
-A new maintainer needs repository access and access to the correct Vercel team/project. Email setup also needs the owner's chosen provider account and, for the Resend path, DNS access to a domain the owner controls. Transfer access through account invitations or an approved secret manager, not through committed files. `.vercel/` is ignored local project linkage and is not present in a fresh clone.
+A new maintainer needs repository access and access to the correct Vercel team/project. Email setup also needs access to the recipient inbox for activation. Transfer access through account invitations or an approved secret manager, not through committed files. `.vercel/` is ignored local project linkage and is not present in a fresh clone.
 
 ## Environment configuration
 
@@ -21,11 +21,7 @@ A new maintainer needs repository access and access to the correct Vercel team/p
 | --- | --- | --- |
 | `NEXT_PUBLIC_SITE_URL` | Metadata, canonical URLs, sitemap and structured data | Defaults to `https://sse-rosy.vercel.app`; set to the final canonical origin when a custom domain is connected |
 | `NEXT_PUBLIC_CONTACT_PHONE` | Footer, calls and business schema | Defaults to `+91 78349 20393`; `site.phoneNumbers` also includes `+91 98918 83446`. WhatsApp uses `site.whatsappNumber` in `lib/site.ts`. |
-| `RESEND_API_KEY` | Server-side quote API | Missing value returns `503`; keep secret and never prefix with `NEXT_PUBLIC_` |
-| `QUOTE_TO_EMAIL` | Recipient of quote emails | Defaults to the primary address in `site.emails` |
-| `QUOTE_FROM_EMAIL` | Sender of quote emails | Defaults to `SSE Website <onboarding@resend.dev>`, a testing sender; configure an address on the verified sending domain for production |
-
-Vercel environment names were checked at handover: only `NEXT_PUBLIC_CONTACT_PHONE` was configured, across Production, Preview and Development. Local `.env.local` also contained only the phone variable. `.env.example` is a template, not evidence that any setting is deployed.
+| `QUOTE_TO_EMAIL` | FormSubmit recipient | Set the destination inbox in Production. An empty value disables forwarding. |
 
 `NEXT_PUBLIC_` values are public build configuration. Updating them requires rebuilding and redeploying; restarting a browser does not rewrite an old deployment. Server secrets must also be applied to a new deployment before relying on the updated configuration. Restart the local dev server after changing `.env.local`. See [Vercel environment variables](https://vercel.com/docs/environment-variables) for the current deployment and environment-scope rules.
 
@@ -64,24 +60,11 @@ When this symptom reappears, inspect the relevant environment scope and deployme
 
 ## Activate quotation emails
 
-The owner wants a submitted enquiry emailed to the business. The existing form already sends to `/api/quote`, which uses Resend. No customer confirmation email, quote PDF, inbox tracking or stored enquiry dashboard is implemented.
+1. Set `QUOTE_TO_EMAIL` in the Vercel production environment and deploy the change.
+2. Submit a test enquiry at `/quote`. Open the FormSubmit activation email in the recipient inbox and confirm the form.
+3. Submit a second enquiry and check the inbox for the quote details. Repeat activation and delivery checks when the recipient changes.
 
-### Resend with an owned domain
-
-This is the continuation of the existing integration. The website can remain hosted on Vercel while the owner buys a domain from a separate registrar. Connecting that domain to the website and verifying it for email are separate configuration tasks. The Vercel-provided `sse-rosy.vercel.app` address cannot serve as an owned Resend sending domain because the owner cannot publish the necessary DNS records for `vercel.app`.
-
-1. Confirm the receiving owner email and who controls the Resend account and domain DNS.
-2. Add the owned sending domain or subdomain in Resend and publish the exact verification records it provides. Preserve existing mail records used by other services.
-3. Create a sending API key and save it privately as `RESEND_API_KEY` in Vercel. Set `QUOTE_FROM_EMAIL` to an address on the verified domain and `QUOTE_TO_EMAIL` to the agreed inbox. A Yahoo inbox can receive these emails; it does not need to be the sending domain.
-4. Redeploy. Submit one clearly labelled test enquiry to an agreed test recipient, including a customer email you control. Check the provider event status and the recipient inbox/spam folder, then verify replying targets the customer.
-5. Also test an enquiry without customer email, invalid fields, a provider failure and a missing key in a local/test environment. Confirm failure never displays “Request sent.”
-6. Set the agreed production recipient, redeploy if it changed, and complete an owner-approved delivery check before marking this feature active.
-
-The provider's free tier was discussed because expected traffic is low. Consult [Resend pricing](https://resend.com/pricing) and [account limits](https://resend.com/docs/knowledge-base/account-quotas-and-limits) before activation rather than treating a historical allowance as a permanent guarantee. Each current successful form submission sends one email to one recipient. See the [Next.js integration guide](https://resend.com/docs/send-with-nextjs) and [testing-domain restrictions](https://resend.com/docs/knowledge-base/403-error-resend-dev-domain).
-
-### Alternative without buying a domain
-
-[FormSubmit](https://formsubmit.co/) was discussed as a possible free form-to-email service. It has **not** been selected or integrated. Switching requires an implementation change, recipient activation and end-to-end testing; adding Resend environment variables does not enable FormSubmit. Review spam protection, privacy, current service limits and CSP requirements before changing the existing submission flow.
+See the [FormSubmit setup guide](https://formsubmit.co/) for activation and the [AJAX documentation](https://formsubmit.co/ajax-documentation) for the forwarding endpoint.
 
 ### Connect a custom website domain
 
@@ -105,7 +88,7 @@ Run `npm run typecheck` and `npm run build` for application/data releases. There
 | SEO | Canonical URL, sitemap, robots and social preview use the chosen production origin |
 | Accessibility | Keyboard use, gallery close/Escape behavior, labels and reduced-motion preference |
 
-To check validation locally without sending an email, start the dev server and submit an empty object. It should return `422` before reaching Resend:
+To check validation locally without sending an email, start the dev server and submit an empty object. It should return `422` before reaching FormSubmit:
 
 ```sh
 curl -i http://localhost:3000/api/quote \
@@ -122,8 +105,8 @@ After the cylinder and ram seal additions, TypeScript, the catalogue regression 
 | --- | --- |
 | Zero or stale phone number | Check `NEXT_PUBLIC_CONTACT_PHONE` in the correct Vercel scope, then rebuild. Verify rendered links rather than only the settings screen. |
 | WhatsApp opens the wrong chat | Inspect the `wa.me` digits, complete country code and `lib/links.ts`; confirm the number is registered with WhatsApp. |
-| Quote API returns `503` | Add the missing Resend API key to the deployment environment. |
-| Quote API returns `502` | Inspect Vercel function logs and Resend send errors; check key, sender verification, recipient restrictions and provider quota. |
+| Quote API returns `503` | Add the recipient in `QUOTE_TO_EMAIL` to the deployment environment. |
+| Quote API returns `502` | Inspect the function logs, destination address, FormSubmit availability and activation status. |
 | “Request sent” but no email | Check provider delivery events/spam and recipient configuration. A filled honeypot intentionally returns success without sending. API acceptance does not prove delivery. |
 | Customer reply reaches the wrong address | Check whether the customer supplied an email and whether `replyTo` was set; otherwise contact them by phone. |
 | Quote API returns `403` | Inspect Origin and Host handling through the active domain/proxy. |
@@ -137,9 +120,8 @@ After the cylinder and ram seal additions, TypeScript, the catalogue regression 
 
 ## Remaining work and limits
 
-1. **Before relying on quote enquiries:** complete the provider/domain decision, confirm the recipient, configure production email, and prove actual delivery. Failed enquiries are currently not stored anywhere by the application.
-2. **If buying a domain:** connect it to Vercel, verify the email sending domain separately, update the canonical origin and record renewal/account ownership with the owner.
-3. **Email correctness:** make the template's reply instruction conditional on customer email; consider handling unexpected provider exceptions explicitly. Neither change is included in this handover.
+1. **Before relying on quote enquiries:** activate the configured recipient and confirm inbox delivery. Failed enquiries are currently not stored anywhere by the application.
+2. **If buying a domain:** connect it to Vercel, update the canonical origin and record renewal/account ownership with the owner.
 4. **Catalogue completion:** `mahindra-loader-valve-block-seal-kit` and `cat-424-excavator-seal-kit` have no images; add owner-approved photos when available. Preserve disclosures on generated images and confirm pack/variant notes and the 70+ marketing figure with the owner.
 5. **Operational resilience when needed:** the in-memory limiter resets across instances/restarts, there is no persistent quote queue, and provider failures are not retried. Add durable handling or stronger throttling when the business needs those guarantees.
 6. **Repeatable development:** pin the team's agreed Node runtime and add appropriate automated checks as maintenance expands. There is currently no checked-in CI; the catalogue check runs directly with Node.

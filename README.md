@@ -16,9 +16,8 @@ Handover updated **28 November 2026**, starting from application commit `aefe3c0
 | Repository | [Anu062004/sse](https://github.com/Anu062004/sse), branch `main` |
 | Catalogue | 34 product records across 8 categories; 32 records have images. Verify the deployed revision in Vercel when releasing catalogue updates |
 | WhatsApp and calls | Correct business number configured in Vercel for Production, Preview and Development; live links verified on 28 November |
-| Quotation email | Form, API and Resend integration implemented, but email delivery is **not activated**; production has no Resend API key or sender configuration |
+| Quotation email | FormSubmit forwards validated requests to the inbox configured in Vercel. Activate the recipient and confirm delivery with a test enquiry. |
 | Custom domain | Discussed with the owner; no custom domain attached to the inspected production deployment |
-| FormSubmit | Discussed as an alternative; **not integrated** |
 
 The next release priority is activating and verifying quotation email delivery. See the [operations handover](docs/OPERATIONS.md) before treating the quote form as operational.
 
@@ -37,7 +36,7 @@ Edit `.env.local` before starting:
 
 - `NEXT_PUBLIC_CONTACT_PHONE` can override the primary call number; the site defaults to `+91 78349 20393`. WhatsApp uses `+91 63603 10110`, and the additional call number is `+91 98918 83446`.
 - Set `NEXT_PUBLIC_SITE_URL=http://localhost:3000` for local development. The domain in `.env.example` is an example, not evidence of a configured production domain.
-- Leave `RESEND_API_KEY` empty when developing without email. Valid quote submissions will return a clear configuration error. If testing email, use a verified sender and a recipient you control.
+- Set `QUOTE_TO_EMAIL` to your test inbox to enable FormSubmit locally. Leave it empty to disable local email.
 
 ```sh
 npm run dev
@@ -63,6 +62,6 @@ Run `node tests/catalog.cjs` for catalogue integrity, image references, new prod
 - [Developer guide](docs/DEVELOPER_GUIDE.md): architecture, routes, data, UI conventions and common changes.
 - [Operations handover](docs/OPERATIONS.md): configuration, deployment, WhatsApp incident, quote email activation, domain setup, troubleshooting and remaining work.
 
-The stack is Next.js `15.5.29` with the App Router, React `19.3.1`, TypeScript and Tailwind CSS `3.4.19`. Resend `6.39.0` provides the existing email integration, and Sharp supports image processing. See `package.json` and the lockfile for the full dependency set.
+The stack is Next.js `15.5.29` with the App Router, React `19.3.1`, TypeScript and Tailwind CSS `3.4.19`. FormSubmit handles quotation emails and Sharp supports image processing. See `package.json` and the lockfile for the full dependency set.
 
 Keep these documents current when changing environment variables, deployment behavior, product fields or integration status. Record operational changes even when they require no Git commit, as happened with the WhatsApp fix.

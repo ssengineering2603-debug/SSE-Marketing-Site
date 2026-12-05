@@ -19,7 +19,7 @@ flowchart TD
     Pages --> Form[Quotation form]
     Form --> API[POST /api/quote]
     API --> Validation[Origin check, rate limit and validation]
-    Validation --> Email[Resend email submission when configured]
+    Validation --> Email[FormSubmit quote email]
     Email --> Owner[Owner inbox]
 ```
 
@@ -125,7 +125,7 @@ The browser sends JSON to `/api/quote` and displays submitting, success or error
 
 The server checks request origin and JSON content type, applies a nominal 8 KiB body limit and a 10-request-per-10-minute IP window, then parses and validates fields. Strings are trimmed, null characters removed and overlong values truncated to the limits in `lib/validation.ts`. The body check uses declared bytes and, after reading, JavaScript string length; it is not a streaming byte cap.
 
-After validation, a filled honeypot receives `{ "ok": true }` without sending email. Normal requests use `buildQuoteEmail` to produce text and escaped HTML. The subject prefers part number, then product, then machine. Resend receives the configured sender and recipient, with the customer's email as `replyTo` when present.
+After validation, a filled honeypot receives `{ "ok": true }` without sending email. The server posts validated fields to the FormSubmit AJAX endpoint for `QUOTE_TO_EMAIL`. The subject prefers part number, then product, then machine. The submitted email field lets the recipient reply to the customer when provided.
 
 | HTTP status | Current meaning |
 | --- | --- |
@@ -136,10 +136,10 @@ After validation, a filled honeypot receives `{ "ok": true }` without sending em
 | `415` | Content type is not JSON |
 | `422` | Invalid fields; response contains `errors` and `error` |
 | `429` | In-memory rate limit exceeded; includes `Retry-After` |
-| `503` | `RESEND_API_KEY` is missing |
-| `502` | Resend returned a send error |
+| `503` | `QUOTE_TO_EMAIL` is missing |
+| `502` | FormSubmit rejected the request or failed to return a successful receipt |
 
-There is no persistent storage, queue, automatic retry or delivery webhook. A failed send is not saved for the owner. Unexpected thrown provider errors are not explicitly caught in the API route; the frontend has a generic failure handler. The email template says to reply directly even when the optional customer email is absent; in that case the owner must use the supplied phone number. These limitations are listed as follow-up work in operations.
+There is no persistent storage, queue, automatic retry or delivery webhook. A failed send is not saved for the owner. Use the supplied phone number if the customer omitted their email.
 
 ## Styling and metadata
 
