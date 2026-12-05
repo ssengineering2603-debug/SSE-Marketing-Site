@@ -14,7 +14,6 @@ const address = {
   country: "IN",
   full: "FCA-125, East Chawla Colony, Ballabgarh, Faridabad, Haryana 121004, India",
 };
-const addressQuery = encodeURIComponent(address.full);
 
 export const site = {
   name: "S S Engineering",
@@ -31,8 +30,8 @@ export const site = {
   whatsappNumber: "917834920393",
   address,
   hours: "Mon–Sat · 9:30–18:30 IST",
-  mapsUrl: `https://www.google.com/maps/search/?api=1&query=${addressQuery}`,
-  directionsUrl: `https://www.google.com/maps/dir/?api=1&destination=${addressQuery}`,
+  mapsUrl: "https://maps.apple/p/L-AhtmVcMXE-uw",
+  directionsUrl: "https://maps.apple.com/directions?destination=28.346136,77.322861",
   machines: ["JCB", "L&T", "Escorts", "Terex", "Bull", "Caterpillar", "Mahindra"],
   stats: [
     { value: 7, suffix: "+", label: "Years of industry experience" },

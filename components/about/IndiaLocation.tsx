@@ -10,7 +10,7 @@ export function IndiaLocation() {
         href={site.mapsUrl}
         target="_blank"
         rel="noreferrer"
-        aria-label={`Open ${site.address.full} in Google Maps`}
+        aria-label="Open the workshop location in Apple Maps"
         className="relative grid min-h-44 place-items-center border-b border-line bg-sand bg-[linear-gradient(to_right,theme(colors.navy/6%)_1px,transparent_1px),linear-gradient(to_bottom,theme(colors.navy/6%)_1px,transparent_1px)] bg-[size:26px_26px] focus-visible:-outline-offset-4 sm:border-b-0 sm:border-r lg:flex-1 lg:border-b lg:border-r-0"
       >
         <div className="relative my-4 aspect-[667/777] h-40 sm:h-44 lg:h-40 xl:h-48">

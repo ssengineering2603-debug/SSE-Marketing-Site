@@ -1,8 +1,10 @@
 import { getImageProps, type StaticImageData } from "next/image";
 import backhoeDesktop from "@/assets/images/hero/jcb-backhoe-desktop.jpg";
 import backhoeMobile from "@/assets/images/hero/jcb-backhoe-mobile.jpg";
-import jcb3dxDesktop from "@/assets/images/hero/jcb-3dx-super-desktop.jpg";
-import jcb3dxMobile from "@/assets/images/hero/jcb-3dx-super-mobile.jpg";
+import streetDesktop from "@/assets/images/hero/jcb-3cx-street-desktop.jpg";
+import streetMobile from "@/assets/images/hero/jcb-3cx-street-mobile.jpg";
+import weldingDesktop from "@/assets/images/hero/welding-desktop.jpg";
+import weldingMobile from "@/assets/images/hero/welding-mobile.jpg";
 import { HeroStage, type HeroSlide } from "@/components/home/HeroSlideshow";
 import { ButtonLink } from "@/components/ui/Button";
 import { ChevronDownIcon } from "@/components/ui/Icons";
@@ -32,7 +34,8 @@ function slide(
 export function Hero() {
   const slides = [
     slide(backhoeDesktop, backhoeMobile, "JCB backhoe loader lifting soil with its rear bucket", "Backhoe loader at work"),
-    slide(jcb3dxDesktop, jcb3dxMobile, "JCB 3DX backhoe loader on a gravel site", "JCB 3DX backhoe loader"),
+    slide(streetDesktop, streetMobile, "JCB 3CX backhoe loader beside a road crew on a city street", "JCB 3CX at a roadworks site"),
+    slide(weldingDesktop, weldingMobile, "Welder in a protective mask working in an engineering workshop", "Workshop · precision engineering"),
   ];
   const first = slides[0];
 
