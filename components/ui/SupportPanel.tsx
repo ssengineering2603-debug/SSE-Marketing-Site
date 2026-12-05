@@ -1,5 +1,5 @@
 import { PhoneIcon, WhatsAppIcon } from "@/components/ui/Icons";
-import { telHref, whatsappHref } from "@/lib/links";
+import { telHrefFor, whatsappHref } from "@/lib/links";
 import { site } from "@/lib/site";
 
 /** Shared contact details for the home and About support sections. */
@@ -19,13 +19,19 @@ export function SupportPanel() {
           </div>
         </div>
         <div className="grid shrink-0 gap-3 sm:grid-cols-2 lg:grid-cols-1 xl:grid-cols-2">
-          <a href={telHref} className="group flex items-center gap-3 rounded-xl border border-white/20 px-4 py-4 transition-colors hover:bg-white/10 active:bg-white/15 motion-reduce:transition-none">
+          <div className="flex items-center gap-3 rounded-xl border border-white/20 px-4 py-4 transition-colors hover:bg-white/10">
             <PhoneIcon size={22} className="shrink-0 text-accent" />
             <span>
               <span className="block text-xs text-on-dark">Call our team</span>
-              <span className="mt-1 block whitespace-nowrap text-base font-semibold">{site.phone}</span>
+              <span className="mt-1 flex flex-col">
+                {site.phoneNumbers.map((phone) => (
+                  <a key={phone} href={telHrefFor(phone)} className="whitespace-nowrap text-base font-semibold hover:underline">
+                    {phone}
+                  </a>
+                ))}
+              </span>
             </span>
-          </a>
+          </div>
           <a href={whatsappHref()} target="_blank" rel="noreferrer" className="group flex items-center gap-3 rounded-xl border border-white/20 px-4 py-4 transition-colors hover:bg-white/10 active:bg-white/15 motion-reduce:transition-none">
             <WhatsAppIcon size={22} className="shrink-0 text-accent" />
             <span>

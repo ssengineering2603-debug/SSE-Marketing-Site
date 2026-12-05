@@ -13,7 +13,7 @@ import {
 } from "@/components/ui/Icons";
 import { Logo } from "@/components/ui/Logo";
 import { categories } from "@/data/categories";
-import { mailHref, telHref, whatsappHref } from "@/lib/links";
+import { mailHref, telHrefFor, whatsappHref } from "@/lib/links";
 import { site } from "@/lib/site";
 
 function ColumnHeading({ children }: { children: string }) {
@@ -134,15 +134,19 @@ export function SiteFooter() {
             <ColumnHeading>Contact</ColumnHeading>
             <address className="mt-4 not-italic">
               <ul className="space-y-3">
-                <ContactRow icon={<PhoneIcon size={16} />} href={telHref}>
-                  {site.phone}
-                </ContactRow>
+                {site.phoneNumbers.map((phone) => (
+                  <ContactRow key={phone} icon={<PhoneIcon size={16} />} href={telHrefFor(phone)}>
+                    {phone}
+                  </ContactRow>
+                ))}
                 <ContactRow icon={<WhatsAppIcon size={16} />} href={whatsappHref()}>
                   WhatsApp a part photo
                 </ContactRow>
-                <ContactRow icon={<MailIcon size={16} />} href={mailHref()}>
-                  {site.email}
-                </ContactRow>
+                {site.emails.map((email) => (
+                  <ContactRow key={email} icon={<MailIcon size={16} />} href={mailHref(undefined, email)}>
+                    {email}
+                  </ContactRow>
+                ))}
                 <ContactRow icon={<PinIcon size={16} />} href={site.mapsUrl}>
                   {site.address.full}
                 </ContactRow>

@@ -1,6 +1,7 @@
 import { site } from "@/lib/site";
 
 export const telHref = `tel:${site.phoneHref}`;
+export const telHrefFor = (phone: string) => `tel:+${phone.replace(/\D/g, "")}`;
 
 export function whatsappHref(
   message = "Hello SSE, I would like a quote for hydraulic spares.",
@@ -18,8 +19,11 @@ export function quoteHref(productSlug?: string): string {
   return productSlug ? `/quote?product=${productSlug}` : "/quote";
 }
 
-export function mailHref(subject?: string): string {
+export function mailHref(
+  subject?: string,
+  recipient: string = site.emails[0],
+): string {
   return subject
-    ? `mailto:${site.email}?subject=${encodeURIComponent(subject)}`
-    : `mailto:${site.email}`;
+    ? `mailto:${recipient}?subject=${encodeURIComponent(subject)}`
+    : `mailto:${recipient}`;
 }

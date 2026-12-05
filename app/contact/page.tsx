@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { ButtonLink } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
 import { PageHeader } from "@/components/ui/PageHeader";
-import { mailHref, telHref, whatsappHref } from "@/lib/links";
+import { mailHref, telHrefFor, whatsappHref } from "@/lib/links";
 import { pageMetadata } from "@/lib/seo";
 import { site } from "@/lib/site";
 
@@ -30,13 +30,16 @@ export default function ContactPage() {
                 <dt className="text-sm font-semibold text-muted">
                   Phone
                 </dt>
-                <dd className="text-base">
-                  <a
-                    href={telHref}
-                    className="font-bold underline underline-offset-4"
-                  >
-                    {site.phone}
-                  </a>
+                <dd className="flex flex-col gap-2 text-base">
+                  {site.phoneNumbers.map((phone) => (
+                    <a
+                      key={phone}
+                      href={telHrefFor(phone)}
+                      className="font-bold underline underline-offset-4"
+                    >
+                      {phone}
+                    </a>
+                  ))}
                 </dd>
               </div>
 
@@ -60,13 +63,16 @@ export default function ContactPage() {
                 <dt className="text-sm font-semibold text-muted">
                   Email
                 </dt>
-                <dd className="break-all text-base">
-                  <a
-                    href={mailHref()}
-                    className="font-semibold underline underline-offset-4"
-                  >
-                    {site.email}
-                  </a>
+                <dd className="flex flex-col gap-2 break-all text-base">
+                  {site.emails.map((email) => (
+                    <a
+                      key={email}
+                      href={mailHref(undefined, email)}
+                      className="font-semibold underline underline-offset-4"
+                    >
+                      {email}
+                    </a>
+                  ))}
                 </dd>
               </div>
 

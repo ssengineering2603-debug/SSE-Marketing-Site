@@ -35,7 +35,7 @@ cp .env.example .env.local
 
 Edit `.env.local` before starting:
 
-- Set `NEXT_PUBLIC_CONTACT_PHONE` to the owner's real international number, including country code. The all-zero example is not usable.
+- `NEXT_PUBLIC_CONTACT_PHONE` can override the primary call number; the site defaults to `+91 78349 20393`. WhatsApp uses `+91 63603 10110`, and the additional call number is `+91 98918 83446`.
 - Set `NEXT_PUBLIC_SITE_URL=http://localhost:3000` for local development. The domain in `.env.example` is an example, not evidence of a configured production domain.
 - Leave `RESEND_API_KEY` empty when developing without email. Valid quote submissions will return a clear configuration error. If testing email, use a verified sender and a recipient you control.
 

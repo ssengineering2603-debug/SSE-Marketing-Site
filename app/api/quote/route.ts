@@ -99,7 +99,7 @@ export async function POST(request: Request) {
     from:
       process.env.QUOTE_FROM_EMAIL ??
       "SSE Website <onboarding@resend.dev>",
-    to: process.env.QUOTE_TO_EMAIL ?? site.email,
+    to: process.env.QUOTE_TO_EMAIL ?? site.emails[0],
     subject,
     text,
     html,

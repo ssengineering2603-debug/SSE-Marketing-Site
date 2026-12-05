@@ -1,6 +1,6 @@
 # SSE operations and handover
 
-Status date: **28 November 2026**. The production site is on Vercel; the catalogue and contact links are available. Quotation email delivery remains the principal unfinished integration. Read the [developer guide](DEVELOPER_GUIDE.md) for code-level behavior.
+Status date: **5 December 2026**. The production site is on Vercel; the catalogue and contact links are available. Quotation email delivery remains the principal unfinished integration. Read the [developer guide](DEVELOPER_GUIDE.md) for code-level behavior.
 
 ## Accounts and access
 
@@ -9,7 +9,7 @@ Status date: **28 November 2026**. The production site is on Vercel; the catalog
 | Source | [github.com/Anu062004/sse](https://github.com/Anu062004/sse), `main` |
 | Hosting | Vercel project `sse`, team slug `anubhavs-projects-cfe85683` |
 | Public site | [sse-rosy.vercel.app](https://sse-rosy.vercel.app) |
-| Business email in code | `mavi_65@yahoo.in`; confirm with the owner before activating quote delivery |
+| Business email in code | `ssengineering2603@gmail.com` and `mavi_65@yahoo.in`; quote delivery still needs provider setup |
 | Email service | Resend integration exists in source; credentials and sender remain to be configured |
 | Domain registrar | Not established in this handover; the owner has discussed purchasing a domain separately |
 
@@ -20,9 +20,9 @@ A new maintainer needs repository access and access to the correct Vercel team/p
 | Variable | Used by | Current fallback and setup |
 | --- | --- | --- |
 | `NEXT_PUBLIC_SITE_URL` | Metadata, canonical URLs, sitemap and structured data | Defaults to `https://sse-rosy.vercel.app`; set to the final canonical origin when a custom domain is connected |
-| `NEXT_PUBLIC_CONTACT_PHONE` | Footer, calls and business schema | Required for usable call links; missing/blank value becomes an all-zero placeholder. WhatsApp uses `site.whatsappNumber` in `lib/site.ts`. |
+| `NEXT_PUBLIC_CONTACT_PHONE` | Footer, calls and business schema | Defaults to `+91 78349 20393`; `site.phoneNumbers` also includes `+91 98918 83446`. WhatsApp uses `site.whatsappNumber` in `lib/site.ts`. |
 | `RESEND_API_KEY` | Server-side quote API | Missing value returns `503`; keep secret and never prefix with `NEXT_PUBLIC_` |
-| `QUOTE_TO_EMAIL` | Recipient of quote emails | Defaults to `site.email`, currently the business Yahoo address |
+| `QUOTE_TO_EMAIL` | Recipient of quote emails | Defaults to the primary address in `site.emails` |
 | `QUOTE_FROM_EMAIL` | Sender of quote emails | Defaults to `SSE Website <onboarding@resend.dev>`, a testing sender; configure an address on the verified sending domain for production |
 
 Vercel environment names were checked at handover: only `NEXT_PUBLIC_CONTACT_PHONE` was configured, across Production, Preview and Development. Local `.env.local` also contained only the phone variable. `.env.example` is a template, not evidence that any setting is deployed.

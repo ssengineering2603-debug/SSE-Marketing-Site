@@ -115,9 +115,9 @@ To add journal content, follow the `Post` type in `data/posts.ts`: unique slug, 
 
 ## Shared contact behavior
 
-`NEXT_PUBLIC_CONTACT_PHONE` feeds `lib/site.ts`. Non-digits are removed to derive the `tel:` number; supply the complete international number. WhatsApp uses the separate `site.whatsappNumber` value, `917834920393`, for every enquiry link through `lib/links.ts`.
+`NEXT_PUBLIC_CONTACT_PHONE` feeds the primary call link; the second call number is listed in `site.phoneNumbers`. WhatsApp uses `site.whatsappNumber` (`916360310110`) for every enquiry link through `lib/links.ts`. The contact page and footer list both business email addresses from `site.emails`.
 
-`lib/links.ts` creates `https://wa.me/<digits>?text=<encoded message>`. Footer links, the floating button, mobile menu and enquiry actions use this helper. Product enquiry messages include the product name and, when available, part number. Change configuration once rather than adding numbers to individual components. Missing configuration currently falls back to an unusable all-zero number; see the incident record in [operations](OPERATIONS.md#whatsapp-fix).
+`lib/links.ts` creates `https://wa.me/<digits>?text=<encoded message>`. Footer links, the floating button, mobile menu and enquiry actions use this helper. Product enquiry messages include the product name and, when available, part number. Change configuration once rather than adding numbers to individual components. If the primary call number is unset, it falls back to `+91 78349 20393`.
 
 ## Quotation request contract
 

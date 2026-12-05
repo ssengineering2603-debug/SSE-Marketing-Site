@@ -1,11 +1,9 @@
 const url = process.env.NEXT_PUBLIC_SITE_URL ?? "https://sse-rosy.vercel.app";
 
-/**
- * Contact number for calls, kept out of the repository. Set
- * NEXT_PUBLIC_CONTACT_PHONE (e.g. "+91 98765 43210") in Vercel and .env.local.
- */
-const contactPhone = process.env.NEXT_PUBLIC_CONTACT_PHONE?.trim() || "+91 00000 00000";
+/** Set NEXT_PUBLIC_CONTACT_PHONE in Vercel and .env.local when changing the primary call number. */
+const contactPhone = process.env.NEXT_PUBLIC_CONTACT_PHONE?.trim() || "+91 78349 20393";
 const contactDigits = contactPhone.replace(/\D/g, "");
+const phoneNumbers = [contactPhone, "+91 98918 83446"] as const;
 const address = {
   streetAddress: "FCA-125, East Chawla Colony",
   locality: "Ballabgarh",
@@ -23,11 +21,12 @@ export const site = {
     "Manufacturer and supplier of high-precision hydraulic spools, seal kits and aftermarket spares for backhoe loaders and excavators — JCB, L&T, Escorts, Terex, Bull, Caterpillar and Mahindra. 7+ years of experience, based in Faridabad.",
   url: url.replace(/\/$/, ""),
   locale: "en_IN",
-  email: "mavi_65@yahoo.in",
+  emails: ["ssengineering2603@gmail.com", "mavi_65@yahoo.in"],
   gstin: "06ALCPM1417A1ZV",
   phone: contactPhone,
+  phoneNumbers,
   phoneHref: `+${contactDigits}`,
-  whatsappNumber: "917834920393",
+  whatsappNumber: "916360310110",
   address,
   hours: "Mon–Sat · 9:30–18:30 IST",
   mapsUrl: "https://maps.apple/p/L-AhtmVcMXE-uw",

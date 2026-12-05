@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { QuoteForm } from "@/components/quote/QuoteForm";
 import { Container } from "@/components/ui/Container";
 import { PageHeader } from "@/components/ui/PageHeader";
-import { mailHref, telHref, whatsappHref } from "@/lib/links";
+import { mailHref, telHrefFor, whatsappHref } from "@/lib/links";
 import { getProductBySlug } from "@/lib/products";
 import { pageMetadata } from "@/lib/seo";
 import { site } from "@/lib/site";
@@ -45,14 +45,16 @@ export default async function QuotePage({
                 Prefer to talk?
               </p>
               <div className="mt-4 space-y-3 text-sm">
-                <p>
-                  <a
-                    href={telHref}
-                    className="inline-flex min-h-8 items-center hover:text-slate"
-                  >
-                    {site.phone}
-                  </a>
-                </p>
+                {site.phoneNumbers.map((phone) => (
+                  <p key={phone}>
+                    <a
+                      href={telHrefFor(phone)}
+                      className="inline-flex min-h-8 items-center hover:text-slate"
+                    >
+                      {phone}
+                    </a>
+                  </p>
+                ))}
                 <p>
                   <a
                     href={whatsappHref()}
@@ -63,14 +65,16 @@ export default async function QuotePage({
                     WhatsApp
                   </a>
                 </p>
-                <p>
-                  <a
-                    href={mailHref("Quote request")}
-                    className="inline-flex min-h-8 items-center break-all hover:text-slate"
-                  >
-                    {site.email}
-                  </a>
-                </p>
+                {site.emails.map((email) => (
+                  <p key={email}>
+                    <a
+                      href={mailHref("Quote request", email)}
+                      className="inline-flex min-h-8 items-center break-all hover:text-slate"
+                    >
+                      {email}
+                    </a>
+                  </p>
+                ))}
                 <p className="text-xs font-bold uppercase tracking-[0.14em] text-muted">
                   {site.hours}
                 </p>

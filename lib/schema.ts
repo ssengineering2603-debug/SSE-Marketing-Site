@@ -11,8 +11,8 @@ export function organizationSchema() {
     "@type": "Organization",
     name: site.name,
     url: site.url,
-    email: site.email,
-    telephone: site.phone,
+    email: site.emails,
+    telephone: site.phoneNumbers,
     description: site.description,
     address: {
       "@type": "PostalAddress",
@@ -24,7 +24,7 @@ export function organizationSchema() {
     },
     contactPoint: {
       "@type": "ContactPoint",
-      telephone: site.phone,
+      telephone: site.phoneNumbers,
       contactType: "sales",
       areaServed: "IN",
       availableLanguage: ["en", "hi"],
