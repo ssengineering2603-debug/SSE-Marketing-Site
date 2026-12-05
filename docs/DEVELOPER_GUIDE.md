@@ -121,11 +121,11 @@ To add journal content, follow the `Post` type in `data/posts.ts`: unique slug, 
 
 ## Quotation request contract
 
-The browser sends JSON to `/api/quote` and displays submitting, success or error state. Name and phone are required; email is optional and validated when supplied. Other fields are company, state, machine, part number, quantity, message and product. The hidden `website` field is a spam honeypot.
+The browser sends JSON to `/api/quote` and displays submitting, success or error state. Name and phone are required; email is optional and validated when supplied. The form supports mixed catalogue and custom items with individual quantities, plus company, state, machine and a message. Product links preselect a catalogue item. Legacy clients may still supply product, part number and quantity as flat fields. The hidden `website` field is a spam honeypot.
 
-The server checks request origin and JSON content type, applies a nominal 8 KiB body limit and a 10-request-per-10-minute IP window, then parses and validates fields. Strings are trimmed, null characters removed and overlong values truncated to the limits in `lib/validation.ts`. The body check uses declared bytes and, after reading, JavaScript string length; it is not a streaming byte cap.
+The server checks request origin and JSON content type, applies a nominal 128 KiB body limit and a 10-request-per-10-minute IP window, then parses and validates fields. Strings are trimmed, null characters removed and overlong values truncated to the limits in `lib/validation.ts`. The body check uses declared bytes and, after reading, JavaScript string length; it is not a streaming byte cap.
 
-After validation, a filled honeypot receives `{ "ok": true }` without sending email. For the website form, the browser asks for a handoff with `X-Quote-Delivery: browser`. When `QUOTE_PUBLIC_FORM_ID` is configured, the server returns the FormSubmit action and validated fields. The browser posts those fields to FormSubmit so the visitor can complete verification and see the provider's confirmation. Other clients use the server-side AJAX endpoint for `QUOTE_TO_EMAIL`. The subject prefers part number, then product, then machine.
+After validation, a filled honeypot receives `{ "ok": true }` without sending email. For the website form, the browser asks for a handoff with `X-Quote-Delivery: browser`. When `QUOTE_PUBLIC_FORM_ID` is configured, the server returns the FormSubmit action and validated fields. The browser posts those fields to FormSubmit so the visitor can complete verification and see the provider's confirmation. Other clients use the server-side AJAX endpoint for `QUOTE_TO_EMAIL`. Each selected item is forwarded in its own field with its quantity and catalogue fitment or custom description. The first item supplies the subject for a multi-part enquiry.
 
 | HTTP status | Current meaning |
 | --- | --- |

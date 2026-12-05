@@ -6,7 +6,7 @@ import { validateQuote } from "@/lib/validation";
 export const runtime = "nodejs";
 
 /** Largest body the form can legitimately send (all fields at max length). */
-const MAX_BODY_BYTES = 8 * 1024;
+const MAX_BODY_BYTES = 128 * 1024;
 /** Quote requests allowed per visitor in each window. */
 const RATE_LIMIT = 10;
 const RATE_WINDOW_MS = 10 * 60 * 1000;
@@ -71,16 +71,19 @@ export async function POST(request: Request) {
     );
   }
 
-  const { website, ...fields } = result.data;
+  const { website, items = [], ...fields } = result.data;
 
   if (website) {
     return NextResponse.json({ ok: true });
   }
 
   const quotePage = `${site.url}/quote`;
-  const subject = fields.partNumber || fields.product || fields.machine || "General enquiry";
+  const subject = items[0]?.name || fields.partNumber || fields.product || fields.machine || "General enquiry";
   const submission = {
     ...fields,
+    ...Object.fromEntries(items.map((item, index) => [
+      `Item ${index + 1}`, [item.name, item.details, `Quantity: ${item.quantity}`].filter(Boolean).join(" — "),
+    ])),
     _subject: `Quote request — ${subject.replace(/[\r\n]+/g, " ")}`,
     _template: "table",
     _url: quotePage,

@@ -30,6 +30,24 @@ const { getPartType, getSpecRows, getDescriptionSections } = load("lib/product-c
 const { productWhatsappHref } = load("lib/links");
 const { productSchema } = load("lib/schema");
 
+const { validateQuote } = load("lib/validation");
+const contact = { name: "Test Buyer", phone: "1234567890" };
+const quote = validateQuote({
+  ...contact,
+  items: [
+    { slug: products[0].slug, quantity: "2 sets" },
+    { description: "Custom 42 mm seal", quantity: "3" },
+  ],
+});
+assert.equal(quote.ok, true);
+assert.equal(quote.data.items[0].name, products[0].name);
+assert.ok(quote.data.items[0].details.includes(products[0].part_number));
+assert.equal(quote.data.items[1].details, "Custom 42 mm seal");
+assert.equal(quote.data.items[1].quantity, "3");
+assert.equal(validateQuote({ ...contact, items: [{ slug: "unknown", quantity: "1" }] }).ok, false);
+assert.equal(validateQuote({ ...contact, items: [{ description: " ", quantity: "1" }] }).ok, false);
+assert.equal(validateQuote({ ...contact, product: "Legacy enquiry" }).ok, true);
+
 assert.equal(new Set(products.map(p => p.id)).size, products.length);
 assert.equal(new Set(products.map(p => p.slug)).size, products.length);
 for (const product of products) {

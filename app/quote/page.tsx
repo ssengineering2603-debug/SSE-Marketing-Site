@@ -3,9 +3,16 @@ import { QuoteForm } from "@/components/quote/QuoteForm";
 import { Container } from "@/components/ui/Container";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { mailHref, telHrefFor, whatsappHref } from "@/lib/links";
-import { getProductBySlug } from "@/lib/products";
+import { products, getProductBySlug } from "@/lib/products";
 import { pageMetadata } from "@/lib/seo";
 import { site } from "@/lib/site";
+import { formatFitment } from "@/lib/format";
+import { getCategoryName } from "@/data/categories";
+
+const catalogue = products.map(product => ({
+  slug: product.slug, name: product.name, number: product.part_number,
+  fitment: formatFitment(product), category: getCategoryName(product.category), image: product.images[0],
+}));
 
 export const metadata: Metadata = pageMetadata({
   title: "Request a Quote",
@@ -29,17 +36,17 @@ export default async function QuotePage({
     <>
       <PageHeader
         eyebrow="Request a quote"
-        title="Tell us what you need."
-        intro="Share the machine, part number and quantity. We will confirm price, fitment and availability."
+        title="Request a parts quote."
+        intro="Choose parts from the catalogue or describe a custom part. We’ll confirm fitment, price and availability."
       />
 
       <Container className="py-10 md:py-14">
         <div className="grid grid-cols-4 gap-x-4 gap-y-12 md:grid-cols-8 md:gap-x-6 lg:grid-cols-12 lg:gap-x-8">
-          <div className="col-span-4 md:col-span-8 lg:col-span-7">
-            <QuoteForm product={product} />
+          <div className="col-span-4 min-w-0 md:col-span-8 lg:col-span-8">
+            <QuoteForm key={product?.slug ?? "general"} catalogue={catalogue} initialSlug={product?.slug} />
           </div>
 
-          <aside className="col-span-4 lg:col-span-4 lg:col-start-9 lg:self-start">
+          <aside className="col-span-4 lg:col-span-4 lg:self-start lg:pl-6">
             <div className="border-t border-navy/20 pt-4">
               <p className="text-xs font-bold uppercase tracking-[0.18em] text-muted">
                 Prefer to talk?
@@ -88,7 +95,7 @@ export default async function QuotePage({
               <ul className="mt-4 list-disc space-y-2 pl-4 text-base leading-relaxed text-slate marker:text-accent">
                 <li>Machine model and year.</li>
                 <li>Valve block make: Husco, Hydra Control or Walvoil.</li>
-                <li>The old part number, or a photo of the old part.</li>
+                <li>The old part number, if available. You can send photos by WhatsApp.</li>
                 <li>Quantity and pack size, if known.</li>
               </ul>
             </div>
