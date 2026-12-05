@@ -1,3 +1,4 @@
+import { WorkshopFilm } from "@/components/about/WorkshopFilm";
 import { ButtonLink } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
 import { Eyebrow } from "@/components/ui/Eyebrow";
@@ -50,6 +51,9 @@ export function About() {
             </p>
           </div>
           <SupportPanel />
+          <section id="workshop" aria-labelledby="workshop-title" className="mt-5 scroll-mt-24">
+            <WorkshopFilm />
+          </section>
         </Container>
       </div>
     </section>
