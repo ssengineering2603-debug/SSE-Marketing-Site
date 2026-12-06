@@ -98,11 +98,11 @@
   {
     "id": 4,
     "slug": "jcb-3dx-xtra-loader-spool-hydra-control",
-    "name": "Loader Spool Set — JCB 3DX XTRA",
+    "name": "Loader Spool Set — JCB 3DX XXTRA",
     "category": "spool-valves",
     "part_number": "SSE-SV-3DX-X-HC",
     "machine": "JCB",
-    "model": "3DX XTRA",
+    "model": "3DX XXTRA",
     "year_from": null,
     "year_to": null,
     "valve_block": "Hydra Control",
@@ -116,7 +116,7 @@
       "/images/products/jcb-3dx-xtra-loader-spool-hydra-control/ai-end-oblique-v1.webp",
       "/images/products/jcb-3dx-xtra-loader-spool-hydra-control/original-catalog.png"
     ],
-    "description": "Replacement loader spool set for JCB 3DX XTRA machines running the Hydra Control valve block.",
+    "description": "Replacement loader spool set for JCB 3DX XXTRA machines running the Hydra Control valve block.",
     "price": "",
     "in_stock": "",
     "image_labels": [
@@ -228,11 +228,11 @@
   {
     "id": 8,
     "slug": "jcb-3dx-xtra-unloader-spool-hydra-control",
-    "name": "Unloader Spool — JCB 3DX XTRA",
+    "name": "Unloader Spool — JCB 3DX XXTRA",
     "category": "spool-valves",
     "part_number": "SSE-SV-3DX-X-UNL-HC",
     "machine": "JCB",
-    "model": "3DX XTRA",
+    "model": "3DX XXTRA",
     "year_from": null,
     "year_to": null,
     "valve_block": "Hydra Control",
@@ -246,7 +246,7 @@
       "/images/products/jcb-3dx-xtra-unloader-spool-hydra-control/ai-end-oblique-v1.webp",
       "/images/products/jcb-3dx-xtra-unloader-spool-hydra-control/original-catalog.png"
     ],
-    "description": "Unloader spool for the JCB 3DX XTRA loader valve block with Hydra Control valve gear.",
+    "description": "Unloader spool for the JCB 3DX XXTRA loader valve block with Hydra Control valve gear.",
     "price": "",
     "in_stock": "",
     "image_labels": [
@@ -708,11 +708,11 @@
   {
     "id": 23,
     "slug": "jcb-xtra-excavator-valve-block-wiper-seal-kit",
-    "name": "Excavator Wiper Seal Kit — JCB 3DX XTRA",
+    "name": "Excavator Wiper Seal Kit — JCB 3DX XXTRA",
     "category": "seal-kits",
     "part_number": "SSE-SK-JCB-X-EXC",
     "machine": "JCB",
-    "model": "3DX XTRA excavator",
+    "model": "3DX XXTRA excavator",
     "year_from": null,
     "year_to": null,
     "valve_block": "—",
@@ -725,7 +725,7 @@
       "/images/products/jcb-xtra-excavator-valve-block-wiper-seal-kit/packet/ai-end-oblique-v1.webp",
       "/images/products/jcb-xtra-excavator-valve-block-wiper-seal-kit/packet/original-catalog.png"
     ],
-    "description": "Wiper seal kit for the JCB 3DX XTRA excavator valve block.",
+    "description": "Wiper seal kit for the JCB 3DX XXTRA excavator valve block.",
     "price": "",
     "in_stock": "",
     "image_labels": [
@@ -1407,15 +1407,15 @@
   {
     "id": 45,
     "slug": "jcb-xtra-gatter-gaiter",
-    "name": "Gatter — JCB XTRA",
+    "name": "Gatter — JCB XXTRA",
     "category": "seal-kits",
     "part_number": "",
     "machine": "JCB",
-    "model": "XTRA",
+    "model": "XXTRA",
     "year_from": null,
     "year_to": null,
     "valve_block": "—",
-    "spool_position": "XTRA Gatter",
+    "spool_position": "XXTRA Gatter",
     "material": "Confirmed on enquiry",
     "images": [
       "/images/products/jcb-xtra-gatter-gaiter/packet/studio-front.webp",

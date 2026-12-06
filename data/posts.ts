@@ -91,7 +91,7 @@ export const posts: Post[] = [
       },
       {
         type: "p",
-        text: "Manufacturers change suppliers across production runs. A 3DX from one year may use a Husco block, while a later XTRA machine may use Hydra Control. That is why we ask for the year and the block make together, and why a part number alone can be misleading.",
+        text: "Manufacturers change suppliers across production runs. A 3DX from one year may use a Husco block, while a later XXTRA machine may use Hydra Control. That is why we ask for the year and the block make together, and why a part number alone can be misleading.",
       },
       {
         type: "h2",
