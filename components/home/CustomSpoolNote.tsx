@@ -4,13 +4,13 @@ import styles from "./CustomSpoolNote.module.css";
 
 export function CustomSpoolNote() {
   return (
-    <details id="custom-spools" className={`group mt-12 scroll-mt-28 rounded-card border border-line bg-white text-navy ${styles.card}`}>
-      <summary className="flex cursor-pointer list-none items-center gap-4 rounded-card p-5 sm:gap-7 sm:px-8 sm:py-6">
+    <details id="custom-spools" className={`group mt-5 w-full max-w-md scroll-mt-28 rounded-card border border-line bg-white text-left text-navy shadow-lg ${styles.card}`}>
+      <summary className="flex cursor-pointer list-none items-center gap-3 rounded-card px-4 py-3 sm:gap-4 sm:px-5 sm:py-4">
         <span aria-hidden="true" className={styles.envelope}>
           <span className={styles.letter} />
         </span>
         <span className="min-w-0 flex-1">
-          <span className="display block text-2xl font-bold leading-tight sm:text-3xl">
+          <span className="display block text-xl font-bold leading-tight sm:text-2xl">
             Made-to-order precision spools
           </span>
           <span className="mt-1 block text-sm font-semibold text-accent-dark">

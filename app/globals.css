@@ -75,9 +75,7 @@
   }
 
   .hero-stage {
-    height: calc(100svh - 2 * var(--hero-frame-gap));
-    min-height: 640px;
-    max-height: 1000px;
+    min-height: clamp(640px, calc(100svh - 2 * var(--hero-frame-gap)), 1000px);
     border-radius: clamp(20px, 2.5vw, 40px);
   }
 
