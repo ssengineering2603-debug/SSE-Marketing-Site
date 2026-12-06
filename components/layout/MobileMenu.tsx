@@ -34,9 +34,16 @@ export function MobileMenu() {
 
     if (!open) {
       document.documentElement.style.overflow = "";
+      return;
     }
 
+    const desktop = window.matchMedia("(min-width: 1081px)");
+    const closeOnDesktop = () => {
+      if (desktop.matches) setOpen(false);
+    };
+    desktop.addEventListener("change", closeOnDesktop);
     return () => {
+      desktop.removeEventListener("change", closeOnDesktop);
       document.documentElement.style.overflow = "";
     };
   }, [open]);
@@ -61,10 +68,13 @@ export function MobileMenu() {
         id="mobile-menu"
         aria-labelledby="mobile-menu-title"
         onClose={close}
-        className="m-0 h-dvh max-h-none w-full max-w-none overflow-hidden border-0 bg-ink p-0 text-white min-[1081px]:hidden"
+        onClick={(event) => {
+          if (event.target === event.currentTarget) close();
+        }}
+        className="fixed bottom-auto left-auto right-3 top-[max(0.75rem,env(safe-area-inset-top))] m-0 max-h-[78dvh] w-[min(22rem,calc(100%_-_3rem))] max-w-none overflow-y-auto overscroll-contain rounded-card border border-white/15 bg-ink p-0 text-white shadow-2xl backdrop:bg-ink/30 min-[1081px]:hidden"
       >
-        <div className="flex h-dvh flex-col">
-          <div className="flex h-[96px] shrink-0 items-center justify-between border-b border-white/[0.12] px-5">
+        <div>
+          <div className="sticky top-0 z-10 flex h-16 items-center justify-between border-b border-white/[0.12] bg-ink px-4">
             <Logo className="h-11" />
             <button
               ref={closeRef}
@@ -77,7 +87,7 @@ export function MobileMenu() {
             </button>
           </div>
 
-          <div className="flex-1 overflow-y-auto px-5 py-4">
+          <div className="px-4 py-1">
             <h2 id="mobile-menu-title" className="sr-only">
               Site menu
             </h2>
@@ -85,7 +95,7 @@ export function MobileMenu() {
               {site.nav.map((item) =>
                 item.label === "Catalogue" ? (
                   <details key={item.href} className="group border-b border-white/[0.12]">
-                    <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between py-3 text-lg font-medium">
+                    <summary className="flex min-h-11 cursor-pointer list-none items-center justify-between py-2 text-base font-medium">
                       Catalogue
                       <span
                         aria-hidden="true"
@@ -120,7 +130,7 @@ export function MobileMenu() {
                     key={item.href}
                     href={item.href}
                     onClick={close}
-                    className="flex min-h-14 items-center border-b border-white/[0.12] py-3 text-lg font-medium"
+                    className="flex min-h-11 items-center border-b border-white/[0.12] py-2 text-base font-medium"
                   >
                     {item.label}
                   </Link>
@@ -129,11 +139,11 @@ export function MobileMenu() {
             </nav>
           </div>
 
-          <div className="shrink-0 border-t border-white/[0.12] p-5">
+          <div className="p-4">
             <ButtonLink href="/quote" variant="light" className="w-full justify-between" onClick={close}>
               Get a quote
             </ButtonLink>
-            <div className="mt-3 grid grid-cols-2 gap-3">
+            <div className="mt-3 grid grid-cols-2 gap-2">
               <ButtonLink href={telHref} variant="ghost" size="sm" icon={<PhoneIcon />}>
                 Call
               </ButtonLink>
