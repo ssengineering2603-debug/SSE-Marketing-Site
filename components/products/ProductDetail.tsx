@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { ProductGallery } from "@/components/products/ProductGallery";
 import { ButtonLink } from "@/components/ui/Button";
 import { CheckIcon } from "@/components/ui/Icons";
@@ -5,7 +6,7 @@ import { getCategoryName } from "@/data/categories";
 import { ProductFitment } from "@/components/products/ProductFitment";
 import { productWhatsappHref, quoteHref } from "@/lib/links";
 import { getPartType, getSpecRows } from "@/lib/product-content";
-import type { Product } from "@/lib/products";
+import { getProductBySlug, type Product } from "@/lib/products";
 
 /**
  * Product page panel: photo gallery on the left; name, fitment, enquiry
@@ -13,6 +14,7 @@ import type { Product } from "@/lib/products";
  */
 export function ProductDetail({ product, priority = false }: { product: Product; priority?: boolean }) {
   const specs = getSpecRows(product);
+  const otherKit = product.other_kit_slug && getProductBySlug(product.other_kit_slug);
 
   return (
     <div className="rise-in grid w-full grid-cols-1 gap-8 text-navy lg:grid-cols-[minmax(0,1.05fr)_minmax(0,1fr)] lg:gap-12">
@@ -67,6 +69,12 @@ export function ProductDetail({ product, priority = false }: { product: Product;
             Read more
           </a>
         </p>
+
+        {otherKit ? (
+          <Link href={`/products/${otherKit.slug}`} className="mt-3 inline-block font-semibold text-navy underline decoration-accent-dark underline-offset-4">
+            View the {otherKit.spool_position.toLowerCase()} wiper seal kit
+          </Link>
+        ) : null}
 
         <h2 className="heading-subsection mt-7 border-b border-line pb-3">Specifications</h2>
         <dl className="mt-1">

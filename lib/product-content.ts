@@ -19,6 +19,7 @@ export function getPartType(product: Product): string {
       if (position === "Ram cylinder") return "Ram cylinder seals";
       if (position === "Pump") return "Hydraulic pump seal kit";
       if (position === "Loader valve block") return "Loader valve block seal kit";
+      if (position === "Excavator valve block") return "Excavator valve block seal kit";
       return position.toLowerCase().includes("valve block")
         ? "Valve block seal kit"
         : position;
@@ -193,7 +194,11 @@ export function getDescriptionSections(product: Product): DescriptionSection[] {
           ? "The cylinder assembly or seal selection agreed in your quotation. Confirm part number, dimensions, material and supplied contents with SSE before ordering. The reference images do not specify a complete kit or guarantee compatibility."
           : !product.part_number
             ? [product.pack_size, "SSE will confirm the part number and material on enquiry."].filter(Boolean).join(". ")
-            : [`SSE part number ${product.part_number}. Material: ${product.material.toLowerCase()}.`, product.pack_size ? `Supplied as ${product.pack_size}. Spools are sleeved in protective tubes.` : ""].filter(Boolean).join(" "),
+            : [
+                `SSE part number ${product.part_number}. Material: ${product.material.toLowerCase()}.`,
+                product.pack_size ? `Supplied as ${product.pack_size}.` : "",
+                product.category === "spool-valves" && product.pack_size ? "Spools are sleeved in protective tubes." : "",
+              ].filter(Boolean).join(" "),
       ],
     },
     {

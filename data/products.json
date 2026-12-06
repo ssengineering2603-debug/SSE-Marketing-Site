@@ -774,6 +774,7 @@
     "id": 25,
     "slug": "lnt-escorts-terex-wiper-seal-kit",
     "name": "Loader Valve Block Wiper Seal Kit — L&T / Escorts / Terex",
+    "other_kit_slug": "lnt-escorts-terex-excavator-valve-block-wiper-seal-kit",
     "category": "seal-kits",
     "part_number": "SSE-SK-LT-WIP",
     "machine": "L&T / Terex / Escorts",
@@ -782,16 +783,16 @@
     "year_to": null,
     "valve_block": "—",
     "spool_position": "Loader valve block",
+    "pack_size": "1 kit (2 sets)",
     "material": "NBR seals with PU wipers",
     "images": [
       "/images/products/lnt-escorts-terex-wiper-seal-kit/packet/ai-front-v1.webp",
       "/images/products/lnt-escorts-terex-wiper-seal-kit/packet/ai-three-quarter-left-v1.webp",
       "/images/products/lnt-escorts-terex-wiper-seal-kit/packet/ai-three-quarter-right-v1.webp",
       "/images/products/lnt-escorts-terex-wiper-seal-kit/packet/ai-end-oblique-v1.webp",
-      "/images/products/lnt-escorts-terex-wiper-seal-kit/packet/original-catalog.png",
-      "/images/products/lnt-escorts-terex-wiper-seal-kit/packet/original-catalog-excavator.png"
+      "/images/products/lnt-escorts-terex-wiper-seal-kit/packet/original-catalog.png"
     ],
-    "description": "Wiper seal kit for the loader valve block on L&T, Escorts and Terex machines. For the excavator valve block kit, see the separate packet in the last gallery photo.",
+    "description": "Wiper seals for the loader valve block on L&T, Escorts and Terex machines. Each packet contains 2 sets.",
     "price": "",
     "in_stock": "",
     "image_labels": [
@@ -799,10 +800,43 @@
       "Loader valve block kit · Left three-quarter",
       "Loader valve block kit · Right three-quarter",
       "Loader valve block kit · End oblique",
-      "Loader valve block kit · Catalogue photo",
-      "Excavator valve block kit · Reference photo"
+      "Loader valve block kit · Catalogue photo"
     ],
-    "image_note": "The four studio illustrations and the first catalogue photo show the loader valve block kit. The final photo shows the separate excavator valve block kit for reference."
+    "image_note": "The four studio views illustrate the loader kit. The original packet photo shows its two-set label."
+  },
+  {
+    "id": 47,
+    "slug": "lnt-escorts-terex-excavator-valve-block-wiper-seal-kit",
+    "name": "Excavator Valve Block Wiper Seal Kit — L&T / Escorts / Terex",
+    "other_kit_slug": "lnt-escorts-terex-wiper-seal-kit",
+    "category": "seal-kits",
+    "part_number": "",
+    "machine": "L&T / Terex / Escorts",
+    "model": "Excavator",
+    "year_from": null,
+    "year_to": null,
+    "valve_block": "—",
+    "spool_position": "Excavator valve block",
+    "pack_size": "1 kit (6 sets)",
+    "material": "Confirmed on enquiry",
+    "images": [
+      "/images/products/lnt-escorts-terex-excavator-valve-block-wiper-seal-kit/studio-front.webp",
+      "/images/products/lnt-escorts-terex-excavator-valve-block-wiper-seal-kit/studio-left.webp",
+      "/images/products/lnt-escorts-terex-excavator-valve-block-wiper-seal-kit/studio-right.webp",
+      "/images/products/lnt-escorts-terex-excavator-valve-block-wiper-seal-kit/studio-lower.webp",
+      "/images/products/lnt-escorts-terex-wiper-seal-kit/packet/original-catalog-excavator.png"
+    ],
+    "image_labels": [
+      "Front illustration",
+      "Left oblique illustration",
+      "Right oblique illustration",
+      "Lower oblique illustration",
+      "Excavator kit · Original packet photo"
+    ],
+    "image_note": "The four studio views are AI illustrations. The original packet photo shows the excavator valve block label and six-set pack size.",
+    "description": "Wiper seals for the excavator valve block on L&T, Escorts and Terex machines. Each packet contains 6 sets. Send the machine model and a photo of the valve block to confirm fitment.",
+    "price": "",
+    "in_stock": ""
   },
   {
     "id": 26,

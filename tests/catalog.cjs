@@ -93,10 +93,23 @@ assert.equal(productSchema(existing).sku, existing.part_number);
 assert.ok(new URL(productWhatsappHref(existing.part_number, existing.name)).searchParams.get("text").includes(existing.part_number));
 
 for (const product of products) {
-  const spool = product.category === "spool-valves";
-  assert.equal(Boolean(product.pack_size), spool);
-  assert.equal(getSpecRows(product).some(row => row.label === "Supplied as"), spool);
-  assert.equal(productSchema(product).additionalProperty.some(row => row.name === "Pack size"), spool);
+  if (product.category === "spool-valves") assert.ok(product.pack_size);
+  assert.equal(getSpecRows(product).find(row => row.label === "Supplied as")?.value, product.pack_size);
+  assert.equal(productSchema(product).additionalProperty.find(row => row.name === "Pack size")?.value, product.pack_size);
+}
+
+const loaderKit = getProductBySlug("lnt-escorts-terex-wiper-seal-kit");
+const excavatorKit = getProductBySlug("lnt-escorts-terex-excavator-valve-block-wiper-seal-kit");
+for (const [kit, otherKit, pack] of [[loaderKit, excavatorKit, "1 kit (2 sets)"], [excavatorKit, loaderKit, "1 kit (6 sets)"]]) {
+  assert.equal(kit.other_kit_slug, otherKit.slug);
+  assert.equal(kit.pack_size, pack);
+  assert.equal(kit.images.length, 5);
+  assert.ok(!kit.images.some(src => otherKit.images.includes(src)));
+  const supplied = getDescriptionSections(kit).find(section => section.heading === "What you get").paragraphs.join(" ");
+  assert.ok(supplied.includes(pack) && !supplied.includes("protective tubes"));
+  for (const machine of ["L&T", "Escorts", "Terex"]) {
+    assert.ok(filterProducts({ category: "seal-kits", machine, q: kit.spool_position }).includes(kit));
+  }
 }
 
 for (const slug of [

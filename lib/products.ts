@@ -6,6 +6,7 @@ export type Product = {
   id: number;
   slug: string;
   name: string;
+  other_kit_slug?: string;
   category: string;
   part_number: string;
   machine: string;
