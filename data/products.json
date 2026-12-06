@@ -2,7 +2,7 @@
   {
     "id": 1,
     "slug": "jcb-3dx-loader-spool-husco-2005-2007",
-    "name": "JCB 3DX Loader Spool — Husco",
+    "name": "Loader Spool Set — 2005–2007 JCB 3DX",
     "category": "spool-valves",
     "part_number": "SSE-SV-3DX-H-0507",
     "machine": "JCB",
@@ -34,7 +34,7 @@
   {
     "id": 2,
     "slug": "jcb-3dx-loader-spool-husco-2008-2010",
-    "name": "JCB 3DX Loader Spool — Husco",
+    "name": "Loader Spool Set — 2008–2010 JCB 3DX",
     "category": "spool-valves",
     "part_number": "SSE-SV-3DX-H-0810",
     "machine": "JCB",
@@ -66,7 +66,7 @@
   {
     "id": 3,
     "slug": "jcb-3dx-loader-spool-husco-2013-onwards",
-    "name": "JCB 3DX Loader Spool — Husco",
+    "name": "Loader Spool Set — 2013+ JCB 3DX",
     "category": "spool-valves",
     "part_number": "SSE-SV-3DX-H-13ON",
     "machine": "JCB",
@@ -98,7 +98,7 @@
   {
     "id": 4,
     "slug": "jcb-3dx-xtra-loader-spool-hydra-control",
-    "name": "JCB 3DX XTRA Loader Spool — Hydra Control",
+    "name": "Loader Spool Set — JCB 3DX XTRA",
     "category": "spool-valves",
     "part_number": "SSE-SV-3DX-X-HC",
     "machine": "JCB",
@@ -130,7 +130,7 @@
   {
     "id": 5,
     "slug": "jcb-3dx-3-spool-loader-set-husco",
-    "name": "JCB 3DX Loader Spools for 3-Spool Valve Block — Husco",
+    "name": "Loader Spools for 3-Spool Block — JCB 3DX",
     "category": "spool-valves",
     "part_number": "SSE-SV-3DX-3SP-H",
     "machine": "JCB",
@@ -163,7 +163,7 @@
   {
     "id": 6,
     "slug": "jcb-2d-2dx-loader-spool-hydra-control",
-    "name": "JCB 2D / 2DX Loader Spool — Hydra Control",
+    "name": "Loader Spool — JCB 2D / 2DX",
     "category": "spool-valves",
     "part_number": "SSE-SV-2D-HC",
     "machine": "JCB",
@@ -196,7 +196,7 @@
   {
     "id": 7,
     "slug": "jcb-3dx-unloader-spool-husco",
-    "name": "JCB 3DX Unloader Spool — Husco",
+    "name": "Unloader Spool — JCB 3DX",
     "category": "spool-valves",
     "part_number": "SSE-SV-3DX-UNL-H",
     "machine": "JCB",
@@ -228,7 +228,7 @@
   {
     "id": 8,
     "slug": "jcb-3dx-xtra-unloader-spool-hydra-control",
-    "name": "JCB 3DX XTRA Unloader Spool — Hydra Control",
+    "name": "Unloader Spool — JCB 3DX XTRA",
     "category": "spool-valves",
     "part_number": "SSE-SV-3DX-X-UNL-HC",
     "machine": "JCB",
@@ -260,7 +260,7 @@
   {
     "id": 9,
     "slug": "jcb-49hp-excavator-spool-hydra-control",
-    "name": "JCB 49 HP Excavator Spool — Hydra Control",
+    "name": "Excavator Spool — JCB 49 HP",
     "category": "spool-valves",
     "part_number": "SSE-SV-49HP-HC",
     "machine": "JCB",
@@ -292,7 +292,7 @@
   {
     "id": 10,
     "slug": "jcb-3dx-excavator-spool",
-    "name": "JCB 3DX Excavator Spool",
+    "name": "Excavator Spool — JCB 3DX",
     "category": "spool-valves",
     "part_number": "SSE-SV-3DX-EXC",
     "machine": "JCB",
@@ -324,7 +324,7 @@
   {
     "id": 11,
     "slug": "jcb-3dx-xtra-excavator-spool-hydra-control",
-    "name": "JCB 3DX XTRA Excavator Spool — Hydra Control",
+    "name": "Excavator Spool — JCB 3DX XTRA",
     "category": "spool-valves",
     "part_number": "SSE-SV-3DX-X-EXC",
     "machine": "JCB",
@@ -356,7 +356,7 @@
   {
     "id": 12,
     "slug": "mahindra-excavator-spool-husco",
-    "name": "Mahindra Excavator Spool — Husco",
+    "name": "Excavator Spool — Mahindra",
     "category": "spool-valves",
     "part_number": "SSE-SV-MAH-H",
     "machine": "Mahindra",
@@ -388,7 +388,7 @@
   {
     "id": 13,
     "slug": "lnt-terex-escorts-case-loader-spool-walvoil",
-    "name": "L&T / Terex / Escorts / Case Loader Spool — Walvoil",
+    "name": "Loader Spool — Walvoil",
     "category": "spool-valves",
     "part_number": "SSE-SV-LT-WAL",
     "machine": "L&T / Terex / Escorts / Case",
@@ -420,7 +420,7 @@
   {
     "id": 14,
     "slug": "lnt-terex-escorts-case-unloader-spool-walvoil",
-    "name": "L&T / Terex / Escorts / Case Unloader Spool — Walvoil",
+    "name": "Unloader Spool — Walvoil",
     "category": "spool-valves",
     "part_number": "SSE-SV-LT-UNL-WAL",
     "machine": "L&T / Terex / Escorts / Case",
@@ -452,7 +452,7 @@
   {
     "id": 15,
     "slug": "lnt-escorts-terex-excavator-spool",
-    "name": "L&T / Escorts / Terex Excavator Spool",
+    "name": "Excavator Spool — L&T / Escorts / Terex",
     "category": "spool-valves",
     "part_number": "SSE-SV-LT-EXC",
     "machine": "L&T / Terex / Escorts",
@@ -484,7 +484,7 @@
   {
     "id": 16,
     "slug": "cat-424b-excavator-spool",
-    "name": "CAT 424B Excavator Spool",
+    "name": "Excavator Spool — CAT 424B",
     "category": "spool-valves",
     "part_number": "SSE-SV-CAT-424B",
     "machine": "CAT",
@@ -517,7 +517,7 @@
   {
     "id": 17,
     "slug": "cat-424hd-excavator-spool",
-    "name": "CAT 424HD Excavator Spool",
+    "name": "Excavator Spool — CAT 424HD",
     "category": "spool-valves",
     "part_number": "SSE-SV-CAT-424HD",
     "machine": "CAT",
@@ -550,7 +550,7 @@
   {
     "id": 18,
     "slug": "escorts-loader-spool-set",
-    "name": "Escorts Loader Spool Set",
+    "name": "Loader Spool Set — Escorts",
     "category": "spool-valves",
     "part_number": "SSE-SV-ESC-SET",
     "machine": "Escorts",
@@ -582,7 +582,7 @@
   {
     "id": 19,
     "slug": "jcb-2d-excavator-spool-hydra-control",
-    "name": "JCB 2D Excavator Spool — Hydra Control",
+    "name": "Excavator Spool — JCB 2D",
     "category": "spool-valves",
     "part_number": "SSE-SV-2D-EXC",
     "machine": "JCB",
@@ -614,7 +614,7 @@
   {
     "id": 20,
     "slug": "jcb-76hp-excavator-spool-2021",
-    "name": "JCB 76 HP Excavator Spool — 2021",
+    "name": "Excavator Spool — JCB 76 HP (2021)",
     "category": "spool-valves",
     "part_number": "SSE-SV-76HP-21",
     "machine": "JCB",
@@ -646,7 +646,7 @@
   {
     "id": 21,
     "slug": "jcb-hydraulic-pump-seal-kit-parker",
-    "name": "JCB Hydraulic Pump Seal Kit — Parker",
+    "name": "Hydraulic Pump Seal Kit — Parker",
     "category": "seal-kits",
     "part_number": "SSE-SK-JCB-PMP",
     "machine": "JCB",
@@ -677,7 +677,7 @@
   {
     "id": 22,
     "slug": "jcb-loader-valve-block-wiper-seal-kit",
-    "name": "JCB Loader Valve Block Wiper Seal Kit — Husco",
+    "name": "Loader Wiper Seal Kit — JCB Husco",
     "category": "seal-kits",
     "part_number": "SSE-SK-JCB-LDR-H",
     "machine": "JCB",
@@ -708,7 +708,7 @@
   {
     "id": 23,
     "slug": "jcb-xtra-excavator-valve-block-wiper-seal-kit",
-    "name": "JCB XTRA Excavator Valve Block Wiper Seal Kit",
+    "name": "Excavator Wiper Seal Kit — JCB 3DX XTRA",
     "category": "seal-kits",
     "part_number": "SSE-SK-JCB-X-EXC",
     "machine": "JCB",
@@ -739,7 +739,7 @@
   {
     "id": 24,
     "slug": "jcb-2d-wiper-seal-kit",
-    "name": "JCB 2D Wiper Seal Kit",
+    "name": "Wiper Seal Kit — JCB 2D Loader or Excavator",
     "category": "seal-kits",
     "part_number": "SSE-SK-JCB-2D",
     "machine": "JCB",
@@ -773,7 +773,7 @@
   {
     "id": 25,
     "slug": "lnt-escorts-terex-wiper-seal-kit",
-    "name": "L&T / Escorts / Terex Wiper Seal Kit",
+    "name": "Wiper Seal Kit — L&T / Escorts / Terex",
     "category": "seal-kits",
     "part_number": "SSE-SK-LT-WIP",
     "machine": "L&T / Terex / Escorts",
@@ -966,7 +966,7 @@
   {
     "id": 31,
     "slug": "mahindra-loader-valve-block-seal-kit",
-    "name": "Mahindra Loader Valve Block Seal Kit — Husco",
+    "name": "Loader Valve Block Seal Kit — Mahindra",
     "category": "seal-kits",
     "part_number": "SSE-SK-MAH-H",
     "machine": "Mahindra",
@@ -998,7 +998,7 @@
   {
     "id": 32,
     "slug": "cat-424-excavator-seal-kit",
-    "name": "CAT 424 Excavator Valve Block Wiper Seal Kit",
+    "name": "Excavator Wiper Seal Kit — CAT 424",
     "category": "seal-kits",
     "part_number": "SSE-SK-CAT-424",
     "machine": "CAT",
@@ -1029,7 +1029,7 @@
   {
     "id": 33,
     "slug": "slew-and-hydraulic-cylinders",
-    "name": "Slew & Hydraulic Cylinders — Backhoes and Loaders",
+    "name": "Slew & Hydraulic Cylinders",
     "category": "hydraulic-cylinders",
     "machine": "Backhoe / Loader",
     "model": "Model confirmed on enquiry",
@@ -1120,7 +1120,7 @@
   {
     "id": 36,
     "slug": "jcb-2d-excavator-wiper-seal-kit-12-sets",
-    "name": "JCB 2D Excavator Wiper Seal Kit",
+    "name": "Excavator Wiper Seal Kit — JCB 2D",
     "category": "seal-kits",
     "part_number": "",
     "machine": "JCB",
@@ -1151,7 +1151,7 @@
   {
     "id": 37,
     "slug": "lnt-seal-kit",
-    "name": "L&T Seal Kit",
+    "name": "Seal Kit — L&T",
     "category": "seal-kits",
     "part_number": "",
     "machine": "L&T",
@@ -1182,7 +1182,7 @@
   {
     "id": 38,
     "slug": "jcb-49hp-unloader-spool-hydra-control",
-    "name": "JCB 49 HP Loader Unloader Spool — Hydra Control",
+    "name": "Unloader Spool — JCB 49 HP",
     "category": "spool-valves",
     "part_number": "",
     "machine": "JCB",
@@ -1247,7 +1247,7 @@
   {
     "id": 40,
     "slug": "jcb-3dx-charging-pump-seal-904-20226",
-    "name": "JCB 3DX Charging Pump Seal",
+    "name": "Charging Pump Seal — JCB 3DX",
     "category": "seal-kits",
     "part_number": "904-20226",
     "machine": "JCB",
@@ -1279,7 +1279,7 @@
   {
     "id": 41,
     "slug": "jcb-3dx-transmission-repair-kit-904-14311",
-    "name": "JCB 3DX Transmission Repair Kit",
+    "name": "Transmission Repair Kit — JCB 3DX",
     "category": "seal-kits",
     "part_number": "904-14311",
     "machine": "JCB",
@@ -1375,7 +1375,7 @@
   {
     "id": 44,
     "slug": "jcb-3dx-parker-pump-gear-shaft-seal",
-    "name": "JCB 3DX Parker Pump Gear Shaft Seal",
+    "name": "Pump Gear Shaft Seal — JCB 3DX Parker",
     "category": "seal-kits",
     "part_number": "",
     "machine": "JCB",
@@ -1407,7 +1407,7 @@
   {
     "id": 45,
     "slug": "jcb-xtra-gatter-gaiter",
-    "name": "JCB XTRA Gatter / Gaiter",
+    "name": "Gaiter — JCB XTRA",
     "category": "seal-kits",
     "part_number": "",
     "machine": "JCB",
@@ -1439,7 +1439,7 @@
   {
     "id": 46,
     "slug": "lnt-terex-escorts-case-excavator-spool-walvoil",
-    "name": "L&T / Terex / Escorts / Case Excavator Spool — Walvoil",
+    "name": "Excavator Spool — Walvoil",
     "category": "spool-valves",
     "part_number": "",
     "machine": "L&T / Terex / Escorts / Case",
