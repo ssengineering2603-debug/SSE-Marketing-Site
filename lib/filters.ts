@@ -58,6 +58,7 @@ function matchesYear(product: Product, year: number): boolean {
 function searchText(product: Product): string {
   return [
     product.name,
+    product.slug,
     product.part_number,
     product.machine,
     product.model,
