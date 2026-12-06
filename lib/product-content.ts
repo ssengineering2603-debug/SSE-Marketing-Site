@@ -18,6 +18,7 @@ export function getPartType(product: Product): string {
       if (!hasValue(position)) return "Seal kit";
       if (position === "Ram cylinder") return "Ram cylinder seals";
       if (position === "Pump") return "Hydraulic pump seal kit";
+      if (position === "Loader valve block") return "Loader valve block seal kit";
       return position.toLowerCase().includes("valve block")
         ? "Valve block seal kit"
         : position;

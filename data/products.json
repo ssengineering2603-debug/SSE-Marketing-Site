@@ -324,11 +324,11 @@
   {
     "id": 11,
     "slug": "jcb-3dx-xtra-excavator-spool-hydra-control",
-    "name": "Excavator Spool — JCB 3DX XTRA",
+    "name": "Excavator Spool — JCB 3DX XXTRA",
     "category": "spool-valves",
     "part_number": "SSE-SV-3DX-X-EXC",
     "machine": "JCB",
-    "model": "3DX XTRA",
+    "model": "3DX XXTRA",
     "year_from": null,
     "year_to": null,
     "valve_block": "Hydra Control",
@@ -342,7 +342,7 @@
       "/images/products/jcb-3dx-xtra-excavator-spool-hydra-control/ai-end-oblique-v1.webp",
       "/images/products/jcb-3dx-xtra-excavator-spool-hydra-control/original-catalog.png"
     ],
-    "description": "Excavator spool for JCB 3DX XTRA machines with the Hydra Control valve block.",
+    "description": "Excavator spool for JCB 3DX XXTRA machines with the Hydra Control valve block.",
     "price": "",
     "in_stock": "",
     "image_labels": [
@@ -773,15 +773,15 @@
   {
     "id": 25,
     "slug": "lnt-escorts-terex-wiper-seal-kit",
-    "name": "Wiper Seal Kit — L&T / Escorts / Terex",
+    "name": "Loader Valve Block Wiper Seal Kit — L&T / Escorts / Terex",
     "category": "seal-kits",
     "part_number": "SSE-SK-LT-WIP",
     "machine": "L&T / Terex / Escorts",
-    "model": "Valve block",
+    "model": "Loader",
     "year_from": null,
     "year_to": null,
     "valve_block": "—",
-    "spool_position": "Valve block",
+    "spool_position": "Loader valve block",
     "material": "NBR seals with PU wipers",
     "images": [
       "/images/products/lnt-escorts-terex-wiper-seal-kit/packet/ai-front-v1.webp",
@@ -791,18 +791,18 @@
       "/images/products/lnt-escorts-terex-wiper-seal-kit/packet/original-catalog.png",
       "/images/products/lnt-escorts-terex-wiper-seal-kit/packet/original-catalog-excavator.png"
     ],
-    "description": "Wiper seal kits for L&T, Escorts and Terex loader and excavator valve blocks. Confirm the required valve block when enquiring.",
+    "description": "Wiper seal kit for the loader valve block on L&T, Escorts and Terex machines. For the excavator valve block kit, see the separate packet in the last gallery photo.",
     "price": "",
     "in_stock": "",
     "image_labels": [
-      "Loader kit · Front",
-      "Loader kit · Left three-quarter",
-      "Loader kit · Right three-quarter",
-      "Loader kit · End oblique",
-      "Catalog photo · Loader",
-      "Catalog photo · Excavator"
+      "Loader valve block kit · Front",
+      "Loader valve block kit · Left three-quarter",
+      "Loader valve block kit · Right three-quarter",
+      "Loader valve block kit · End oblique",
+      "Loader valve block kit · Catalogue photo",
+      "Excavator valve block kit · Reference photo"
     ],
-    "image_note": "Generated views show the loader kit. The excavator kit catalog photo is also included. Confirm your valve block and kit contents when enquiring."
+    "image_note": "The four studio illustrations and the first catalogue photo show the loader valve block kit. The final photo shows the separate excavator valve block kit for reference."
   },
   {
     "id": 26,
