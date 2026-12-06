@@ -107,14 +107,14 @@ export function HeroStage({
         <div className="relative mx-auto flex w-full max-w-site flex-1 flex-col px-gutter pb-[clamp(24px,4vh,40px)] pt-28">
           <div className="flex flex-1 flex-col items-center justify-center text-center">{children}</div>
         </div>
-        <div id="custom-spools" className="relative flex items-center border-t-2 border-navy bg-accent text-navy">
-          <p className="sr-only motion-reduce:not-sr-only motion-reduce:w-full motion-reduce:px-5 motion-reduce:py-4 motion-reduce:text-center motion-reduce:font-bold">{spoolMessage}</p>
-          <div className="mq min-w-0 flex-1 overflow-hidden py-4 motion-reduce:hidden">
+        <div id="custom-spools" className="mq-band relative">
+          <p className="sr-only motion-reduce:not-sr-only motion-reduce:w-full motion-reduce:px-4 motion-reduce:text-center motion-reduce:font-bold motion-reduce:leading-tight">{spoolMessage}</p>
+          <div className="mq min-w-0 flex-1 overflow-hidden motion-reduce:hidden">
             <div className="mq-track" aria-hidden="true" style={paused ? { animationPlayState: "paused" } : undefined}>
               {Array.from({ length: 6 }, (_, index) => (
-                <span key={index} className="display inline-flex items-center gap-7 whitespace-nowrap pl-7 text-[clamp(20px,2.4vw,36px)] font-black uppercase leading-none">
+                <span key={index} className="display mq-label inline-flex items-center gap-10 pl-10">
                   {spoolMessage}
-                  <BurstIcon size={22} />
+                  <BurstIcon size={28} />
                 </span>
               ))}
             </div>

@@ -8,13 +8,13 @@ export function BrandMarquee() {
   return (
     <section
       aria-label="Machine brands we supply"
-      className="mq overflow-hidden border-y-2 border-navy bg-accent py-[26px] text-navy"
+      className="mq mq-band overflow-hidden"
     >
       <p className="sr-only">{site.machines.join(", ")}</p>
       <div className="mq-track" aria-hidden="true">
         {loop.map((brand, index) => (
           <span key={`${brand}-${index}`} className="inline-flex items-center gap-10 pr-10">
-            <span className="display whitespace-nowrap text-[clamp(30px,3.4vw,50px)] font-black uppercase leading-none tracking-[-0.01em]">
+            <span className="display mq-label">
               {brand}
             </span>
             <BurstIcon size={28} />

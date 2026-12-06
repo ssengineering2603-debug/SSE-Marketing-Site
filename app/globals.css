@@ -563,6 +563,16 @@
   }
 
   /* ---------- Marquee ---------- */
+  .mq-band {
+    --mq-type-size: clamp(30px, 3.4vw, 50px);
+    @apply flex items-center border-y-2 border-navy bg-accent text-navy;
+    /* One line, 26px above and below, plus both 2px borders. */
+    min-height: calc(var(--mq-type-size) + 56px);
+  }
+  .mq-label {
+    @apply whitespace-nowrap font-black uppercase leading-none tracking-[-0.01em];
+    font-size: var(--mq-type-size);
+  }
   .mq-track {
     display: flex;
     width: max-content;
