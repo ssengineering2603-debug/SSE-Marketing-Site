@@ -14,7 +14,7 @@ export type HeroSlide = {
 };
 
 const INTERVAL_MS = 6000;
-const spoolMessage = "We make custom precision spools for excavator cranes and backhoe loader cranes.";
+const spoolMessage = "We make custom precision spools and other parts for excavator cranes and backhoe loader cranes.";
 
 /** Background photo layers for the hero. Rendered behind the hero copy. */
 export function HeroSlides({ slides, active }: { slides: HeroSlide[]; active: number }) {
@@ -108,8 +108,8 @@ export function HeroStage({
           <div className="flex flex-1 flex-col items-center justify-center text-center">{children}</div>
         </div>
         <div id="custom-spools" className="relative flex items-center border-t-2 border-navy bg-accent text-navy">
-          <p className="sr-only motion-reduce:not-sr-only motion-reduce:w-full motion-reduce:px-5 motion-reduce:py-3 motion-reduce:text-center motion-reduce:font-bold">{spoolMessage}</p>
-          <div className="mq min-w-0 flex-1 overflow-hidden py-3 motion-reduce:hidden">
+          <p className="sr-only motion-reduce:not-sr-only motion-reduce:w-full motion-reduce:px-5 motion-reduce:py-4 motion-reduce:text-center motion-reduce:font-bold">{spoolMessage}</p>
+          <div className="mq min-w-0 flex-1 overflow-hidden py-4 motion-reduce:hidden">
             <div className="mq-track" aria-hidden="true" style={paused ? { animationPlayState: "paused" } : undefined}>
               {Array.from({ length: 6 }, (_, index) => (
                 <span key={index} className="display inline-flex items-center gap-7 whitespace-nowrap pl-7 text-[clamp(20px,2.4vw,36px)] font-black uppercase leading-none">
