@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState, type ReactNode } from "react";
+import { BurstIcon } from "@/components/ui/Icons";
 import { cn } from "@/lib/cn";
 
 type Source = { src: string; srcSet?: string; width: number; height: number };
@@ -13,6 +14,7 @@ export type HeroSlide = {
 };
 
 const INTERVAL_MS = 6000;
+const spoolMessage = "We make custom precision spools for excavator cranes and backhoe loader cranes.";
 
 /** Background photo layers for the hero. Rendered behind the hero copy. */
 export function HeroSlides({ slides, active }: { slides: HeroSlide[]; active: number }) {
@@ -89,20 +91,39 @@ export function HeroStage({
   children: ReactNode;
 }) {
   const active = useSlideshow(slides.length);
+  const [paused, setPaused] = useState(false);
 
   return (
     <div className="hero-frame">
       <section
         aria-label="Featured"
-        className="hero-stage on-dark relative flex overflow-hidden bg-ink text-white"
+        className="hero-stage on-dark relative flex flex-col overflow-hidden bg-ink text-white"
       >
         <HeroSlides slides={slides} active={active} />
         <div
           aria-hidden="true"
           className="absolute inset-0 bg-[radial-gradient(ellipse_46%_40%_at_50%_50%,rgba(8,17,40,0.62)_0%,rgba(8,17,40,0.3)_60%,rgba(8,17,40,0.18)_100%),linear-gradient(0deg,rgba(8,17,40,0.9)_0%,rgba(8,17,40,0)_34%),linear-gradient(180deg,rgba(8,17,40,0.6)_0%,rgba(8,17,40,0)_24%)]"
         />
-        <div className="relative mx-auto flex w-full max-w-site flex-col px-gutter pb-[clamp(24px,4vh,40px)] pt-28">
+        <div className="relative mx-auto flex w-full max-w-site flex-1 flex-col px-gutter pb-[clamp(24px,4vh,40px)] pt-28">
           <div className="flex flex-1 flex-col items-center justify-center text-center">{children}</div>
+        </div>
+        <div id="custom-spools" className="relative flex items-center border-t-2 border-navy bg-accent text-navy">
+          <p className="sr-only motion-reduce:not-sr-only motion-reduce:w-full motion-reduce:px-5 motion-reduce:py-3 motion-reduce:text-center motion-reduce:font-bold">{spoolMessage}</p>
+          <div className="mq min-w-0 flex-1 overflow-hidden py-3 motion-reduce:hidden">
+            <div className="mq-track" aria-hidden="true" style={paused ? { animationPlayState: "paused" } : undefined}>
+              {Array.from({ length: 6 }, (_, index) => (
+                <span key={index} className="display inline-flex items-center gap-7 whitespace-nowrap pl-7 text-[clamp(20px,2.4vw,36px)] font-black uppercase leading-none">
+                  {spoolMessage}
+                  <BurstIcon size={22} />
+                </span>
+              ))}
+            </div>
+          </div>
+          <button type="button" aria-label={paused ? "Resume scrolling message" : "Pause scrolling message"}
+            onClick={() => setPaused(!paused)}
+            className="mr-4 grid h-11 w-11 shrink-0 place-items-center rounded-full text-xl font-bold hover:bg-navy/10 focus-visible:outline-navy motion-reduce:hidden">
+            <span aria-hidden="true">{paused ? "▶" : "Ⅱ"}</span>
+          </button>
         </div>
       </section>
     </div>

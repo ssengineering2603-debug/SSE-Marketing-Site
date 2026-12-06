@@ -5,7 +5,6 @@ import streetDesktop from "@/assets/images/hero/jcb-3cx-street-desktop.jpg";
 import streetMobile from "@/assets/images/hero/jcb-3cx-street-mobile.jpg";
 import weldingDesktop from "@/assets/images/hero/welding-desktop.jpg";
 import weldingMobile from "@/assets/images/hero/welding-mobile.jpg";
-import { CustomSpoolNote } from "@/components/home/CustomSpoolNote";
 import { HeroStage, type HeroSlide } from "@/components/home/HeroSlideshow";
 import { ButtonLink } from "@/components/ui/Button";
 import { ChevronDownIcon } from "@/components/ui/Icons";
@@ -73,12 +72,11 @@ export function Hero() {
         <p className="text-shadow-hero mt-6 flex items-center gap-3 text-[12px] font-semibold uppercase tracking-[0.2em] text-white/80 before:h-px before:w-6 before:bg-accent after:h-px after:w-6 after:bg-accent">
           Manufacturer &amp; supplier · {site.address.locality}
         </p>
-        <CustomSpoolNote />
         <p className="text-shadow-hero mx-auto mt-5 max-w-[44ch] text-[clamp(15px,1.05vw,17px)] leading-[1.65] text-white/[0.82]">
           Precision aftermarket hydraulic spools, seal kits and other parts.
           We make customized parts on demand.
         </p>
-        <div className="mt-5 flex flex-wrap justify-center gap-3">
+        <div className="mt-9 flex flex-wrap justify-center gap-3">
           <ButtonLink href="/products" variant="light">
             Find your product
           </ButtonLink>
