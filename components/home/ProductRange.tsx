@@ -45,7 +45,7 @@ export function ProductRange() {
                 <h3 className="text-[clamp(1.375rem,2vw,1.625rem)] font-bold leading-tight">{category.name}</h3>
                 <p className="flex-1 text-base leading-relaxed text-slate">{category.description}</p>
                 <span className="mt-2 inline-flex items-center gap-2 border-t border-line pt-3 text-base font-bold group-hover:underline">
-                  Browse {category.name.toLowerCase()}
+                  Click here to view {category.name.toLowerCase()}
                   <ArrowRightIcon size={14} className="shrink-0" />
                 </span>
               </div>
