@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { CustomSpoolNote } from "@/components/home/CustomSpoolNote";
 import { ButtonLink } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
 import { ArrowRightIcon, DocumentIcon } from "@/components/ui/Icons";
@@ -19,7 +20,8 @@ export function ProductRange() {
           intro="Hydraulic spools and cylinders for backhoes and loaders, seal kits for valves and rams, and the specialised parts that keep machines working."
         />
 
-        <div className="mt-14 grid grid-cols-1 gap-5 min-[481px]:grid-cols-2 min-[1101px]:grid-cols-4 min-[761px]:grid-cols-3">
+        <CustomSpoolNote />
+        <div className="mt-5 grid grid-cols-1 gap-5 min-[481px]:grid-cols-2 min-[1101px]:grid-cols-4 min-[761px]:grid-cols-3">
           {categoryCounts.map((category) => (
             <Link
               key={category.slug}

@@ -1,0 +1,73 @@
+.card summary::-webkit-details-marker {
+  display: none;
+}
+
+.envelope {
+  position: relative;
+  isolation: isolate;
+  flex: none;
+  width: clamp(48px, 7vw, 82px);
+  aspect-ratio: 1.55;
+  margin-top: 8px;
+  border-radius: 4px;
+  background: #9a470f;
+  box-shadow: 0 3px 6px #101b3226;
+}
+
+.envelope::before,
+.envelope::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+}
+
+/* The pocket sits in front of the letter. The flap hinges along its top edge. */
+.envelope::before {
+  z-index: 1;
+  background: linear-gradient(35deg, #e47a21, #ffb25c);
+  clip-path: polygon(0 0, 50% 56%, 100% 0, 100% 100%, 0 100%);
+}
+
+.envelope::after {
+  z-index: 2;
+  transform-origin: top;
+  background: #ffc282;
+  clip-path: polygon(0 0, 100% 0, 50% 58%);
+}
+
+.letter {
+  position: absolute;
+  inset: 12% 8% 6%;
+  border: 1px solid #decdb8;
+  border-radius: 2px;
+  background: linear-gradient(var(--navy), var(--navy)) 15% 25% / 38% 2px no-repeat, #fffaf0;
+}
+
+.card[open] .envelope::after {
+  z-index: -1;
+  transform: perspective(200px) rotateX(150deg);
+}
+
+.card[open] .letter {
+  transform: translateY(-30%);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .envelope::after {
+    transition: transform 260ms ease;
+  }
+
+  .letter {
+    transition: transform 250ms ease 140ms;
+  }
+
+  .card[open] .message {
+    animation: unfold 300ms ease-out 180ms backwards;
+  }
+}
+
+@keyframes unfold {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
