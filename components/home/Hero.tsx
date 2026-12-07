@@ -65,16 +65,17 @@ export function Hero() {
         slides={slides}
       >
         <h1 className="display text-shadow-hero text-[clamp(38px,4.4vw,72px)] font-extrabold leading-[0.98] tracking-[-0.03em]">
-          Precision engineering.
+          SSE Earthmoving{" "}
           <br />
-          <span className="text-accent">Reliable performance.</span>
+          <span className="text-accent">Spare Parts</span>
         </h1>
         <p className="text-shadow-hero mt-6 flex items-center gap-3 text-[12px] font-semibold uppercase tracking-[0.2em] text-white/80 before:h-px before:w-6 before:bg-accent after:h-px after:w-6 after:bg-accent">
           Manufacturer &amp; supplier · {site.address.locality}
         </p>
         <p className="text-shadow-hero mx-auto mt-5 max-w-[44ch] text-[clamp(15px,1.05vw,17px)] leading-[1.65] text-white/[0.82]">
-          Precision aftermarket hydraulic spools, seal kits and other parts.
-          We make customized parts on demand.
+          We supply hydraulic spools and seal kits across India, including
+          aftermarket parts for JCB backhoe loaders and excavators. We also
+          make parts to order.
         </p>
         <div className="mt-9 flex flex-wrap justify-center gap-3">
           <ButtonLink href="/products" variant="light">

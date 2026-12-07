@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     template: `%s — ${site.name}`,
   },
   description: site.description,
-  applicationName: site.name,
+  applicationName: site.websiteName,
   keywords: [
     "spool valves",
     "seal kits",
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
     type: "website",
     locale: site.locale,
     url: site.url,
-    siteName: site.name,
+    siteName: site.websiteName,
     title: `${site.name} — ${site.tagline}`,
     description: site.description,
     images: [

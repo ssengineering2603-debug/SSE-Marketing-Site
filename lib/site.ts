@@ -19,6 +19,7 @@ const address = {
 export const site = {
   name: "S S Engineering",
   shortName: "SSE",
+  websiteName: "SSE Earthmoving Spare Parts",
   tagline: "Precision Engineering. Reliable Performance.",
   description:
     "Manufacturer and supplier of high-precision hydraulic spools, seal kits and aftermarket spares for backhoe loaders and excavators — JCB, L&T, Escorts, Terex, Bull, Caterpillar, Case and Mahindra. 7+ years of experience, based in Faridabad.",

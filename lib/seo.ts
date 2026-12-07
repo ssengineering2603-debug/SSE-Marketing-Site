@@ -36,7 +36,7 @@ export function pageMetadata({
       url,
       title,
       description,
-      siteName: site.name,
+      siteName: site.websiteName,
       locale: site.locale,
       images: [{ url: absoluteUrl(image), alt: title }],
       ...(publishedTime ? { publishedTime } : {}),

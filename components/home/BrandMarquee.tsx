@@ -7,7 +7,7 @@ export function BrandMarquee() {
 
   return (
     <section
-      aria-label="Machine brands we supply"
+      aria-label="Compatible machine brands"
       className="mq mq-band overflow-hidden"
     >
       <p className="sr-only">{site.machines.join(", ")}</p>
