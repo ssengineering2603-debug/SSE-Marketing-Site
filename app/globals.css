@@ -505,7 +505,7 @@
   .ftab:hover {
     border-color: var(--navy);
   }
-  .ftab[aria-selected="true"] {
+  .ftab[aria-current="page"] {
     background: var(--navy);
     border-color: var(--navy);
     color: #fff;
@@ -522,7 +522,7 @@
     font-size: 12px;
     font-weight: 700;
   }
-  .ftab[aria-selected="true"] .ftab-count {
+  .ftab[aria-current="page"] .ftab-count {
     background: var(--acc);
     color: var(--navy);
   }

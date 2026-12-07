@@ -145,7 +145,7 @@ There is no persistent storage, queue, automatic retry or delivery webhook. A fa
 
 Reuse existing `components/ui/` primitives and shared tokens. The palette is navy/ink with orange accents, light backgrounds and WhatsApp green. Archivo is loaded through `next/font/google`; condensed display headings use its width axis. Responsive layouts and reduced-motion behavior live in component classes and `app/globals.css`.
 
-Metadata derives from `site.url`, `lib/seo.ts` and `lib/schema.ts`. `JsonLd` escapes `<` before embedding JSON. Product schema describes parts but does not publish price offers. Changing the public domain requires updating `NEXT_PUBLIC_SITE_URL` and rebuilding; changing only Vercel's domain alias does not update canonical URLs or sitemap links.
+Metadata derives from `site.url`, `lib/seo.ts` and `lib/schema.ts`. `JsonLd` escapes `<` before embedding JSON. Product schema describes parts but does not publish price offers. Production and preview SEO URLs use the official origin in `lib/site.ts`. When changing domains, update that origin, align `.env.example` and Vercel settings, then rebuild. Local development accepts `NEXT_PUBLIC_SITE_URL` as an override.
 
 Security headers in `next.config.ts` restrict scripts, connections, frames and form actions. Production enables HSTS and HTTPS upgrading; development allows `unsafe-eval` and avoids upgrading localhost to HTTPS. If introducing a browser-side service such as FormSubmit, review the relevant CSP directives as part of that integration instead of disabling the policy globally.
 

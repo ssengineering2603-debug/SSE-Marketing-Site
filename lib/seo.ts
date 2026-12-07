@@ -29,8 +29,8 @@ export function pageMetadata({
   return {
     title,
     description,
-    alternates: { canonical: path },
-    robots: noIndex ? { index: false, follow: false } : undefined,
+    alternates: { canonical: url },
+    robots: noIndex ? { index: false, follow: true } : undefined,
     openGraph: {
       type,
       url,
@@ -38,14 +38,14 @@ export function pageMetadata({
       description,
       siteName: site.name,
       locale: site.locale,
-      images: [{ url: image, width: 1200, height: 630, alt: title }],
+      images: [{ url: absoluteUrl(image), alt: title }],
       ...(publishedTime ? { publishedTime } : {}),
     },
     twitter: {
       card: "summary_large_image",
       title,
       description,
-      images: [image],
+      images: [{ url: absoluteUrl(image), alt: title }],
     },
   };
 }

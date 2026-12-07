@@ -9,7 +9,7 @@ import { PageHeader } from "@/components/ui/PageHeader";
 import { formatDate } from "@/lib/format";
 import { quoteHref, whatsappHref } from "@/lib/links";
 import { getPost, posts } from "@/data/posts";
-import { articleSchema, breadcrumbSchema } from "@/lib/schema";
+import { articleSchema } from "@/lib/schema";
 import { pageMetadata } from "@/lib/seo";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -175,16 +175,7 @@ export default async function BlogPostPage({ params }: Props) {
         </div>
       ) : null}
 
-      <JsonLd
-        data={[
-          articleSchema(post),
-          breadcrumbSchema([
-            { name: "Home", path: "/" },
-            { name: "Journal", path: "/blog" },
-            { name: post.title, path: `/blog/${post.slug}` },
-          ]),
-        ]}
-      />
+      <JsonLd data={articleSchema(post)} />
     </>
   );
 }

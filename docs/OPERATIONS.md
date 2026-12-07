@@ -6,12 +6,12 @@ Status date: **5 December 2026**. The production site is on Vercel; the catalogu
 
 | Resource | Handover reference |
 | --- | --- |
-| Source | [github.com/Anu062004/sse](https://github.com/Anu062004/sse), `main` |
-| Hosting | Vercel project `sse`, team slug `anubhavs-projects-cfe85683` |
-| Public site | [sse-rosy.vercel.app](https://sse-rosy.vercel.app) |
+| Source | [github.com/ssengineering2603-debug/SSE-Marketing-Site](https://github.com/ssengineering2603-debug/SSE-Marketing-Site), `main` |
+| Hosting | Vercel project `sse-marketing-site`, team slug `ssengineering2603-2170` |
+| Public site | [www.sseearthmovingspareparts.com](https://www.sseearthmovingspareparts.com) |
 | Business email in code | `ssengineering2603@gmail.com` and `mavi_65@yahoo.in` |
 | Email service | FormSubmit, with the recipient set by the server environment |
-| Domain registrar | Not established in this handover; the owner has discussed purchasing a domain separately |
+| Domain registrar | Hostinger |
 
 A new maintainer needs repository access and access to the correct Vercel team/project. Email setup also needs access to the recipient inbox for activation. Transfer access through account invitations or an approved secret manager, not through committed files. `.vercel/` is ignored local project linkage and is not present in a fresh clone.
 
@@ -19,7 +19,7 @@ A new maintainer needs repository access and access to the correct Vercel team/p
 
 | Variable | Used by | Current fallback and setup |
 | --- | --- | --- |
-| `NEXT_PUBLIC_SITE_URL` | Metadata, canonical URLs, sitemap and structured data | Defaults to `https://sse-rosy.vercel.app`; set to the final canonical origin when a custom domain is connected |
+| `NEXT_PUBLIC_SITE_URL` | Metadata, canonical URLs, sitemap and structured data | Local development override. Production and preview builds use the official www origin from `lib/site.ts` |
 | `NEXT_PUBLIC_CONTACT_PHONE` | Footer, calls and business schema | Defaults to `+91 78349 20393`; `site.phoneNumbers` also includes `+91 98918 83446`. WhatsApp uses `site.whatsappNumber` in `lib/site.ts`. |
 | `QUOTE_TO_EMAIL` | Server-side FormSubmit recipient | Set to `ssengineering2603@gmail.com` in Production. An empty value disables server-side forwarding. |
 | `QUOTE_PUBLIC_FORM_ID` | Browser form destination | Set to `ssengineering2603@gmail.com` in Production so browser enquiries reach the same inbox. |
@@ -41,11 +41,11 @@ Vercel builds this as a Next.js application. Do not replace it with a static exp
 
 ```sh
 vercel env ls
-vercel inspect https://sse-rosy.vercel.app
-vercel redeploy https://sse-rosy.vercel.app --target production
+vercel inspect https://www.sseearthmovingspareparts.com
+vercel redeploy https://www.sseearthmovingspareparts.com --target production
 ```
 
-On a new workstation, authenticate with `vercel login` and use `vercel link` to select the **existing** `sse` project in the correct team. Do not create a second production project accidentally. The CLI is not a project dependency; install/use the organization's approved CLI version separately.
+On a new workstation, authenticate with `vercel login` and use `vercel link` to select the **existing** `sse-marketing-site` project in the correct team. Do not create a second production project accidentally. The CLI is not a project dependency; install/use the organization's approved CLI version separately.
 
 For rollback, identify the last healthy deployment in Vercel and use its rollback/promotion workflow, then verify the alias. Older deployments contain their old build-time values: rolling back to a version before the phone fix can restore the zero-number links. Reconcile source and environment settings before the next release.
 
@@ -67,9 +67,9 @@ When this symptom reappears, inspect the relevant environment scope and deployme
 
 See the [FormSubmit setup guide](https://formsubmit.co/) for activation and the [AJAX documentation](https://formsubmit.co/ajax-documentation) for the forwarding endpoint.
 
-### Connect a custom website domain
+### Production website domain
 
-After purchase, add the domain to the existing Vercel project and use the DNS values Vercel displays. Choose the primary hostname and redirect the alternative hostname consistently. Once DNS and HTTPS work, set `NEXT_PUBLIC_SITE_URL` to that primary HTTPS origin and rebuild. Verify canonical tags, social URLs, sitemap and robots output. The example domain in `.env.example` is not a configured domain and must not be adopted without confirming ownership.
+The official origin is `https://www.sseearthmovingspareparts.com`. Vercel redirects the root domain and `sse-marketing-site.vercel.app` to www with status 308. Check redirects with a product path and query string. Verify the canonical, sitemap and robots URLs after each domain change.
 
 Vercel hosting and domain registration can remain with different providers. Domain renewal is separate from the email provider's free tier. Use the current [Vercel domain setup guide](https://vercel.com/docs/domains/working-with-domains/add-a-domain) for DNS instructions rather than copying old IP addresses into this document.
 
@@ -115,14 +115,13 @@ After the cylinder and ram seal additions, TypeScript, the catalogue regression 
 | New product returns 404 | Confirm slug/data entry and rebuild; product routes use generated static parameters. |
 | Photo missing or stale | Check the path under `public/` and filename case. Image caching is configured for 2,678,400 seconds; version changed asset filenames when necessary. |
 | Unexpected search results | Check exact category/machine/valve options, multiword matching and null year semantics in `lib/filters.ts`. |
-| Wrong canonical domain | Set `NEXT_PUBLIC_SITE_URL` and rebuild; a domain alias alone does not change generated metadata. |
+| Wrong canonical domain | Check the origin in `lib/site.ts` and verify that the www alias serves the intended production build. |
 | Build cannot fetch Archivo | Check build network access to Google Fonts; browser fonts are served through Next.js after the build. |
 | Local Safari tries HTTPS | Check development CSP handling in `next.config.ts`; production uses HTTPS-upgrade headers. |
 
 ## Remaining work and limits
 
 1. **Before relying on quote enquiries:** activate the configured recipient and confirm inbox delivery. Failed enquiries are currently not stored anywhere by the application.
-2. **If buying a domain:** connect it to Vercel, update the canonical origin and record renewal/account ownership with the owner.
 4. **Catalogue completion:** `mahindra-loader-valve-block-seal-kit` and `cat-424-excavator-seal-kit` have no images; add owner-approved photos when available. Preserve disclosures on generated images and confirm pack/variant notes and the 70+ marketing figure with the owner.
 5. **Operational resilience when needed:** the in-memory limiter resets across instances/restarts, there is no persistent quote queue, and provider failures are not retried. Add durable handling or stronger throttling when the business needs those guarantees.
 6. **Repeatable development:** pin the team's agreed Node runtime and add appropriate automated checks as maintenance expands. There is currently no checked-in CI; the catalogue check runs directly with Node.
@@ -141,6 +140,6 @@ After the cylinder and ram seal additions, TypeScript, the catalogue regression 
 | `9f2edca`, `9d3b92d`, `aefe3c0` | Labelled generated product views, expanded galleries and catalogue visual refinements |
 | 28 November 2026 operational change | Contact environment configured in Vercel and production redeployed; no code diff |
 | 28 November 2026 catalogue additions | Two supplied-photo listings for cylinders and ram seals, with three labelled AI views each, descriptions, category/search integration and regression checks |
-| Email and domain discussions | Implementation options clarified; email activation and domain connection remain pending |
+| 7 December 2026 | The Hostinger domain is connected to Vercel. The www hostname is canonical. |
 
 Use `git log` and the relevant commit diff for implementation history. Update this handover after completing pending work so the next developer does not repeat configuration or mistake a proposed feature for a deployed one.

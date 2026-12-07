@@ -15,6 +15,8 @@ export type ProductFilters = {
   q?: string;
 };
 
+export const PAGE_SIZE = 16;
+
 export type SearchParams = Record<string, string | string[] | undefined>;
 
 function first(value: string | string[] | undefined): string | undefined {
@@ -109,6 +111,13 @@ export function hasActiveFilters(filters: ProductFilters): boolean {
       filters.year ||
       filters.q,
   );
+}
+
+export function cataloguePage(params: SearchParams, count: number): number {
+  const requested = Number(first(params.page));
+  return Number.isSafeInteger(requested) && requested > 0
+    ? Math.min(requested, Math.max(1, Math.ceil(count / PAGE_SIZE)))
+    : 1;
 }
 
 export function buildProductsHref(

@@ -10,15 +10,14 @@ import { Quality } from "@/components/home/Quality";
 import { Container } from "@/components/ui/Container";
 import { pageMetadata } from "@/lib/seo";
 import { products } from "@/lib/products";
-import { site } from "@/lib/site";
 
 const title =
-  "SSE – S S Engineering | Hydraulic Spools & Seal Kits, Faridabad";
+  "SSE Earthmoving Spare Parts | Hydraulic Spools & Seal Kits";
 
 export const metadata: Metadata = {
   ...pageMetadata({
     title,
-    description: site.description,
+    description: "S S Engineering in Faridabad supplies hydraulic spools, seal kits and cylinders for JCB backhoe loaders and excavators. Find parts by machine and valve block.",
     path: "/",
   }),
   title: { absolute: title },

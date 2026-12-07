@@ -7,7 +7,7 @@ import { pageMetadata } from "@/lib/seo";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Contact",
+  title: "Contact Our Faridabad Parts Team",
   description:
     "Contact S S Engineering (SSE) in Faridabad, Haryana for spool valves, seal kits and hydraulic spares. Call, WhatsApp or request a quote.",
   path: "/contact",

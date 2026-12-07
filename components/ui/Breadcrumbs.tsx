@@ -1,4 +1,6 @@
 import Link from "next/link";
+import { JsonLd } from "@/components/ui/JsonLd";
+import { breadcrumbSchema } from "@/lib/schema";
 import { ChevronRightIcon } from "@/components/ui/Icons";
 
 /** Breadcrumb trail styled for the dark page headers. */
@@ -25,6 +27,7 @@ export function Breadcrumbs({
           </li>
         ))}
       </ol>
+      <JsonLd data={breadcrumbSchema(items)} />
     </nav>
   );
 }

@@ -9,7 +9,7 @@ import { whatsappHref } from "@/lib/links";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Journal",
+  title: "Fitment Guides for Hydraulic Spools & Seal Kits",
   description:
     "Fitment notes for earthmoving spool valves and seal kits — machine years, valve block makes and wiper seal failures.",
   path: "/blog",

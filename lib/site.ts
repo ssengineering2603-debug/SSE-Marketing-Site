@@ -1,4 +1,7 @@
-const url = process.env.NEXT_PUBLIC_SITE_URL ?? "https://sse-rosy.vercel.app";
+const productionUrl = "https://www.sseearthmovingspareparts.com";
+const url = process.env.NODE_ENV === "development"
+  ? process.env.NEXT_PUBLIC_SITE_URL?.trim() || productionUrl
+  : productionUrl;
 
 /** Set NEXT_PUBLIC_CONTACT_PHONE in Vercel and .env.local when changing the primary call number. */
 const contactPhone = process.env.NEXT_PUBLIC_CONTACT_PHONE?.trim() || "+91 78349 20393";

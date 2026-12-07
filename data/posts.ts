@@ -8,6 +8,7 @@ export type Post = {
   title: string;
   excerpt: string;
   date: string;
+  updated?: string;
   readingTime: string;
   category: string;
   author: string;
@@ -69,6 +70,7 @@ export const posts: Post[] = [
     excerpt:
       "Three valve block makes, one machine badge. Here is where to look and what to photograph.",
     date: "2026-10-24",
+    updated: "2026-12-06",
     readingTime: "3 min",
     category: "Valve blocks",
     author: "SSE Team",
@@ -118,6 +120,7 @@ export const posts: Post[] = [
     excerpt:
       "Dust, grit and a worn wiper cause more spool problems than hydraulic pressure. Here is what to check.",
     date: "2026-09-18",
+    updated: "2026-12-05",
     readingTime: "4 min",
     category: "Seal kits",
     author: "SSE Team",

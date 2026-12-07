@@ -12,12 +12,12 @@ Handover updated **28 November 2026**, starting from application commit `aefe3c0
 
 | Area | Current state |
 | --- | --- |
-| Website | Deployed on Vercel at [sse-rosy.vercel.app](https://sse-rosy.vercel.app) |
-| Repository | [Anu062004/sse](https://github.com/Anu062004/sse), branch `main` |
-| Catalogue | 34 product records across 8 categories; 32 records have images. Verify the deployed revision in Vercel when releasing catalogue updates |
+| Website | Deployed on Vercel at [www.sseearthmovingspareparts.com](https://www.sseearthmovingspareparts.com) |
+| Repository | [ssengineering2603-debug/SSE-Marketing-Site](https://github.com/ssengineering2603-debug/SSE-Marketing-Site), branch `main` |
+| Catalogue | 47 product records across 8 categories, each with images. Verify the deployed revision in Vercel when releasing catalogue updates |
 | WhatsApp and calls | Correct business number configured in Vercel for Production, Preview and Development; live links verified on 28 November |
 | Quotation email | FormSubmit forwards validated requests to the inbox configured in Vercel. Activate the recipient and confirm delivery with a test enquiry. |
-| Custom domain | Discussed with the owner; no custom domain attached to the inspected production deployment |
+| Custom domain | The apex and former production hostname redirect to the www domain (308) |
 
 The next release priority is activating and verifying quotation email delivery. See the [operations handover](docs/OPERATIONS.md) before treating the quote form as operational.
 
@@ -26,8 +26,8 @@ The next release priority is activating and verifying quotation email delivery. 
 Use Node.js and npm. The handover workstation uses Node `24.18.0` and npm `11.16.0`; the repository does not pin a Node version. Check Vercel's configured runtime before changing versions. `package-lock.json` is the dependency installation source of truth.
 
 ```sh
-git clone https://github.com/Anu062004/sse.git
-cd sse
+git clone https://github.com/ssengineering2603-debug/SSE-Marketing-Site.git
+cd SSE-Marketing-Site
 npm ci
 cp .env.example .env.local
 ```
@@ -35,7 +35,7 @@ cp .env.example .env.local
 Edit `.env.local` before starting:
 
 - `NEXT_PUBLIC_CONTACT_PHONE` can override the primary call number; the site defaults to `+91 78349 20393`. WhatsApp uses `+91 63603 10110`, and the additional call number is `+91 98918 83446`.
-- Set `NEXT_PUBLIC_SITE_URL=http://localhost:3000` for local development. The domain in `.env.example` is an example, not evidence of a configured production domain.
+- Set `NEXT_PUBLIC_SITE_URL=http://localhost:3000` for local development. Production and preview builds use the official www origin in `lib/site.ts`.
 - Set `QUOTE_PUBLIC_FORM_ID` to your FormSubmit alias or a public test address for browser submissions. `QUOTE_TO_EMAIL` configures server-side submissions. Leave both empty to disable local email.
 
 ```sh

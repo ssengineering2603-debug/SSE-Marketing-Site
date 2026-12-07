@@ -8,8 +8,12 @@ import { site } from "@/lib/site";
 export function organizationSchema() {
   return {
     "@context": "https://schema.org",
-    "@type": "Organization",
+    "@type": ["Organization", "LocalBusiness"],
+    "@id": absoluteUrl("/#organization"),
     name: site.name,
+    alternateName: site.shortName,
+    logo: absoluteUrl("/brand/icon-512.png"),
+    image: absoluteUrl("/og-v2.jpg"),
     url: site.url,
     email: site.emails,
     telephone: site.phoneNumbers,
@@ -40,10 +44,11 @@ export function websiteSchema() {
   return {
     "@context": "https://schema.org",
     "@type": "WebSite",
+    "@id": absoluteUrl("/#website"),
     name: site.name,
     url: site.url,
     inLanguage: "en-IN",
-    publisher: { "@type": "Organization", name: site.name },
+    publisher: { "@id": absoluteUrl("/#organization") },
   };
 }
 
@@ -56,7 +61,7 @@ export function productSchema(product: Product) {
     ...(product.part_number ? { sku: product.part_number, mpn: product.part_number } : {}),
     category: getCategoryName(product.category),
     brand: { "@type": "Brand", name: site.name },
-    manufacturer: { "@type": "Organization", name: site.name },
+    manufacturer: { "@id": absoluteUrl("/#organization") },
     itemCondition: "https://schema.org/NewCondition",
     url: absoluteUrl(`/products/${product.slug}`),
     ...(product.images.length > 0
@@ -87,7 +92,7 @@ export function productSchema(product: Product) {
 }
 
 export function breadcrumbSchema(
-  items: Array<{ name: string; path: string }>,
+  items: Array<{ label: string; href?: string }>,
 ) {
   return {
     "@context": "https://schema.org",
@@ -95,8 +100,8 @@ export function breadcrumbSchema(
     itemListElement: items.map((item, index) => ({
       "@type": "ListItem",
       position: index + 1,
-      name: item.name,
-      item: absoluteUrl(item.path),
+      name: item.label,
+      ...(item.href ? { item: absoluteUrl(item.href) } : {}),
     })),
   };
 }
@@ -108,9 +113,9 @@ export function articleSchema(post: Post) {
     headline: post.title,
     description: post.excerpt,
     datePublished: post.date,
-    dateModified: post.date,
+    dateModified: post.updated ?? post.date,
     author: { "@type": "Organization", name: post.author },
-    publisher: { "@type": "Organization", name: site.name },
+    publisher: { "@id": absoluteUrl("/#organization") },
     mainEntityOfPage: absoluteUrl(`/blog/${post.slug}`),
     image: absoluteUrl("/og-v2.jpg"),
   };

@@ -23,12 +23,26 @@ function load(relative) {
   return module.exports;
 }
 
+process.env.NODE_ENV = "production";
+process.env.NEXT_PUBLIC_SITE_URL = "https://stale-deployment.example";
 const { products, getProductBySlug } = load("lib/products");
 const { categories } = load("data/categories");
 const { filterProducts, parseProductFilters } = load("lib/filters");
 const { getPartType, getSpecRows, getDescriptionSections } = load("lib/product-content");
 const { productWhatsappHref } = load("lib/links");
 const { productSchema } = load("lib/schema");
+
+const production = "https://www.sseearthmovingspareparts.com";
+const sitemap = load("app/sitemap").default().map(entry => new URL(entry.url.replaceAll("&amp;", "&")));
+assert.ok(sitemap.every(url => url.origin === production));
+assert.equal(new Set(sitemap.map(url => url.href)).size, sitemap.length);
+assert.equal(load("app/robots").default().sitemap, production + "/sitemap.xml");
+for (const category of categories) {
+  assert.ok(sitemap.some(url => url.searchParams.get("category") === category.slug));
+}
+for (const product of products) {
+  assert.ok(sitemap.some(url => url.pathname === "/products/" + product.slug));
+}
 
 const { validateQuote } = load("lib/validation");
 const contact = { name: "Test Buyer", phone: "1234567890" };

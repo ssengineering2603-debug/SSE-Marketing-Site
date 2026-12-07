@@ -1,17 +1,18 @@
 "use client";
 
+import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
 import { ProductCard } from "@/components/products/ProductCard";
 import { Button } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
 import { ChevronDownIcon, CloseIcon, SearchIcon } from "@/components/ui/Icons";
 import { PageHeader } from "@/components/ui/PageHeader";
-import { categories, getCategoryName } from "@/data/categories";
-import { buildProductsHref, filterProducts, type ProductFilters } from "@/lib/filters";
+import { categories, getCategory } from "@/data/categories";
+import { buildProductsHref, filterProducts, PAGE_SIZE, type ProductFilters } from "@/lib/filters";
 import { valveBlocks, type Product } from "@/lib/products";
 import { site } from "@/lib/site";
 
-const PAGE_SIZE = 16;
 
 function CataloguePages({ page, count, filters, label }: {
   page: number;
@@ -92,21 +93,23 @@ export function Catalogue({
   initialFilters: ProductFilters;
   initialPage: number;
 }) {
+  const router = useRouter();
   const [filters, setFilters] = useState<ProductFilters>(initialFilters);
 
   const [requestedPage, setRequestedPage] = useState(initialPage);
   const results = useMemo(() => filterProducts(filters, products), [filters, products]);
 
   const page = Math.min(requestedPage, Math.max(1, Math.ceil(results.length / PAGE_SIZE)));
+  const category = filters.category ? getCategory(filters.category) : undefined;
   const start = (page - 1) * PAGE_SIZE;
   const visible = results.slice(start, start + PAGE_SIZE);
 
   useEffect(() => {
     const href = buildProductsHref(filters, {}, page);
-    if (`${window.location.pathname}${window.location.search}` !== href) {
-      window.history.replaceState(window.history.state, "", href);
-    }
-  }, [filters, page]);
+    if (`${window.location.pathname}${window.location.search}` === href) return;
+    const timer = window.setTimeout(() => router.replace(href, { scroll: false }), 180);
+    return () => window.clearTimeout(timer);
+  }, [filters, page, router]);
 
   const update = (patch: Partial<ProductFilters>) => {
     setRequestedPage(1);
@@ -130,9 +133,13 @@ export function Catalogue({
   return (
     <>
       <PageHeader
-        title="Product catalogue"
-        intro="Every spool, seal kit and spare in the SSE range — filter by component, machine and valve block, then open a part for full fitment details."
-        breadcrumbs={[{ label: "Home", href: "/" }, { label: "Product catalogue" }]}
+        title={category?.name ?? "Product catalogue"}
+        intro={category?.description ?? "Every spool, seal kit and spare in the SSE range — filter by component, machine and valve block, then open a part for full fitment details."}
+        breadcrumbs={[
+          { label: "Home", href: "/" },
+          { label: "Product catalogue", href: category ? "/products" : undefined },
+          ...(category ? [{ label: category.name }] : []),
+        ]}
       >
         <div className="mt-8 max-w-2xl">
           <label htmlFor="catalogue-search" className="mb-2 block text-base font-semibold">
@@ -156,16 +163,17 @@ export function Catalogue({
         <Container className="grid gap-5 py-6">
           <div role="group" aria-label="Product category" className="flex flex-wrap gap-2">
             {tabs.map((tab) => (
-              <button
+              <Link
                 key={tab.label}
-                type="button"
-                aria-pressed={filters.category === tab.slug}
-                onClick={() => update({ category: tab.slug })}
+                href={buildProductsHref(filters, { category: tab.slug })}
+                scroll={false}
+                prefetch={false}
+                aria-current={filters.category === tab.slug ? "page" : undefined}
                 className="ftab"
               >
                 {tab.label}
                 <span className="ftab-count">{tab.count}</span>
-              </button>
+              </Link>
             ))}
           </div>
           <div className="grid items-end gap-3 sm:grid-cols-[minmax(0,13rem)_minmax(0,13rem)_auto]">
@@ -198,7 +206,7 @@ export function Catalogue({
         <Container>
           <div className="mb-6 flex flex-wrap items-baseline justify-between gap-3">
             <h2 className="display heading-section">
-              {filters.category ? getCategoryName(filters.category) : "All parts"}
+              {category ? "Matching parts" : "All parts"}
             </h2>
             <div className="flex flex-wrap items-center gap-3 text-sm text-muted">
               {filters.year ? (

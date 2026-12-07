@@ -15,7 +15,7 @@ const catalogue = products.map(product => ({
 }));
 
 export const metadata: Metadata = pageMetadata({
-  title: "Request a Quote",
+  title: "Request a Quote for Earthmoving Spare Parts",
   description:
     "Request a price for spool valves, seal kits and hydraulic spares. Share the machine, part number and quantity for a fitment check.",
   path: "/quote",

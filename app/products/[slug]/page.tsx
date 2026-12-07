@@ -16,10 +16,7 @@ import {
   getRelatedProducts,
   products,
 } from "@/lib/products";
-import {
-  breadcrumbSchema,
-  productSchema,
-} from "@/lib/schema";
+import { productSchema } from "@/lib/schema";
 import { pageMetadata } from "@/lib/seo";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -98,23 +95,7 @@ export default async function ProductPage({ params }: Props) {
         </Section>
       ) : null}
 
-      <JsonLd
-        data={[
-          productSchema(product),
-          breadcrumbSchema([
-            { name: "Home", path: "/" },
-            { name: "Catalogue", path: "/products" },
-            {
-              name: categoryName,
-              path: `/products?category=${product.category}`,
-            },
-            {
-              name: product.name,
-              path: `/products/${product.slug}`,
-            },
-          ]),
-        ]}
-      />
+      <JsonLd data={productSchema(product)} />
     </>
   );
 }

@@ -16,7 +16,7 @@ import { getProductBySlug } from "@/lib/products";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = pageMetadata({
-  title: "About",
+  title: "Hydraulic Spare Parts Manufacturer in Faridabad",
   description:
     "S S Engineering (SSE) manufactures and supplies high-precision hydraulic spools, seal kits and aftermarket spares for backhoe loaders and excavators, with over 7 years of industry experience.",
   path: "/about",
